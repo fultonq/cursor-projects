@@ -1,0 +1,34 @@
+# Ridgeway Auto Pro configuration
+shop_name = Ridgeway Auto Repair & Sales
+data_dir = shop/data
+labor_rate = 129.00
+default_cs_id = 37
+default_cs_name = Helen Wright
+backup_keep = 5
+require_delete_confirm = true
+audit_enabled = true
+autosave_on_exit = true
+single_instance_lock = true
+
+# --- Network / internet ---
+network_enabled = true
+internet_check_host = 1.1.1.1
+internet_check_port = 443
+net_timeout_ms = 3000
+
+# --- Printing: file (default) | lp (CUPS) | jetdirect (TCP 9100) ---
+print_via = file
+# printer_host = 192.168.1.50
+printer_port = 9100
+# printer_queue = Ridgeway_Counter
+
+# --- Email (curl SMTP). Prefer: export RIDGEWAY_SMTP_PASS=...
+smtp_enabled = false
+# smtp_host = smtp.example.com
+smtp_port = 587
+smtp_use_tls = true
+# smtp_user = shop@example.com
+# smtp_pass =
+smtp_from = noreply@ridgeway.local
+# smtp_default_to = office@example.com
+email_outbox = shop/data/outbox

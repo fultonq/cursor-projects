@@ -1,0 +1,1190 @@
+# id|name|phone|email|address|notes|active
+1|Luna Russell|555-1001|luna.russell1@mail.test|72 Main St||1
+2|Luke Morales|555-1002|luke.morales2@mail.test|357 Highland Ave|Parts special order|1
+3|Aaron Powell|555-1003|aaron.powell3@mail.test|478 Park Place||1
+4|Brooklyn Gomez|555-1004|brooklyn.gomez4@mail.test|413 Church St|AAA member|1
+5|Olivia Jenkins|555-1005|olivia.jenkins5@mail.test|710 Main St|Cash buyer|1
+6|Eli Walker|555-1006|eli.walker6@mail.test|493 Elm St||1
+7|Chen Morgan|555-1007|chen.morgan7@mail.test|528 Church St|Shuttle requested|1
+8|Emma Gutierrez|555-1008|emma.gutierrez8@mail.test|755 Mill Rd|Shuttle requested|1
+9|Brian Lopez|555-1009|brian.lopez9@mail.test|561 Harbor Rd|Warranty work|1
+10|Evelyn Phillips|555-1010|evelyn.phillips10@mail.test|389 Cedar Ln|Fleet account|1
+11|Tina Rivera 11|555-1011|tina.rivera11@mail.test|769 Main St|Needs inspection sticker|1
+12|Henry Fisher|555-1012|henry.fisher12@mail.test|365 Maple Ct|Prefers morning drop-off|1
+13|Paisley Kowalski|555-1013|paisley.kowalski13@mail.test|929 Maple Ct||1
+14|Victoria Campbell|555-1014|victoria.campbell14@mail.test|978 Valley Dr|Cash buyer|1
+15|Paisley Wright|555-1015|paisley.wright15@mail.test|346 Park Place|Warranty work|1
+16|Caleb Thomas|555-1016|caleb.thomas16@mail.test|200 Elm St|Needs inspection sticker|1
+17|Leo Sanders|555-1017|leo.sanders17@mail.test|437 Washington Ave|Military discount|1
+18|Nora Price|555-1018|nora.price18@mail.test|757 Pine Blvd|Warranty work|1
+19|Eleanor Hernandez|555-1019|eleanor.hernandez19@mail.test|753 Elm St|Prefers morning drop-off|1
+20|David Whitaker|555-1020|david.whitaker20@mail.test|593 Church St|Local delivery OK|1
+21|James Watson|555-1021|james.watson21@mail.test|381 Industrial Pkwy|AAA member|1
+22|Zoey Ramirez|555-1022|zoey.ramirez22@mail.test|549 Washington Ave|VIP waiter|1
+23|Leo Phillips|555-1023|leo.phillips23@mail.test|816 Orchard Ln||1
+24|Chloe Rahman|555-1024|chloe.rahman24@mail.test|539 Mill Rd|After-hours pickup|1
+25|Joseph Morales|555-1025|joseph.morales25@mail.test|116 Depot St|Looking at used SUVs|1
+26|Brian Price|555-1026|brian.price26@mail.test|303 Valley Dr|Cash buyer|1
+27|Ruth Peterson|555-1027|ruth.peterson27@mail.test|915 Industrial Pkwy|Prefers morning drop-off|1
+28|Natalie Powell|555-1028|natalie.powell28@mail.test|882 Ridgeway|Wait in lounge|1
+29|Sara Thompson|555-1029|sara.thompson29@mail.test|474 Elm St|Fleet account|1
+30|Sam Torres|555-1030|sam.torres30@mail.test|173 Mill Rd|VIP waiter|1
+31|Aaron Alvarez|555-1031|aaron.alvarez31@mail.test|763 Depot St||1
+32|Violet Brooks|555-1032|violet.brooks32@mail.test|68 Main St|Corporate PO required|1
+33|Sara Patel|555-1033|sara.patel33@mail.test|598 Maple Ct|Warranty work|1
+34|Stella Kelly|555-1034|stella.kelly34@mail.test|233 Church St|Needs inspection sticker|1
+35|Stella Thompson|555-1035|stella.thompson35@mail.test|322 Highland Ave|Prefers morning drop-off|1
+36|Emily Brooks|555-1036|emily.brooks36@mail.test|100 Oak Ave|Looking at used SUVs|1
+37|Addison Gonzalez|555-1037|addison.gonzalez37@mail.test|630 Church St|Parts special order|1
+38|Eli Taylor|555-1038|eli.taylor38@mail.test|195 Industrial Pkwy|VIP waiter|1
+39|Olivia Bradley|555-1039|olivia.bradley39@mail.test|905 Church St||1
+40|Josiah Cox|555-1040|josiah.cox40@mail.test|571 Church St|After-hours pickup|1
+41|Skylar Rossi|555-1041|skylar.rossi41@mail.test|776 Valley Dr|Looking at used SUVs|1
+42|Amelia Clark|555-1042|amelia.clark42@mail.test|541 Church St|Wait in lounge|1
+43|Olivia Wright|555-1043|olivia.wright43@mail.test|519 Harbor Rd|Student discount|1
+44|Mia Gray|555-1044|mia.gray44@mail.test|311 Lakeview|Needs inspection sticker|1
+45|Eleanor Ramirez|555-1045|eleanor.ramirez45@mail.test|260 Church St|Warranty work|1
+46|Sam Cooper|555-1046|sam.cooper46@mail.test|837 Mill Rd|Needs inspection sticker|1
+47|Mason Evans|555-1047|mason.evans47@mail.test|152 River Rd|Student discount|1
+48|Josiah Collins|555-1048|josiah.collins48@mail.test|921 Main St|Prefers morning drop-off|1
+49|Elizabeth Phillips|555-1049|elizabeth.phillips49@mail.test|605 Orchard Ln||1
+50|Ryan Morales|555-1050|ryan.morales50@mail.test|39 Maple Ct|Looking at used SUVs|1
+51|Nadia Wright|555-1051|nadia.wright51@mail.test|602 Lincoln Way|Fleet account|1
+52|Brian Gutierrez|555-1052|brian.gutierrez52@mail.test|877 Lincoln Way|Parts special order|1
+53|Aurora Nguyen|555-1053|aurora.nguyen53@mail.test|234 Church St|Local delivery OK|1
+54|Mike King|555-1054|mike.king54@mail.test|903 Maple Ct|Warranty work|1
+55|Tom Brooks|555-1055|tom.brooks55@mail.test|267 Lincoln Way|Looking at used SUVs|1
+56|James Lewis|555-1056|james.lewis56@mail.test|353 Harbor Rd|Warranty work|1
+57|Angela Murphy|555-1057|angela.murphy57@mail.test|341 Valley Dr|Corporate PO required|1
+58|Bella Chen|555-1058|bella.chen58@mail.test|875 Mill Rd|Warranty work|1
+59|Leo Morales|555-1059|leo.morales59@mail.test|653 Cedar Ln|Cash buyer|1
+60|Hannah Taylor|555-1060|hannah.taylor60@mail.test|965 Mill Rd||1
+61|Daniel Park|555-1061|daniel.park61@mail.test|311 Orchard Ln|Cash buyer|1
+62|Zoe Murphy|555-1062|zoe.murphy62@mail.test|666 Park Place|Local delivery OK|1
+63|Olivia Cruz 63|555-1063|olivia.cruz63@mail.test|812 Valley Dr|Local delivery OK|1
+64|Riley Fisher|555-1064|riley.fisher64@mail.test|949 Valley Dr|Needs inspection sticker|1
+65|William Johansson|555-1065|william.johansson65@mail.test|185 Washington Ave|Wait in lounge|1
+66|Olivia Gomez|555-1066|olivia.gomez66@mail.test|417 Sunset Blvd|Text before calling|0
+67|Nora Long|555-1067|nora.long67@mail.test|665 Park Place|Military discount|1
+68|Caleb King|555-1068|caleb.king68@mail.test|741 Sunset Blvd||1
+69|Riley Perry|555-1069|riley.perry69@mail.test|778 Park Place|Military discount|1
+70|Emma Brooks|555-1070|emma.brooks70@mail.test|405 Cedar Ln|Corporate PO required|1
+71|Grace Okonkwo|555-1071|grace.okonkwo71@mail.test|432 Mill Rd|Wait in lounge|1
+72|Amelia Diaz|555-1072|amelia.diaz72@mail.test|227 Lakeview|Local delivery OK|1
+73|Evelyn Cox|555-1073|evelyn.cox73@mail.test|972 River Rd|Local delivery OK|1
+74|Lucas Henderson|555-1074|lucas.henderson74@mail.test|679 Park Place|Repeat customer|1
+75|Addison Robinson 75|555-1075|addison.robinson75@mail.test|943 Ridgeway|Needs inspection sticker|1
+76|Dylan Garcia|555-1076|dylan.garcia76@mail.test|841 Harbor Rd|AAA member|1
+77|Ryan Hill|555-1077|ryan.hill77@mail.test|800 Mill Rd|Prefers morning drop-off|1
+78|Skylar Brooks|555-1078|skylar.brooks78@mail.test|450 Elm St|VIP waiter|1
+79|Ethan Richardson|555-1079|ethan.richardson79@mail.test|854 Orchard Ln|Warranty work|1
+80|Priya Rivera|555-1080|priya.rivera80@mail.test|801 Highland Ave|Prefers morning drop-off|1
+81|Andrew Brooks|555-1081|andrew.brooks81@mail.test|710 Pine Blvd|Military discount|1
+82|Priya Hughes|555-1082|priya.hughes82@mail.test|623 River Rd|Cash buyer|1
+83|Aaron Ortiz|555-1083|aaron.ortiz83@mail.test|365 Elm St|Local delivery OK|1
+84|Leo Sanchez|555-1084|leo.sanchez84@mail.test|275 Industrial Pkwy|Military discount|1
+85|Kelly Cox|555-1085|kelly.cox85@mail.test|365 Highland Ave|Text before calling|1
+86|Samuel Sanders|555-1086|samuel.sanders86@mail.test|415 Orchard Ln||1
+87|Nathan Carter|555-1087|nathan.carter87@mail.test|593 Church St||1
+88|Jordan Whitaker 88|555-1088|jordan.whitaker88@mail.test|401 Cedar Ln||1
+89|Andre Ramirez|555-1089|andre.ramirez89@mail.test|531 Church St|Looking at used SUVs|1
+90|Charlotte Kelly|555-1090|charlotte.kelly90@mail.test|826 Valley Dr|Cash buyer|1
+91|Benjamin Wright|555-1091|benjamin.wright91@mail.test|563 Elm St|Text before calling|1
+92|Luke Long|555-1092|luke.long92@mail.test|786 Highland Ave|Fleet account|1
+93|Abigail Howard|555-1093|abigail.howard93@mail.test|146 Elm St||1
+94|Addison Phillips|555-1094|addison.phillips94@mail.test|922 Pine Blvd||1
+95|Julian Ortiz 95|555-1095|julian.ortiz95@mail.test|15 Bay Rd|Looking at used SUVs|1
+96|Victoria Flores|555-1096|victoria.flores96@mail.test|252 Washington Ave|Cash buyer|1
+97|Jamal Walker|555-1097|jamal.walker97@mail.test|156 Cedar Ln|Repeat customer|1
+98|Aurora Nguyen|555-1098|aurora.nguyen98@mail.test|98 Maple Ct|Warranty work|1
+99|Leo Brooks 99|555-1099|leo.brooks99@mail.test|757 Valley Dr|Needs inspection sticker|1
+100|Emma Collins|555-1100|emma.collins100@mail.test|436 Ridgeway||1
+101|Matthew Nguyen|555-1101|matthew.nguyen101@mail.test|756 Harbor Rd|VIP waiter|1
+102|Eli White|555-1102|eli.white102@mail.test|48 Mill Rd||1
+103|Hazel Hughes|555-1103|hazel.hughes103@mail.test|226 River Rd|Looking at used SUVs|1
+104|Sara Ramirez|555-1104|sara.ramirez104@mail.test|937 Washington Ave|AAA member|1
+105|Brooklyn Baker|555-1105|brooklyn.baker105@mail.test|615 Orchard Ln|Fleet account|1
+106|Ava OBrien|555-1106|ava.obrien106@mail.test|854 Depot St|Wait in lounge|1
+107|Chen Mitchell|555-1107|chen.mitchell107@mail.test|606 Maple Ct|After-hours pickup|1
+108|Mateo Green|555-1108|mateo.green108@mail.test|228 Ridgeway|After-hours pickup|1
+109|Leah Hernandez|555-1109|leah.hernandez109@mail.test|79 Maple Ct|Cash buyer|1
+110|Andre Moore|555-1110|andre.moore110@mail.test|113 Lakeview||1
+111|David Cruz|555-1111|david.cruz111@mail.test|959 Bay Rd|Prefers morning drop-off|1
+112|Ava Carter|555-1112|ava.carter112@mail.test|604 Harbor Rd|Warranty work|1
+113|Jamal King|555-1113|jamal.king113@mail.test|212 Valley Dr||1
+114|Natalie Cooper|555-1114|natalie.cooper114@mail.test|383 Depot St|AAA member|1
+115|Audrey Sanders|555-1115|audrey.sanders115@mail.test|588 Valley Dr|After-hours pickup|1
+116|John Jenkins|555-1116|john.jenkins116@mail.test|733 Main St|Wait in lounge|1
+117|Tom Park|555-1117|tom.park117@mail.test|344 Orchard Ln|Local delivery OK|1
+118|Nadia Diaz|555-1118|nadia.diaz118@mail.test|522 Depot St||1
+119|Isabella Whitaker|555-1119|isabella.whitaker119@mail.test|903 Industrial Pkwy|Shuttle requested|1
+120|Joseph Santos|555-1120|joseph.santos120@mail.test|706 Highland Ave|Wait in lounge|1
+121|Aisha Henderson|555-1121|aisha.henderson121@mail.test|101 Pine Blvd||1
+122|Owen Wilson|555-1122|owen.wilson122@mail.test|234 Ridgeway|Wait in lounge|1
+123|Aisha James|555-1123|aisha.james123@mail.test|37 River Rd|Local delivery OK|1
+124|Ava Morris|555-1124|ava.morris124@mail.test|843 Main St|After-hours pickup|1
+125|Evelyn Allen|555-1125|evelyn.allen125@mail.test|463 Oak Ave|AAA member|1
+126|Luke Brooks|555-1126|luke.brooks126@mail.test|227 Highland Ave|Parts special order|1
+127|Maria Wright|555-1127|maria.wright127@mail.test|705 Main St|Text before calling|1
+128|Samuel OBrien|555-1128|samuel.obrien128@mail.test|696 Harbor Rd|Student discount|1
+129|Emily Perry|555-1129|emily.perry129@mail.test|710 Washington Ave|Fleet account|1
+130|Joseph Foster|555-1130|joseph.foster130@mail.test|304 Highland Ave|Local delivery OK|1
+131|Riley Gutierrez|555-1131|riley.gutierrez131@mail.test|779 Valley Dr|Text before calling|1
+132|Olivia Cruz|555-1132|olivia.cruz132@mail.test|117 Industrial Pkwy|Military discount|1
+133|Mateo Clark|555-1133|mateo.clark133@mail.test|634 Pine Blvd|Local delivery OK|1
+134|Isaac Carter|555-1134|isaac.carter134@mail.test|565 Lincoln Way||1
+135|Henry Whitaker|555-1135|henry.whitaker135@mail.test|120 Maple Ct|Needs inspection sticker|1
+136|Alexander Evans|555-1136|alexander.evans136@mail.test|309 Orchard Ln|Needs inspection sticker|1
+137|Ava Ross 137|555-1137|ava.ross137@mail.test|605 Lakeview|After-hours pickup|1
+138|Christopher Jenkins|555-1138|christopher.jenkins138@mail.test|931 Valley Dr|Military discount|1
+139|Elizabeth Santos|555-1139|elizabeth.santos139@mail.test|295 Church St||1
+140|Ryan Mitchell|555-1140|ryan.mitchell140@mail.test|773 Lakeview|Looking at used SUVs|1
+141|Christopher Turner|555-1141|christopher.turner141@mail.test|763 Oak Ave|Local delivery OK|1
+142|Brooklyn Alvarez|555-1142|brooklyn.alvarez142@mail.test|372 Bay Rd|Repeat customer|1
+143|Mia Anderson|555-1143|mia.anderson143@mail.test|470 Pine Blvd|Wait in lounge|1
+144|Lucas Rahman|555-1144|lucas.rahman144@mail.test|353 Cedar Ln|Looking at used SUVs|0
+145|Liam Bailey|555-1145|liam.bailey145@mail.test|972 Bay Rd|Student discount|1
+146|Chris Cooper|555-1146|chris.cooper146@mail.test|100 Cedar Ln|Text before calling|1
+147|Zoey Wright|555-1147|zoey.wright147@mail.test|367 Park Place|Cash buyer|1
+148|Daniel Edwards|555-1148|daniel.edwards148@mail.test|973 Park Place|Fleet account|1
+149|Liam Garcia|555-1149|liam.garcia149@mail.test|913 River Rd|VIP waiter|1
+150|Violet James|555-1150|violet.james150@mail.test|131 Washington Ave||1
+151|David Watson|555-1151|david.watson151@mail.test|811 Highland Ave||1
+152|Audrey Cox|555-1152|audrey.cox152@mail.test|527 River Rd|Student discount|1
+153|Chris Parker|555-1153|chris.parker153@mail.test|300 Cedar Ln|Local delivery OK|1
+154|Hazel Morgan|555-1154|hazel.morgan154@mail.test|326 Bay Rd||0
+155|Andre Mitchell|555-1155|andre.mitchell155@mail.test|759 Elm St|After-hours pickup|1
+156|Ava James|555-1156|ava.james156@mail.test|192 Orchard Ln|Warranty work|1
+157|Jordan Kowalski|555-1157|jordan.kowalski157@mail.test|218 Pine Blvd|Shuttle requested|1
+158|Lucas Alvarez|555-1158|lucas.alvarez158@mail.test|827 Valley Dr|VIP waiter|1
+159|Priya Nelson|555-1159|priya.nelson159@mail.test|706 Sunset Blvd||1
+160|Isabella Cruz|555-1160|isabella.cruz160@mail.test|116 Maple Ct|Warranty work|1
+161|Michael Sanders|555-1161|michael.sanders161@mail.test|131 Orchard Ln|Local delivery OK|1
+162|James Cooper|555-1162|james.cooper162@mail.test|712 Valley Dr|Looking at used SUVs|1
+163|Thomas Young|555-1163|thomas.young163@mail.test|834 Elm St|Warranty work|1
+164|Sofia Carter|555-1164|sofia.carter164@mail.test|83 Main St|Wait in lounge|1
+165|Caleb Peterson|555-1165|caleb.peterson165@mail.test|532 Washington Ave||1
+166|Ruth Carter|555-1166|ruth.carter166@mail.test|891 Orchard Ln|Repeat customer|1
+167|Anthony Ramirez|555-1167|anthony.ramirez167@mail.test|59 Elm St|Wait in lounge|1
+168|Nadia Hughes|555-1168|nadia.hughes168@mail.test|923 Mill Rd||1
+169|Luke Diaz|555-1169|luke.diaz169@mail.test|290 Main St|Cash buyer|1
+170|Owen Rivera|555-1170|owen.rivera170@mail.test|894 Lakeview|Fleet account|1
+171|Elizabeth Foster|555-1171|elizabeth.foster171@mail.test|129 Lakeview|Parts special order|1
+172|Elizabeth Collins|555-1172|elizabeth.collins172@mail.test|421 Highland Ave|Needs inspection sticker|1
+173|Gabriel Parker|555-1173|gabriel.parker173@mail.test|685 Lakeview|After-hours pickup|1
+174|Sofia Rossi|555-1174|sofia.rossi174@mail.test|501 Main St|AAA member|1
+175|David Jackson|555-1175|david.jackson175@mail.test|900 Lakeview|Prefers morning drop-off|1
+176|Zoey Peterson|555-1176|zoey.peterson176@mail.test|591 Highland Ave|Corporate PO required|1
+177|Eli Gray|555-1177|eli.gray177@mail.test|801 Industrial Pkwy|Text before calling|1
+178|Tina Kim|555-1178|tina.kim178@mail.test|556 Depot St|Corporate PO required|1
+179|John Russell 179|555-1179|john.russell179@mail.test|212 Maple Ct|Looking at used SUVs|1
+180|Ruth Young|555-1180|ruth.young180@mail.test|727 Maple Ct|Parts special order|1
+181|Sara Martinez|555-1181|sara.martinez181@mail.test|684 Sunset Blvd|Student discount|1
+182|Matthew Jenkins|555-1182|matthew.jenkins182@mail.test|649 Valley Dr|Student discount|1
+183|Grace Long|555-1183|grace.long183@mail.test|419 Oak Ave|Repeat customer|1
+184|Sam Rivera|555-1184|sam.rivera184@mail.test|476 Pine Blvd|Wait in lounge|1
+185|Robert Hughes|555-1185|robert.hughes185@mail.test|657 Lakeview||1
+186|Leo Butler|555-1186|leo.butler186@mail.test|991 Pine Blvd|Repeat customer|1
+187|Daniel Watson|555-1187|daniel.watson187@mail.test|103 Maple Ct|Shuttle requested|1
+188|Emily Johansson|555-1188|emily.johansson188@mail.test|439 River Rd|Repeat customer|1
+189|Charlotte Parker|555-1189|charlotte.parker189@mail.test|176 Lakeview|Text before calling|1
+190|Sofia James|555-1190|sofia.james190@mail.test|779 Oak Ave|Student discount|1
+191|Savannah King|555-1191|savannah.king191@mail.test|666 Maple Ct|Shuttle requested|1
+192|Lisa Gutierrez|555-1192|lisa.gutierrez192@mail.test|595 Depot St|Wait in lounge|1
+193|Zoey Campbell|555-1193|zoey.campbell193@mail.test|489 Washington Ave|Text before calling|1
+194|William Gomez|555-1194|william.gomez194@mail.test|759 Oak Ave||1
+195|Ella Wood|555-1195|ella.wood195@mail.test|917 Washington Ave|Wait in lounge|1
+196|Harper Phillips|555-1196|harper.phillips196@mail.test|588 Orchard Ln|After-hours pickup|1
+197|David Torres|555-1197|david.torres197@mail.test|744 River Rd|Local delivery OK|1
+198|Tom Kowalski|555-1198|tom.kowalski198@mail.test|875 Main St||1
+199|Aisha Nguyen|555-1199|aisha.nguyen199@mail.test|704 Washington Ave|Fleet account|1
+200|Eli Ortiz|555-1200|eli.ortiz200@mail.test|992 Elm St|Cash buyer|1
+201|Evelyn Bennett|555-1201|evelyn.bennett201@mail.test|606 Bay Rd|Cash buyer|1
+202|Adrian Lee|555-1202|adrian.lee202@mail.test|27 Oak Ave|Shuttle requested|1
+203|Charles Shah|555-1203|charles.shah203@mail.test|206 Elm St|Military discount|1
+204|Emily Collins|555-1204|emily.collins204@mail.test|663 Highland Ave|After-hours pickup|1
+205|Sofia Barnes|555-1205|sofia.barnes205@mail.test|402 Elm St|Prefers morning drop-off|1
+206|Henry Evans|555-1206|henry.evans206@mail.test|532 Pine Blvd|AAA member|1
+207|Zoey Rahman|555-1207|zoey.rahman207@mail.test|758 Lakeview|Military discount|1
+208|Tom Cook|555-1208|tom.cook208@mail.test|809 Harbor Rd|Repeat customer|1
+209|Nolan Gray 209|555-1209|nolan.gray209@mail.test|590 Lincoln Way|Cash buyer|1
+210|Scarlett Gomez 210|555-1210|scarlett.gomez210@mail.test|895 Lakeview||1
+211|Ruth Henderson|555-1211|ruth.henderson211@mail.test|291 Oak Ave|Student discount|1
+212|Caleb Rahman|555-1212|caleb.rahman212@mail.test|103 Main St|Student discount|1
+213|Aaron Lopez|555-1213|aaron.lopez213@mail.test|769 Main St|Student discount|1
+214|Aurora Nguyen|555-1214|aurora.nguyen214@mail.test|544 Main St|Fleet account|0
+215|Samuel Rivera|555-1215|samuel.rivera215@mail.test|490 Depot St|Warranty work|1
+216|Henry Okonkwo|555-1216|henry.okonkwo216@mail.test|104 Park Place|VIP waiter|1
+217|Mateo Edwards|555-1217|mateo.edwards217@mail.test|919 Industrial Pkwy|Needs inspection sticker|1
+218|Hannah Wright|555-1218|hannah.wright218@mail.test|337 Mill Rd|Prefers morning drop-off|1
+219|Angela Martinez|555-1219|angela.martinez219@mail.test|390 Mill Rd|Looking at used SUVs|1
+220|Everly Taylor|555-1220|everly.taylor220@mail.test|763 Park Place|Warranty work|1
+221|Scarlett Barnes|555-1221|scarlett.barnes221@mail.test|513 Pine Blvd|Local delivery OK|1
+222|Everly Robinson|555-1222|everly.robinson222@mail.test|142 Pine Blvd|Cash buyer|1
+223|Ava Cox|555-1223|ava.cox223@mail.test|608 Depot St|Text before calling|1
+224|Sara Walker|555-1224|sara.walker224@mail.test|657 Highland Ave|Wait in lounge|1
+225|Brooklyn Wright|555-1225|brooklyn.wright225@mail.test|176 Washington Ave||1
+226|Leah Fisher|555-1226|leah.fisher226@mail.test|449 Maple Ct|After-hours pickup|1
+227|Aisha Jackson|555-1227|aisha.jackson227@mail.test|288 River Rd|Fleet account|1
+228|Joshua Clark|555-1228|joshua.clark228@mail.test|38 Pine Blvd|Parts special order|1
+229|Jamal Gonzalez|555-1229|jamal.gonzalez229@mail.test|123 Washington Ave|Cash buyer|1
+230|Mia Sanders|555-1230|mia.sanders230@mail.test|296 Maple Ct|Prefers morning drop-off|1
+231|Luke Hughes|555-1231|luke.hughes231@mail.test|34 Elm St|Local delivery OK|1
+232|Charles Rivera|555-1232|charles.rivera232@mail.test|225 Main St||1
+233|Skylar Lopez|555-1233|skylar.lopez233@mail.test|486 Mill Rd|Text before calling|1
+234|Hannah Campbell|555-1234|hannah.campbell234@mail.test|562 Lincoln Way|Corporate PO required|1
+235|Savannah Whitaker|555-1235|savannah.whitaker235@mail.test|28 Lakeview|VIP waiter|1
+236|Jordan Roberts|555-1236|jordan.roberts236@mail.test|226 Maple Ct|Cash buyer|0
+237|Diego Henderson|555-1237|diego.henderson237@mail.test|590 Washington Ave|Student discount|1
+238|Helen Perez|555-1238|helen.perez238@mail.test|850 Orchard Ln|Repeat customer|1
+239|Nora Watson|555-1239|nora.watson239@mail.test|525 Orchard Ln|Shuttle requested|1
+240|Jamal Henderson|555-1240|jamal.henderson240@mail.test|428 Orchard Ln|Repeat customer|1
+241|Leo Torres|555-1241|leo.torres241@mail.test|128 Sunset Blvd|Local delivery OK|1
+242|Robert Anderson|555-1242|robert.anderson242@mail.test|712 Maple Ct|Text before calling|1
+243|Ava Allen|555-1243|ava.allen243@mail.test|897 Lakeview|Wait in lounge|1
+244|Henry Diaz|555-1244|henry.diaz244@mail.test|278 Washington Ave|After-hours pickup|1
+245|Elizabeth Hill|555-1245|elizabeth.hill245@mail.test|568 Church St|Military discount|1
+246|Audrey Nguyen|555-1246|audrey.nguyen246@mail.test|119 Ridgeway|Military discount|1
+247|Christopher Williams|555-1247|christopher.williams247@mail.test|796 Washington Ave|Warranty work|1
+248|Anthony Diaz|555-1248|anthony.diaz248@mail.test|256 Cedar Ln|Repeat customer|1
+249|Dominic Rogers|555-1249|dominic.rogers249@mail.test|995 Valley Dr|Wait in lounge|1
+250|Aria Stewart|555-1250|aria.stewart250@mail.test|26 Orchard Ln|Fleet account|1
+251|Violet Ramirez|555-1251|violet.ramirez251@mail.test|933 Main St|Local delivery OK|1
+252|Noah Collins|555-1252|noah.collins252@mail.test|541 Orchard Ln|Fleet account|1
+253|Julian Wright|555-1253|julian.wright253@mail.test|544 Ridgeway|Student discount|1
+254|Sam Parker|555-1254|sam.parker254@mail.test|759 Pine Blvd|Repeat customer|1
+255|Riley Scott|555-1255|riley.scott255@mail.test|152 Mill Rd|Shuttle requested|1
+256|Anthony James|555-1256|anthony.james256@mail.test|610 Sunset Blvd|Corporate PO required|1
+257|Mateo Park|555-1257|mateo.park257@mail.test|997 Bay Rd||1
+258|Mateo Wilson|555-1258|mateo.wilson258@mail.test|936 Lakeview|Local delivery OK|1
+259|Violet Phillips|555-1259|violet.phillips259@mail.test|923 Cedar Ln|AAA member|1
+260|Isaac Henderson|555-1260|isaac.henderson260@mail.test|860 Sunset Blvd|Repeat customer|1
+261|Addison Reyes|555-1261|addison.reyes261@mail.test|772 Depot St|Local delivery OK|1
+262|Chloe Anderson|555-1262|chloe.anderson262@mail.test|652 Mill Rd|After-hours pickup|1
+263|Hannah Murphy|555-1263|hannah.murphy263@mail.test|766 Lakeview|Corporate PO required|1
+264|Daniel Martin|555-1264|daniel.martin264@mail.test|243 Oak Ave|Cash buyer|1
+265|Adrian Thompson|555-1265|adrian.thompson265@mail.test|413 Mill Rd|VIP waiter|1
+266|Leah Williams|555-1266|leah.williams266@mail.test|397 Maple Ct||1
+267|Mateo Jenkins|555-1267|mateo.jenkins267@mail.test|374 Church St|Repeat customer|1
+268|Sofia Adams|555-1268|sofia.adams268@mail.test|127 Highland Ave|Fleet account|1
+269|Scarlett Henderson|555-1269|scarlett.henderson269@mail.test|562 Orchard Ln||1
+270|Bella Perez|555-1270|bella.perez270@mail.test|102 Valley Dr|After-hours pickup|1
+271|Harper Edwards|555-1271|harper.edwards271@mail.test|187 Oak Ave|Shuttle requested|1
+272|Bella Lopez|555-1272|bella.lopez272@mail.test|504 Harbor Rd|Student discount|1
+273|Kelly Torres|555-1273|kelly.torres273@mail.test|231 Industrial Pkwy|Military discount|1
+274|Chen Rogers|555-1274|chen.rogers274@mail.test|975 Washington Ave|VIP waiter|1
+275|Amelia Jenkins|555-1275|amelia.jenkins275@mail.test|132 Highland Ave|Looking at used SUVs|1
+276|Victoria Watson|555-1276|victoria.watson276@mail.test|175 Ridgeway|Student discount|1
+277|Marcus Cruz|555-1277|marcus.cruz277@mail.test|969 Harbor Rd|Warranty work|1
+278|Sofia Gutierrez|555-1278|sofia.gutierrez278@mail.test|663 Washington Ave|Cash buyer|1
+279|Anthony Hill|555-1279|anthony.hill279@mail.test|37 Ridgeway|Warranty work|1
+280|Hazel Taylor|555-1280|hazel.taylor280@mail.test|142 Valley Dr|Parts special order|1
+281|Alexander Wright|555-1281|alexander.wright281@mail.test|430 Bay Rd|Military discount|1
+282|Sam Bennett|555-1282|sam.bennett282@mail.test|385 Lakeview|Military discount|1
+283|Matthew Thomas|555-1283|matthew.thomas283@mail.test|370 Oak Ave|Text before calling|1
+284|Amelia Mitchell|555-1284|amelia.mitchell284@mail.test|43 Park Place|Military discount|1
+285|Eli Cox|555-1285|eli.cox285@mail.test|936 Highland Ave|Parts special order|1
+286|Aria Rahman|555-1286|aria.rahman286@mail.test|508 Orchard Ln||1
+287|Brooklyn Kowalski|555-1287|brooklyn.kowalski287@mail.test|895 Valley Dr|Prefers morning drop-off|1
+288|John Gonzalez|555-1288|john.gonzalez288@mail.test|620 Park Place|Warranty work|1
+289|Henry Allen|555-1289|henry.allen289@mail.test|891 Ridgeway|VIP waiter|1
+290|Natalie Ortiz|555-1290|natalie.ortiz290@mail.test|245 Lakeview|Military discount|1
+291|Scarlett Whitaker|555-1291|scarlett.whitaker291@mail.test|853 Depot St|Warranty work|1
+292|Noah Allen|555-1292|noah.allen292@mail.test|469 Mill Rd|Parts special order|1
+293|Aaron Lee|555-1293|aaron.lee293@mail.test|732 Maple Ct|Repeat customer|1
+294|Ava Hernandez|555-1294|ava.hernandez294@mail.test|375 Washington Ave|Needs inspection sticker|1
+295|Ethan Cox|555-1295|ethan.cox295@mail.test|48 Oak Ave|Fleet account|1
+296|Aaron Rossi|555-1296|aaron.rossi296@mail.test|224 Cedar Ln|Military discount|1
+297|Sam Fisher|555-1297|sam.fisher297@mail.test|473 Church St|Local delivery OK|1
+298|Isaac White 298|555-1298|isaac.white298@mail.test|869 Depot St||1
+299|Andre Hill|555-1299|andre.hill299@mail.test|327 Bay Rd|Parts special order|1
+300|Chloe Walker|555-1300|chloe.walker300@mail.test|409 Bay Rd|Prefers morning drop-off|1
+301|Stella Foster|555-1301|stella.foster301@mail.test|190 Sunset Blvd|Fleet account|1
+302|Eli Collins|555-1302|eli.collins302@mail.test|217 River Rd|After-hours pickup|1
+303|Michael Brooks|555-1303|michael.brooks303@mail.test|249 Harbor Rd|Warranty work|1
+304|Charlotte Kim|555-1304|charlotte.kim304@mail.test|513 Oak Ave|Warranty work|1
+305|Maria James|555-1305|maria.james305@mail.test|437 Highland Ave|Military discount|1
+306|Dominic Green|555-1306|dominic.green306@mail.test|776 Lakeview|Student discount|1
+307|Joseph Gray|555-1307|joseph.gray307@mail.test|441 Highland Ave|After-hours pickup|1
+308|Noah Price|555-1308|noah.price308@mail.test|344 Elm St|Wait in lounge|1
+309|Sofia Hassan|555-1309|sofia.hassan309@mail.test|647 River Rd||1
+310|Matthew Brooks|555-1310|matthew.brooks310@mail.test|457 Main St|Parts special order|1
+311|Jordan Walker|555-1311|jordan.walker311@mail.test|472 Industrial Pkwy|Wait in lounge|1
+312|Ethan Mitchell|555-1312|ethan.mitchell312@mail.test|444 Lakeview|After-hours pickup|1
+313|Jordan Rossi|555-1313|jordan.rossi313@mail.test|333 Washington Ave|Student discount|1
+314|Julian Scott|555-1314|julian.scott314@mail.test|36 Church St|Fleet account|1
+315|Noah Ramirez|555-1315|noah.ramirez315@mail.test|303 Elm St|Cash buyer|1
+316|Mason Jackson|555-1316|mason.jackson316@mail.test|42 Maple Ct|Local delivery OK|1
+317|Harper Richardson|555-1317|harper.richardson317@mail.test|499 Depot St|Fleet account|1
+318|Nora Turner|555-1318|nora.turner318@mail.test|767 Main St|Fleet account|1
+319|Zoey Walker|555-1319|zoey.walker319@mail.test|722 Church St|Corporate PO required|1
+320|Violet Wright 320|555-1320|violet.wright320@mail.test|416 Main St|Needs inspection sticker|1
+321|Anthony Flores|555-1321|anthony.flores321@mail.test|693 Church St||1
+322|Diego Gonzalez|555-1322|diego.gonzalez322@mail.test|889 Depot St|Needs inspection sticker|1
+323|Gabriel Kowalski|555-1323|gabriel.kowalski323@mail.test|649 Sunset Blvd|Warranty work|1
+324|Sofia Robinson|555-1324|sofia.robinson324@mail.test|212 Ridgeway|Text before calling|1
+325|Olivia Martinez|555-1325|olivia.martinez325@mail.test|501 Highland Ave||1
+326|Lucas Martin|555-1326|lucas.martin326@mail.test|161 Depot St|Repeat customer|1
+327|William Sanchez|555-1327|william.sanchez327@mail.test|170 Maple Ct||1
+328|Adrian Bennett|555-1328|adrian.bennett328@mail.test|167 Depot St|Military discount|1
+329|Christopher Stewart|555-1329|christopher.stewart329@mail.test|325 Depot St|Local delivery OK|1
+330|Bella Bradley|555-1330|bella.bradley330@mail.test|235 Industrial Pkwy|Shuttle requested|1
+331|Kelly Clark|555-1331|kelly.clark331@mail.test|479 Maple Ct|Text before calling|1
+332|Charlotte Hassan|555-1332|charlotte.hassan332@mail.test|934 Orchard Ln|After-hours pickup|1
+333|Luke Wood|555-1333|luke.wood333@mail.test|57 Highland Ave||0
+334|Brian Cox|555-1334|brian.cox334@mail.test|503 Depot St|Student discount|1
+335|Isaac Gray|555-1335|isaac.gray335@mail.test|303 Industrial Pkwy|Local delivery OK|1
+336|Sofia Flores|555-1336|sofia.flores336@mail.test|444 Elm St|Corporate PO required|1
+337|Stella Jenkins|555-1337|stella.jenkins337@mail.test|688 Main St|Repeat customer|0
+338|Priya Wright|555-1338|priya.wright338@mail.test|701 Industrial Pkwy|Prefers morning drop-off|1
+339|Diego James|555-1339|diego.james339@mail.test|275 Ridgeway||1
+340|Aisha Diaz|555-1340|aisha.diaz340@mail.test|644 Mill Rd|Local delivery OK|1
+341|Ava Long|555-1341|ava.long341@mail.test|500 Pine Blvd|Fleet account|1
+342|Harper Hernandez|555-1342|harper.hernandez342@mail.test|486 Sunset Blvd|Prefers morning drop-off|1
+343|Kelly Nelson|555-1343|kelly.nelson343@mail.test|357 Mill Rd|Local delivery OK|1
+344|Addison Young|555-1344|addison.young344@mail.test|818 Cedar Ln|Looking at used SUVs|1
+345|Chris Jackson|555-1345|chris.jackson345@mail.test|486 Sunset Blvd|Fleet account|1
+346|John Ward|555-1346|john.ward346@mail.test|719 Highland Ave|Looking at used SUVs|1
+347|Evelyn Reed|555-1347|evelyn.reed347@mail.test|794 Pine Blvd|Looking at used SUVs|1
+348|Caleb Walker|555-1348|caleb.walker348@mail.test|634 Park Place|VIP waiter|1
+349|Audrey Ramirez|555-1349|audrey.ramirez349@mail.test|104 Lincoln Way|Shuttle requested|1
+350|Luke Campbell|555-1350|luke.campbell350@mail.test|802 Industrial Pkwy|Prefers morning drop-off|1
+351|Zoe Torres|555-1351|zoe.torres351@mail.test|96 Ridgeway|Looking at used SUVs|1
+352|Zoey Thompson|555-1352|zoey.thompson352@mail.test|484 Church St|Local delivery OK|1
+353|Tina Henderson|555-1353|tina.henderson353@mail.test|327 Pine Blvd|Warranty work|1
+354|Leah Adams|555-1354|leah.adams354@mail.test|379 River Rd|Fleet account|1
+355|Audrey Wilson|555-1355|audrey.wilson355@mail.test|256 River Rd|Corporate PO required|1
+356|Victoria Young|555-1356|victoria.young356@mail.test|545 Depot St|Warranty work|1
+357|Mike Whitaker|555-1357|mike.whitaker357@mail.test|417 Elm St|VIP waiter|1
+358|Joshua Whitaker|555-1358|joshua.whitaker358@mail.test|538 Industrial Pkwy|Needs inspection sticker|1
+359|Dylan Ramirez|555-1359|dylan.ramirez359@mail.test|246 Orchard Ln|After-hours pickup|1
+360|Emily Ramirez|555-1360|emily.ramirez360@mail.test|59 Washington Ave|Warranty work|1
+361|Helen Morales|555-1361|helen.morales361@mail.test|97 Cedar Ln|Parts special order|1
+362|Eleanor Cooper|555-1362|eleanor.cooper362@mail.test|131 Sunset Blvd|Student discount|1
+363|Addison Bennett|555-1363|addison.bennett363@mail.test|958 Maple Ct|Warranty work|1
+364|Owen Peterson|555-1364|owen.peterson364@mail.test|615 Bay Rd|Cash buyer|1
+365|Charlotte Diaz|555-1365|charlotte.diaz365@mail.test|878 Harbor Rd|After-hours pickup|1
+366|Sara Nguyen|555-1366|sara.nguyen366@mail.test|277 Park Place|Wait in lounge|1
+367|Nolan Ross|555-1367|nolan.ross367@mail.test|607 Main St|Needs inspection sticker|1
+368|Chloe Clark|555-1368|chloe.clark368@mail.test|550 Main St|Corporate PO required|1
+369|Dominic Gutierrez|555-1369|dominic.gutierrez369@mail.test|702 Depot St|Looking at used SUVs|1
+370|Priya Richardson|555-1370|priya.richardson370@mail.test|788 Pine Blvd|Local delivery OK|1
+371|Sofia Brooks|555-1371|sofia.brooks371@mail.test|898 Mill Rd|Local delivery OK|1
+372|Caleb Ramirez|555-1372|caleb.ramirez372@mail.test|585 Lincoln Way|Text before calling|1
+373|Nathan Myers|555-1373|nathan.myers373@mail.test|483 Main St||1
+374|Tom Santos|555-1374|tom.santos374@mail.test|514 River Rd|Looking at used SUVs|1
+375|Mateo Allen|555-1375|mateo.allen375@mail.test|441 Valley Dr|Military discount|1
+376|Victoria Gutierrez|555-1376|victoria.gutierrez376@mail.test|679 Orchard Ln|Cash buyer|1
+377|Isaac Clark|555-1377|isaac.clark377@mail.test|575 Mill Rd|Shuttle requested|1
+378|John Bailey|555-1378|john.bailey378@mail.test|989 Bay Rd|Looking at used SUVs|1
+379|Eleanor Bell|555-1379|eleanor.bell379@mail.test|786 Mill Rd|AAA member|1
+380|Skylar Henderson|555-1380|skylar.henderson380@mail.test|940 Harbor Rd|Wait in lounge|1
+381|Ella Reed|555-1381|ella.reed381@mail.test|646 Valley Dr|Prefers morning drop-off|1
+382|William Chen|555-1382|william.chen382@mail.test|61 Ridgeway|Corporate PO required|1
+383|Riley Gutierrez|555-1383|riley.gutierrez383@mail.test|603 River Rd||1
+384|Alexander Hughes|555-1384|alexander.hughes384@mail.test|148 Oak Ave|Shuttle requested|1
+385|Lisa OBrien|555-1385|lisa.obrien385@mail.test|218 River Rd|Student discount|1
+386|Aurora Whitaker|555-1386|aurora.whitaker386@mail.test|64 Cedar Ln|Student discount|1
+387|Brooklyn Rivera 387|555-1387|brooklyn.rivera387@mail.test|587 Lakeview|Prefers morning drop-off|1
+388|Harper Cook|555-1388|harper.cook388@mail.test|745 Highland Ave|Warranty work|1
+389|Helen Baker|555-1389|helen.baker389@mail.test|149 Sunset Blvd|Text before calling|1
+390|Lucas Phillips|555-1390|lucas.phillips390@mail.test|938 Bay Rd|Local delivery OK|1
+391|Everly Brooks|555-1391|everly.brooks391@mail.test|805 Depot St||1
+392|Addison Cook|555-1392|addison.cook392@mail.test|19 Industrial Pkwy||1
+393|Alexander Brooks|555-1393|alexander.brooks393@mail.test|895 Bay Rd|Parts special order|1
+394|Maria Butler|555-1394|maria.butler394@mail.test|320 Mill Rd|Fleet account|1
+395|Priya Hernandez|555-1395|priya.hernandez395@mail.test|505 Sunset Blvd|Student discount|1
+396|Lucy Perry|555-1396|lucy.perry396@mail.test|40 Lincoln Way|Needs inspection sticker|1
+397|Mike Bennett|555-1397|mike.bennett397@mail.test|209 Park Place|Wait in lounge|1
+398|Brooklyn OBrien|555-1398|brooklyn.obrien398@mail.test|818 Ridgeway|Parts special order|1
+399|Audrey Bennett|555-1399|audrey.bennett399@mail.test|702 Cedar Ln|Warranty work|1
+400|Mike Gomez|555-1400|mike.gomez400@mail.test|108 Ridgeway|Text before calling|1
+401|Noah Rahman|555-1401|noah.rahman401@mail.test|437 Cedar Ln|AAA member|1
+402|Abigail Hernandez|555-1402|abigail.hernandez402@mail.test|218 Harbor Rd|Local delivery OK|1
+403|Priya Barnes|555-1403|priya.barnes403@mail.test|672 Valley Dr|Needs inspection sticker|1
+404|Diego Park|555-1404|diego.park404@mail.test|114 Lakeview|Local delivery OK|1
+405|Ella Ramirez|555-1405|ella.ramirez405@mail.test|993 Elm St|AAA member|1
+406|William James|555-1406|william.james406@mail.test|272 Park Place|Text before calling|1
+407|Diego Richardson|555-1407|diego.richardson407@mail.test|263 Washington Ave|Parts special order|1
+408|Owen Nelson|555-1408|owen.nelson408@mail.test|975 Pine Blvd|Text before calling|1
+409|Josiah Bell|555-1409|josiah.bell409@mail.test|685 Lincoln Way||1
+410|Violet Murphy|555-1410|violet.murphy410@mail.test|167 Oak Ave|Repeat customer|1
+411|Andrew Morris|555-1411|andrew.morris411@mail.test|869 Industrial Pkwy|Student discount|1
+412|David Bailey|555-1412|david.bailey412@mail.test|136 Oak Ave|Parts special order|1
+413|Andrew Harris|555-1413|andrew.harris413@mail.test|825 Maple Ct|Fleet account|1
+414|Helen Hughes|555-1414|helen.hughes414@mail.test|843 Lakeview|Local delivery OK|1
+415|Violet Peterson 415|555-1415|violet.peterson415@mail.test|782 Harbor Rd||1
+416|Everly Foster|555-1416|everly.foster416@mail.test|789 Main St|Repeat customer|1
+417|Christopher Hughes|555-1417|christopher.hughes417@mail.test|130 Valley Dr||1
+418|Bella Patel|555-1418|bella.patel418@mail.test|447 Ridgeway||1
+419|Brooklyn Reyes|555-1419|brooklyn.reyes419@mail.test|141 Maple Ct|Cash buyer|1
+420|Zoe Myers|555-1420|zoe.myers420@mail.test|405 Park Place|AAA member|1
+421|Olivia Moore|555-1421|olivia.moore421@mail.test|897 Harbor Rd|Warranty work|1
+422|Andre Bradley|555-1422|andre.bradley422@mail.test|279 Main St|Repeat customer|1
+423|Andrew Sullivan|555-1423|andrew.sullivan423@mail.test|13 Oak Ave|Military discount|1
+424|Addison Cooper|555-1424|addison.cooper424@mail.test|747 Industrial Pkwy|Military discount|1
+425|Isabella Peterson|555-1425|isabella.peterson425@mail.test|320 Harbor Rd|Fleet account|1
+426|Maria Bell|555-1426|maria.bell426@mail.test|169 Industrial Pkwy|Prefers morning drop-off|1
+427|Chris Perry|555-1427|chris.perry427@mail.test|225 Depot St|Repeat customer|1
+428|Sara Watson|555-1428|sara.watson428@mail.test|128 Depot St|Warranty work|1
+429|Violet Morales|555-1429|violet.morales429@mail.test|378 Park Place|Text before calling|1
+430|Benjamin Kowalski|555-1430|benjamin.kowalski430@mail.test|75 Church St|Parts special order|1
+431|Audrey Garcia|555-1431|audrey.garcia431@mail.test|924 Church St|Prefers morning drop-off|1
+432|Owen Perez|555-1432|owen.perez432@mail.test|101 Lincoln Way||1
+433|Abigail Allen|555-1433|abigail.allen433@mail.test|482 Industrial Pkwy||1
+434|John Jackson|555-1434|john.jackson434@mail.test|424 Ridgeway|Parts special order|1
+435|Mason Thompson|555-1435|mason.thompson435@mail.test|390 Oak Ave||1
+436|Victoria Foster|555-1436|victoria.foster436@mail.test|542 Pine Blvd|AAA member|1
+437|Aria Russell|555-1437|aria.russell437@mail.test|34 Valley Dr|Wait in lounge|1
+438|Liam Hernandez|555-1438|liam.hernandez438@mail.test|76 Valley Dr|Military discount|1
+439|Lucas OBrien|555-1439|lucas.obrien439@mail.test|586 Cedar Ln|VIP waiter|1
+440|Julian Torres|555-1440|julian.torres440@mail.test|716 Park Place|Student discount|1
+441|Eli OBrien|555-1441|eli.obrien441@mail.test|121 Depot St||1
+442|Claire Campbell|555-1442|claire.campbell442@mail.test|168 Maple Ct|Repeat customer|1
+443|Alexander Rogers|555-1443|alexander.rogers443@mail.test|953 Valley Dr|Parts special order|1
+444|Luna Garcia|555-1444|luna.garcia444@mail.test|606 Main St|Needs inspection sticker|1
+445|Luna Rivera 445|555-1445|luna.rivera445@mail.test|725 Depot St|Corporate PO required|1
+446|Grace Kowalski|555-1446|grace.kowalski446@mail.test|963 Depot St|Shuttle requested|1
+447|Grace Edwards|555-1447|grace.edwards447@mail.test|434 Lakeview|Shuttle requested|1
+448|Nolan Evans|555-1448|nolan.evans448@mail.test|721 Church St|Wait in lounge|1
+449|Hazel Watson|555-1449|hazel.watson449@mail.test|346 River Rd|Local delivery OK|1
+450|Daniel Santos|555-1450|daniel.santos450@mail.test|705 Main St|Wait in lounge|0
+451|Helen OBrien|555-1451|helen.obrien451@mail.test|976 Valley Dr|Student discount|1
+452|Noah Hughes|555-1452|noah.hughes452@mail.test|951 Main St|Cash buyer|1
+453|Dylan Bennett|555-1453|dylan.bennett453@mail.test|583 Cedar Ln|Student discount|1
+454|Emily Thomas|555-1454|emily.thomas454@mail.test|644 Orchard Ln|Warranty work|1
+455|Audrey Wilson|555-1455|audrey.wilson455@mail.test|656 Harbor Rd|Needs inspection sticker|1
+456|Robert Gonzalez|555-1456|robert.gonzalez456@mail.test|83 Church St|Shuttle requested|1
+457|Joseph Cook|555-1457|joseph.cook457@mail.test|789 Oak Ave||1
+458|Leah Bradley|555-1458|leah.bradley458@mail.test|983 Highland Ave|Text before calling|1
+459|Ava Russell|555-1459|ava.russell459@mail.test|438 Washington Ave|Local delivery OK|1
+460|Chloe Anderson|555-1460|chloe.anderson460@mail.test|496 Depot St|Parts special order|1
+461|Ava Bailey|555-1461|ava.bailey461@mail.test|267 River Rd|Text before calling|1
+462|Skylar Allen|555-1462|skylar.allen462@mail.test|371 Depot St|VIP waiter|1
+463|Hannah Reed|555-1463|hannah.reed463@mail.test|236 Highland Ave|Corporate PO required|1
+464|Grace Campbell|555-1464|grace.campbell464@mail.test|468 Orchard Ln|Text before calling|1
+465|Lucy Butler|555-1465|lucy.butler465@mail.test|382 Pine Blvd|Parts special order|1
+466|Mateo Lopez|555-1466|mateo.lopez466@mail.test|737 Mill Rd|AAA member|1
+467|Michael Ortiz|555-1467|michael.ortiz467@mail.test|331 Main St|Repeat customer|1
+468|Abigail King|555-1468|abigail.king468@mail.test|291 Church St|Text before calling|1
+469|Scarlett Kowalski|555-1469|scarlett.kowalski469@mail.test|830 Orchard Ln|Text before calling|1
+470|Ava Rossi|555-1470|ava.rossi470@mail.test|663 Industrial Pkwy|After-hours pickup|1
+471|Violet Moore|555-1471|violet.moore471@mail.test|354 Park Place||1
+472|Evelyn Santos|555-1472|evelyn.santos472@mail.test|80 Cedar Ln|Prefers morning drop-off|1
+473|Lily Watson|555-1473|lily.watson473@mail.test|954 Ridgeway|Military discount|1
+474|Isaac Kelly|555-1474|isaac.kelly474@mail.test|408 Maple Ct|Local delivery OK|1
+475|John Bailey|555-1475|john.bailey475@mail.test|543 Washington Ave|Warranty work|1
+476|Samuel Wilson|555-1476|samuel.wilson476@mail.test|325 Elm St|Looking at used SUVs|1
+477|Dylan Nguyen|555-1477|dylan.nguyen477@mail.test|556 Lincoln Way|Prefers morning drop-off|1
+478|Ella Scott|555-1478|ella.scott478@mail.test|528 Ridgeway|Warranty work|1
+479|Abigail Adams|555-1479|abigail.adams479@mail.test|764 Pine Blvd||1
+480|Andrew Torres|555-1480|andrew.torres480@mail.test|975 Industrial Pkwy|Cash buyer|1
+481|Scarlett Cooper|555-1481|scarlett.cooper481@mail.test|788 Harbor Rd|Military discount|1
+482|Tom Allen|555-1482|tom.allen482@mail.test|959 Cedar Ln||1
+483|Michael Russell|555-1483|michael.russell483@mail.test|713 Sunset Blvd|Student discount|1
+484|Caleb Gray|555-1484|caleb.gray484@mail.test|354 Ridgeway|Cash buyer|1
+485|Lucas Anderson|555-1485|lucas.anderson485@mail.test|485 Pine Blvd||1
+486|Emily Moore|555-1486|emily.moore486@mail.test|865 Park Place|Local delivery OK|1
+487|Chris Barnes|555-1487|chris.barnes487@mail.test|700 Bay Rd|Military discount|1
+488|Marcus Kim|555-1488|marcus.kim488@mail.test|366 Oak Ave|Parts special order|1
+489|Joshua Hernandez|555-1489|joshua.hernandez489@mail.test|49 Main St|AAA member|1
+490|Grace Martinez|555-1490|grace.martinez490@mail.test|360 Oak Ave|Parts special order|1
+491|Josiah Taylor|555-1491|josiah.taylor491@mail.test|556 Elm St|AAA member|1
+492|Hazel Powell|555-1492|hazel.powell492@mail.test|635 Elm St|Military discount|1
+493|Robert Gray|555-1493|robert.gray493@mail.test|500 Main St|AAA member|1
+494|Everly Nguyen|555-1494|everly.nguyen494@mail.test|686 Pine Blvd|Fleet account|1
+495|Emily Taylor|555-1495|emily.taylor495@mail.test|38 Church St|Needs inspection sticker|1
+496|Chloe Moore|555-1496|chloe.moore496@mail.test|817 Ridgeway|Wait in lounge|1
+497|Joseph Lee|555-1497|joseph.lee497@mail.test|346 Lincoln Way|Warranty work|1
+498|Chloe Turner|555-1498|chloe.turner498@mail.test|890 Orchard Ln|Cash buyer|1
+499|Daniel Young|555-1499|daniel.young499@mail.test|844 Depot St|Warranty work|1
+500|Nolan Hughes|555-1500|nolan.hughes500@mail.test|702 Maple Ct|Repeat customer|1
+501|Adrian Sanders|555-1501|adrian.sanders501@mail.test|269 Elm St||1
+502|Luna Garcia|555-1502|luna.garcia502@mail.test|364 Elm St|Wait in lounge|1
+503|Leah Cook|555-1503|leah.cook503@mail.test|92 Mill Rd||1
+504|Priya Robinson|555-1504|priya.robinson504@mail.test|353 Harbor Rd|Military discount|1
+505|Matthew Collins 505|555-1505|matthew.collins505@mail.test|634 Ridgeway|Local delivery OK|1
+506|Ella Howard|555-1506|ella.howard506@mail.test|909 Main St|Repeat customer|1
+507|Chen Torres|555-1507|chen.torres507@mail.test|583 Church St|Student discount|1
+508|Matthew Martin|555-1508|matthew.martin508@mail.test|633 River Rd|Shuttle requested|1
+509|Adrian OBrien|555-1509|adrian.obrien509@mail.test|331 Lincoln Way|AAA member|1
+510|Brian Roberts|555-1510|brian.roberts510@mail.test|187 Park Place||1
+511|Joseph Henderson|555-1511|joseph.henderson511@mail.test|116 Highland Ave|AAA member|1
+512|Ryan Chen|555-1512|ryan.chen512@mail.test|195 Church St||1
+513|Bella Harris|555-1513|bella.harris513@mail.test|666 River Rd||1
+514|Lily Henderson|555-1514|lily.henderson514@mail.test|32 Harbor Rd|AAA member|1
+515|Isabella Collins|555-1515|isabella.collins515@mail.test|737 Pine Blvd|Text before calling|1
+516|Mike Rogers|555-1516|mike.rogers516@mail.test|570 Cedar Ln|Repeat customer|1
+517|Hannah Young|555-1517|hannah.young517@mail.test|455 Park Place|Shuttle requested|1
+518|Helen Foster|555-1518|helen.foster518@mail.test|641 Pine Blvd|Wait in lounge|1
+519|Caleb Adams|555-1519|caleb.adams519@mail.test|304 Industrial Pkwy|Needs inspection sticker|0
+520|James Lewis|555-1520|james.lewis520@mail.test|706 Sunset Blvd|Looking at used SUVs|1
+521|Charles Myers|555-1521|charles.myers521@mail.test|770 Lakeview|Military discount|1
+522|Lisa Collins|555-1522|lisa.collins522@mail.test|848 Lakeview|Needs inspection sticker|1
+523|Julian Murphy|555-1523|julian.murphy523@mail.test|959 Lincoln Way||1
+524|Scarlett Moore|555-1524|scarlett.moore524@mail.test|204 Cedar Ln|Prefers morning drop-off|0
+525|Dominic Foster|555-1525|dominic.foster525@mail.test|603 Lakeview||1
+526|Ethan Sullivan|555-1526|ethan.sullivan526@mail.test|918 Park Place|Parts special order|1
+527|Aaron Nguyen|555-1527|aaron.nguyen527@mail.test|875 Main St|Shuttle requested|1
+528|Mason Cooper|555-1528|mason.cooper528@mail.test|321 Mill Rd|Military discount|1
+529|Owen Gonzalez|555-1529|owen.gonzalez529@mail.test|682 Ridgeway|Prefers morning drop-off|1
+530|Owen Powell|555-1530|owen.powell530@mail.test|199 Cedar Ln|Needs inspection sticker|1
+531|Lisa Okonkwo|555-1531|lisa.okonkwo531@mail.test|62 Harbor Rd||1
+532|Marcus Nguyen|555-1532|marcus.nguyen532@mail.test|377 Park Place|Warranty work|1
+533|Skylar Fisher|555-1533|skylar.fisher533@mail.test|323 Lincoln Way|Warranty work|1
+534|Aaron Foster|555-1534|aaron.foster534@mail.test|776 Harbor Rd|Shuttle requested|1
+535|Adrian Long|555-1535|adrian.long535@mail.test|529 Park Place||1
+536|Emma Murphy|555-1536|emma.murphy536@mail.test|978 Bay Rd|AAA member|1
+537|Paisley Peterson|555-1537|paisley.peterson537@mail.test|760 Main St|After-hours pickup|1
+538|Josiah Gray|555-1538|josiah.gray538@mail.test|418 Main St|Military discount|1
+539|Kelly Walker|555-1539|kelly.walker539@mail.test|650 River Rd||1
+540|Brian Mitchell|555-1540|brian.mitchell540@mail.test|439 Ridgeway|VIP waiter|1
+541|Matthew Gonzalez|555-1541|matthew.gonzalez541@mail.test|537 River Rd|Wait in lounge|1
+542|Daniel Wright|555-1542|daniel.wright542@mail.test|188 Depot St|Parts special order|1
+543|Diego OBrien|555-1543|diego.obrien543@mail.test|534 Church St|Warranty work|1
+544|Luna Foster|555-1544|luna.foster544@mail.test|985 Highland Ave|Military discount|1
+545|Ryan Flores|555-1545|ryan.flores545@mail.test|728 Cedar Ln|Fleet account|1
+546|Joshua Sanchez|555-1546|joshua.sanchez546@mail.test|961 Elm St|Corporate PO required|1
+547|Violet Thompson|555-1547|violet.thompson547@mail.test|861 Sunset Blvd|Local delivery OK|1
+548|Jamal Wilson|555-1548|jamal.wilson548@mail.test|172 Industrial Pkwy|Student discount|1
+549|Mateo Wright|555-1549|mateo.wright549@mail.test|741 Park Place||1
+550|Liam Patel|555-1550|liam.patel550@mail.test|822 Harbor Rd|Wait in lounge|1
+551|Nadia Turner|555-1551|nadia.turner551@mail.test|80 River Rd||1
+552|Lucy Gray|555-1552|lucy.gray552@mail.test|265 Sunset Blvd|Parts special order|0
+553|William Brooks|555-1553|william.brooks553@mail.test|69 Main St|AAA member|1
+554|John Brooks|555-1554|john.brooks554@mail.test|978 Park Place|Looking at used SUVs|1
+555|Brian Cook|555-1555|brian.cook555@mail.test|315 River Rd|Text before calling|1
+556|Alexander OBrien|555-1556|alexander.obrien556@mail.test|594 Lincoln Way|Fleet account|1
+557|Isabella Cruz|555-1557|isabella.cruz557@mail.test|622 Oak Ave|Shuttle requested|1
+558|Matthew Cooper|555-1558|matthew.cooper558@mail.test|123 Depot St|Shuttle requested|1
+559|Everly Watson|555-1559|everly.watson559@mail.test|6 River Rd|Corporate PO required|1
+560|Natalie Moore|555-1560|natalie.moore560@mail.test|176 Orchard Ln|Corporate PO required|1
+561|Caleb Rossi|555-1561|caleb.rossi561@mail.test|998 Lakeview|Looking at used SUVs|1
+562|Savannah Scott|555-1562|savannah.scott562@mail.test|52 Oak Ave|AAA member|1
+563|Samuel Morgan|555-1563|samuel.morgan563@mail.test|270 Sunset Blvd|Corporate PO required|1
+564|Adrian Nguyen|555-1564|adrian.nguyen564@mail.test|397 Depot St||1
+565|Olivia Thompson|555-1565|olivia.thompson565@mail.test|946 Elm St|Cash buyer|1
+566|Jamal Rivera|555-1566|jamal.rivera566@mail.test|900 Washington Ave|Shuttle requested|1
+567|Paisley Long|555-1567|paisley.long567@mail.test|543 Industrial Pkwy|Student discount|1
+568|Nadia Long|555-1568|nadia.long568@mail.test|593 Ridgeway|VIP waiter|1
+569|Leah Morales|555-1569|leah.morales569@mail.test|902 Pine Blvd|Text before calling|1
+570|Riley Hassan|555-1570|riley.hassan570@mail.test|98 Elm St|Repeat customer|1
+571|David James|555-1571|david.james571@mail.test|885 Elm St|Corporate PO required|1
+572|Isabella Torres|555-1572|isabella.torres572@mail.test|854 Church St|Needs inspection sticker|1
+573|Marcus Moore|555-1573|marcus.moore573@mail.test|209 Harbor Rd|Cash buyer|1
+574|Zoe Sanchez|555-1574|zoe.sanchez574@mail.test|979 Maple Ct|VIP waiter|1
+575|Audrey Lopez|555-1575|audrey.lopez575@mail.test|182 Pine Blvd|Looking at used SUVs|0
+576|Liam Diaz|555-1576|liam.diaz576@mail.test|329 Mill Rd|Local delivery OK|1
+577|Benjamin Edwards|555-1577|benjamin.edwards577@mail.test|382 Ridgeway|Repeat customer|1
+578|Lucas Diaz|555-1578|lucas.diaz578@mail.test|45 Pine Blvd|Wait in lounge|1
+579|Michael Rivera|555-1579|michael.rivera579@mail.test|126 Oak Ave|Local delivery OK|1
+580|James Adams|555-1580|james.adams580@mail.test|220 Orchard Ln|Corporate PO required|1
+581|Aisha Clark|555-1581|aisha.clark581@mail.test|732 Elm St|Parts special order|1
+582|Ava Cox|555-1582|ava.cox582@mail.test|927 Lakeview||1
+583|Chloe Bradley|555-1583|chloe.bradley583@mail.test|838 Sunset Blvd|After-hours pickup|1
+584|Lucy Cox|555-1584|lucy.cox584@mail.test|844 Cedar Ln|Parts special order|1
+585|Chloe Butler|555-1585|chloe.butler585@mail.test|909 Oak Ave|Student discount|1
+586|Ava Gray 586|555-1586|ava.gray586@mail.test|466 Maple Ct|VIP waiter|1
+587|Emma Whitaker|555-1587|emma.whitaker587@mail.test|906 Lakeview|Text before calling|1
+588|Chen Martin|555-1588|chen.martin588@mail.test|432 Ridgeway|Corporate PO required|1
+589|John Evans|555-1589|john.evans589@mail.test|816 Ridgeway|Prefers morning drop-off|1
+590|Luke Watson|555-1590|luke.watson590@mail.test|739 Church St|Student discount|1
+591|Sofia Mitchell|555-1591|sofia.mitchell591@mail.test|656 Washington Ave|Shuttle requested|1
+592|Lucy Wright|555-1592|lucy.wright592@mail.test|387 Washington Ave|AAA member|1
+593|Adrian Hassan|555-1593|adrian.hassan593@mail.test|760 Bay Rd|Looking at used SUVs|1
+594|Hazel Young|555-1594|hazel.young594@mail.test|270 Lakeview|Prefers morning drop-off|1
+595|Aria Parker|555-1595|aria.parker595@mail.test|607 Depot St|After-hours pickup|1
+596|Luna Ward|555-1596|luna.ward596@mail.test|175 Highland Ave|Repeat customer|1
+597|Adrian Diaz|555-1597|adrian.diaz597@mail.test|813 Ridgeway|Shuttle requested|1
+598|Leah Bailey|555-1598|leah.bailey598@mail.test|136 Harbor Rd||1
+599|David Bailey|555-1599|david.bailey599@mail.test|597 Valley Dr|AAA member|1
+600|Tina Thompson|555-1600|tina.thompson600@mail.test|634 Sunset Blvd|Student discount|1
+601|Adrian Evans 601|555-1601|adrian.evans601@mail.test|720 Park Place|Shuttle requested|1
+602|Chris Peterson|555-1602|chris.peterson602@mail.test|515 Lincoln Way|Repeat customer|1
+603|Samuel Watson|555-1603|samuel.watson603@mail.test|999 Main St|Corporate PO required|1
+604|Paisley Peterson|555-1604|paisley.peterson604@mail.test|493 Pine Blvd|Wait in lounge|1
+605|Lucas Reed|555-1605|lucas.reed605@mail.test|542 Main St|Wait in lounge|1
+606|Tom Shah|555-1606|tom.shah606@mail.test|916 Lakeview|Cash buyer|1
+607|Isabella Diaz|555-1607|isabella.diaz607@mail.test|533 Park Place|Local delivery OK|1
+608|Daniel White|555-1608|daniel.white608@mail.test|373 Oak Ave|AAA member|1
+609|Luke Patel|555-1609|luke.patel609@mail.test|369 River Rd||1
+610|Harper Brooks|555-1610|harper.brooks610@mail.test|36 Lakeview|Shuttle requested|1
+611|Stella Stewart|555-1611|stella.stewart611@mail.test|892 Industrial Pkwy|Cash buyer|1
+612|Gabriel Walker 612|555-1612|gabriel.walker612@mail.test|889 Church St|Shuttle requested|1
+613|Zoe Reyes|555-1613|zoe.reyes613@mail.test|780 Highland Ave|Military discount|1
+614|Chen Wilson|555-1614|chen.wilson614@mail.test|594 Depot St|Parts special order|1
+615|Zoey Wilson|555-1615|zoey.wilson615@mail.test|665 Sunset Blvd|Text before calling|1
+616|Ethan Sanders|555-1616|ethan.sanders616@mail.test|439 Lincoln Way|VIP waiter|0
+617|Andre Patel 617|555-1617|andre.patel617@mail.test|917 Church St|Cash buyer|1
+618|Lucas Thomas|555-1618|lucas.thomas618@mail.test|889 Orchard Ln|Student discount|1
+619|Eli Park|555-1619|eli.park619@mail.test|629 Lincoln Way|Military discount|1
+620|Lily Reed|555-1620|lily.reed620@mail.test|44 Sunset Blvd|Prefers morning drop-off|1
+621|Isaac Adams|555-1621|isaac.adams621@mail.test|596 Main St|Prefers morning drop-off|1
+622|Owen Morris|555-1622|owen.morris622@mail.test|968 Lakeview|Cash buyer|1
+623|Luke Barnes|555-1623|luke.barnes623@mail.test|275 Depot St|Corporate PO required|1
+624|David King|555-1624|david.king624@mail.test|856 Industrial Pkwy|AAA member|1
+625|Kelly Phillips|555-1625|kelly.phillips625@mail.test|403 Main St|Student discount|1
+626|Tom Lopez|555-1626|tom.lopez626@mail.test|706 Oak Ave|Warranty work|1
+627|Lucy Thomas|555-1627|lucy.thomas627@mail.test|575 Lakeview||1
+628|Violet Morgan|555-1628|violet.morgan628@mail.test|816 Park Place|Text before calling|1
+629|Nolan Cox|555-1629|nolan.cox629@mail.test|800 Lincoln Way|Needs inspection sticker|1
+630|Daniel Alvarez|555-1630|daniel.alvarez630@mail.test|902 Lakeview|Shuttle requested|1
+631|Leah Taylor 631|555-1631|leah.taylor631@mail.test|327 Church St|Military discount|1
+632|Mateo Long|555-1632|mateo.long632@mail.test|682 Maple Ct|Corporate PO required|1
+633|Michael Collins|555-1633|michael.collins633@mail.test|112 Bay Rd|Needs inspection sticker|1
+634|Julian Garcia|555-1634|julian.garcia634@mail.test|655 Mill Rd|Text before calling|0
+635|William Cruz|555-1635|william.cruz635@mail.test|459 Maple Ct|Parts special order|1
+636|William Ortiz|555-1636|william.ortiz636@mail.test|162 Oak Ave||1
+637|Priya Howard|555-1637|priya.howard637@mail.test|878 Washington Ave|After-hours pickup|1
+638|Zoe Adams|555-1638|zoe.adams638@mail.test|124 Sunset Blvd||1
+639|Mia Hernandez|555-1639|mia.hernandez639@mail.test|540 Lakeview|VIP waiter|1
+640|Andre Peterson|555-1640|andre.peterson640@mail.test|943 Mill Rd|Fleet account|1
+641|Natalie Garcia|555-1641|natalie.garcia641@mail.test|584 Maple Ct|After-hours pickup|1
+642|Nadia Thomas|555-1642|nadia.thomas642@mail.test|511 River Rd|Fleet account|1
+643|Violet Reyes|555-1643|violet.reyes643@mail.test|897 Church St|VIP waiter|1
+644|Audrey Gray|555-1644|audrey.gray644@mail.test|278 Park Place|Local delivery OK|1
+645|Paisley Foster|555-1645|paisley.foster645@mail.test|887 River Rd||1
+646|Josiah Brooks|555-1646|josiah.brooks646@mail.test|635 Mill Rd||1
+647|Mia Reyes|555-1647|mia.reyes647@mail.test|182 Lincoln Way||1
+648|Sofia Morales|555-1648|sofia.morales648@mail.test|448 Mill Rd|Repeat customer|1
+649|David Morris|555-1649|david.morris649@mail.test|710 Ridgeway|Warranty work|1
+650|Angela Jenkins|555-1650|angela.jenkins650@mail.test|971 Orchard Ln|VIP waiter|1
+651|Robert Perez|555-1651|robert.perez651@mail.test|85 Cedar Ln|Warranty work|1
+652|Luke Taylor|555-1652|luke.taylor652@mail.test|805 Bay Rd|Warranty work|1
+653|Tom Thompson 653|555-1653|tom.thompson653@mail.test|982 Industrial Pkwy|Text before calling|1
+654|Mike Brooks 654|555-1654|mike.brooks654@mail.test|381 Bay Rd|Prefers morning drop-off|1
+655|Mia Foster 655|555-1655|mia.foster655@mail.test|379 Elm St|Local delivery OK|1
+656|Samuel Brooks|555-1656|samuel.brooks656@mail.test|77 Highland Ave|Text before calling|1
+657|Everly Robinson|555-1657|everly.robinson657@mail.test|370 Cedar Ln|Parts special order|1
+658|Henry Sanchez|555-1658|henry.sanchez658@mail.test|283 Lincoln Way|Text before calling|1
+659|Lucas Wright|555-1659|lucas.wright659@mail.test|778 Lincoln Way||1
+660|Jamal Lopez|555-1660|jamal.lopez660@mail.test|426 Industrial Pkwy|Fleet account|1
+661|Aurora Perry|555-1661|aurora.perry661@mail.test|74 Oak Ave|Student discount|1
+662|David Powell|555-1662|david.powell662@mail.test|980 Church St|Military discount|1
+663|Charlotte Butler|555-1663|charlotte.butler663@mail.test|600 Maple Ct|AAA member|0
+664|Tom Lewis|555-1664|tom.lewis664@mail.test|138 Valley Dr|Wait in lounge|1
+665|Aurora Johansson|555-1665|aurora.johansson665@mail.test|640 Highland Ave|Text before calling|1
+666|Lucas Gray|555-1666|lucas.gray666@mail.test|562 Harbor Rd|Looking at used SUVs|1
+667|Tina Carter|555-1667|tina.carter667@mail.test|430 Church St|Needs inspection sticker|1
+668|Julian Sullivan|555-1668|julian.sullivan668@mail.test|936 Oak Ave|Repeat customer|1
+669|Luna Taylor|555-1669|luna.taylor669@mail.test|69 Orchard Ln|After-hours pickup|1
+670|Noah OBrien|555-1670|noah.obrien670@mail.test|638 Bay Rd|Parts special order|1
+671|Violet Foster|555-1671|violet.foster671@mail.test|405 Mill Rd|AAA member|1
+672|Riley Powell|555-1672|riley.powell672@mail.test|121 Lakeview|Fleet account|1
+673|Lucas Harris|555-1673|lucas.harris673@mail.test|927 Orchard Ln|Prefers morning drop-off|1
+674|Ella Wilson|555-1674|ella.wilson674@mail.test|758 Elm St|Repeat customer|1
+675|Mateo Henderson|555-1675|mateo.henderson675@mail.test|597 Sunset Blvd|Text before calling|1
+676|Anthony Ross|555-1676|anthony.ross676@mail.test|161 Highland Ave|Parts special order|1
+677|Robert Wright|555-1677|robert.wright677@mail.test|146 Maple Ct||1
+678|James Kim|555-1678|james.kim678@mail.test|401 Industrial Pkwy|Student discount|0
+679|Eleanor Richardson|555-1679|eleanor.richardson679@mail.test|109 Industrial Pkwy||1
+680|Benjamin Whitaker|555-1680|benjamin.whitaker680@mail.test|183 Lakeview|Wait in lounge|1
+681|Robert Lopez|555-1681|robert.lopez681@mail.test|175 Mill Rd|Corporate PO required|1
+682|Sofia Jackson|555-1682|sofia.jackson682@mail.test|630 Washington Ave|Needs inspection sticker|1
+683|Charlotte Ramirez|555-1683|charlotte.ramirez683@mail.test|573 Pine Blvd|After-hours pickup|1
+684|Thomas Wright|555-1684|thomas.wright684@mail.test|10 Ridgeway|VIP waiter|1
+685|Sofia Kowalski|555-1685|sofia.kowalski685@mail.test|473 Church St|Prefers morning drop-off|0
+686|Bella Bailey|555-1686|bella.bailey686@mail.test|639 Church St|Warranty work|1
+687|Mike Nguyen|555-1687|mike.nguyen687@mail.test|145 Highland Ave|Looking at used SUVs|1
+688|Charles Cook|555-1688|charles.cook688@mail.test|824 Depot St||1
+689|Anthony White|555-1689|anthony.white689@mail.test|448 River Rd|Looking at used SUVs|1
+690|Nolan Murphy|555-1690|nolan.murphy690@mail.test|211 Maple Ct|Prefers morning drop-off|1
+691|Lucy Brooks|555-1691|lucy.brooks691@mail.test|347 Pine Blvd|After-hours pickup|1
+692|Skylar Reyes|555-1692|skylar.reyes692@mail.test|177 Ridgeway|Cash buyer|1
+693|Nadia Ortiz|555-1693|nadia.ortiz693@mail.test|934 River Rd||1
+694|Caleb Reyes|555-1694|caleb.reyes694@mail.test|41 Washington Ave||1
+695|Addison Gray|555-1695|addison.gray695@mail.test|525 River Rd||1
+696|Lily Hughes|555-1696|lily.hughes696@mail.test|650 Main St||1
+697|Natalie Kelly|555-1697|natalie.kelly697@mail.test|757 Industrial Pkwy|Student discount|1
+698|Zoey Sullivan|555-1698|zoey.sullivan698@mail.test|719 Cedar Ln|Student discount|1
+699|Diego Myers|555-1699|diego.myers699@mail.test|240 Lincoln Way|Shuttle requested|1
+700|Stella Bell|555-1700|stella.bell700@mail.test|330 Main St|Wait in lounge|1
+701|Leo Carter|555-1701|leo.carter701@mail.test|368 River Rd|After-hours pickup|1
+702|Aaron Brooks|555-1702|aaron.brooks702@mail.test|598 Church St|VIP waiter|1
+703|Tom Edwards|555-1703|tom.edwards703@mail.test|173 Orchard Ln|VIP waiter|1
+704|Diego Powell|555-1704|diego.powell704@mail.test|745 Harbor Rd|VIP waiter|1
+705|Natalie Flores|555-1705|natalie.flores705@mail.test|336 Elm St|Looking at used SUVs|1
+706|Eleanor Mitchell|555-1706|eleanor.mitchell706@mail.test|559 Maple Ct|Warranty work|0
+707|Ruth Anderson|555-1707|ruth.anderson707@mail.test|953 Sunset Blvd|VIP waiter|1
+708|Luke Thomas|555-1708|luke.thomas708@mail.test|744 Oak Ave|VIP waiter|1
+709|Owen Jackson|555-1709|owen.jackson709@mail.test|917 Oak Ave|Prefers morning drop-off|1
+710|Mike King|555-1710|mike.king710@mail.test|417 Park Place|AAA member|1
+711|Olivia Torres|555-1711|olivia.torres711@mail.test|240 Main St|Repeat customer|1
+712|Olivia Brooks|555-1712|olivia.brooks712@mail.test|592 Highland Ave|Corporate PO required|1
+713|Chen Garcia|555-1713|chen.garcia713@mail.test|169 Pine Blvd|Looking at used SUVs|1
+714|Adrian Shah 714|555-1714|adrian.shah714@mail.test|524 Industrial Pkwy||1
+715|Noah Hernandez|555-1715|noah.hernandez715@mail.test|727 Harbor Rd|Corporate PO required|1
+716|Josiah Patel|555-1716|josiah.patel716@mail.test|535 Industrial Pkwy|Fleet account|1
+717|Priya Hernandez|555-1717|priya.hernandez717@mail.test|864 Industrial Pkwy|Needs inspection sticker|1
+718|Ethan Parker|555-1718|ethan.parker718@mail.test|825 Washington Ave||1
+719|Anthony Reed|555-1719|anthony.reed719@mail.test|600 Highland Ave|Shuttle requested|1
+720|Luna Gomez|555-1720|luna.gomez720@mail.test|22 Ridgeway|Military discount|1
+721|Emily Hassan|555-1721|emily.hassan721@mail.test|122 Lincoln Way|VIP waiter|1
+722|Mike Foster|555-1722|mike.foster722@mail.test|224 Oak Ave||1
+723|Aurora Watson|555-1723|aurora.watson723@mail.test|60 Main St|Prefers morning drop-off|1
+724|Sara Wright|555-1724|sara.wright724@mail.test|951 Lakeview|After-hours pickup|1
+725|Olivia Richardson|555-1725|olivia.richardson725@mail.test|371 Bay Rd||1
+726|Savannah Myers|555-1726|savannah.myers726@mail.test|278 Church St|After-hours pickup|1
+727|Benjamin Green|555-1727|benjamin.green727@mail.test|696 Lincoln Way|Repeat customer|1
+728|Bella Adams|555-1728|bella.adams728@mail.test|967 Maple Ct||1
+729|Audrey Ramirez|555-1729|audrey.ramirez729@mail.test|113 Mill Rd|Shuttle requested|1
+730|Mike Torres|555-1730|mike.torres730@mail.test|850 Main St|Cash buyer|1
+731|Audrey Morgan|555-1731|audrey.morgan731@mail.test|362 Church St|Local delivery OK|1
+732|John Moore|555-1732|john.moore732@mail.test|229 Harbor Rd|Parts special order|1
+733|Mike Sullivan|555-1733|mike.sullivan733@mail.test|458 Mill Rd|Student discount|1
+734|Stella Okonkwo|555-1734|stella.okonkwo734@mail.test|611 Oak Ave|AAA member|1
+735|Chen Garcia|555-1735|chen.garcia735@mail.test|215 Orchard Ln|Warranty work|1
+736|Aurora Johansson|555-1736|aurora.johansson736@mail.test|627 Washington Ave|Military discount|1
+737|Mia Santos|555-1737|mia.santos737@mail.test|235 Depot St|Prefers morning drop-off|1
+738|James Rivera|555-1738|james.rivera738@mail.test|625 Sunset Blvd|Corporate PO required|1
+739|Charles Perez|555-1739|charles.perez739@mail.test|371 Church St||1
+740|Evelyn Brooks|555-1740|evelyn.brooks740@mail.test|561 Harbor Rd|After-hours pickup|1
+741|Savannah Gray|555-1741|savannah.gray741@mail.test|830 Ridgeway|Looking at used SUVs|1
+742|Lisa Kowalski|555-1742|lisa.kowalski742@mail.test|772 Industrial Pkwy||1
+743|Leo Diaz|555-1743|leo.diaz743@mail.test|164 Harbor Rd|Student discount|1
+744|Chloe Garcia|555-1744|chloe.garcia744@mail.test|816 Park Place|Cash buyer|1
+745|Joseph Lee|555-1745|joseph.lee745@mail.test|394 Highland Ave|Shuttle requested|1
+746|Aisha Moore|555-1746|aisha.moore746@mail.test|660 Washington Ave|AAA member|1
+747|Tom Turner|555-1747|tom.turner747@mail.test|791 Lakeview|Prefers morning drop-off|1
+748|Thomas Morales|555-1748|thomas.morales748@mail.test|565 Oak Ave||1
+749|James Kelly|555-1749|james.kelly749@mail.test|261 Lakeview|Cash buyer|1
+750|Christopher Howard|555-1750|christopher.howard750@mail.test|681 Washington Ave||1
+751|Robert Bradley|555-1751|robert.bradley751@mail.test|579 Church St|Prefers morning drop-off|1
+752|Mason Green|555-1752|mason.green752@mail.test|962 Mill Rd||1
+753|Natalie Kelly|555-1753|natalie.kelly753@mail.test|475 Cedar Ln|Looking at used SUVs|1
+754|Helen Rivera|555-1754|helen.rivera754@mail.test|128 Industrial Pkwy|Military discount|1
+755|Audrey Perez|555-1755|audrey.perez755@mail.test|488 Lakeview|Student discount|1
+756|Amelia Peterson|555-1756|amelia.peterson756@mail.test|854 Sunset Blvd|Needs inspection sticker|1
+757|Ava Wood|555-1757|ava.wood757@mail.test|94 Industrial Pkwy|Looking at used SUVs|1
+758|Luna Richardson|555-1758|luna.richardson758@mail.test|419 Valley Dr|Cash buyer|1
+759|Mia Peterson|555-1759|mia.peterson759@mail.test|29 Mill Rd|Text before calling|1
+760|John Foster|555-1760|john.foster760@mail.test|762 Mill Rd|Text before calling|1
+761|Tom Bailey|555-1761|tom.bailey761@mail.test|580 Park Place|Fleet account|1
+762|Josiah Martin|555-1762|josiah.martin762@mail.test|762 Highland Ave|Military discount|1
+763|Christopher Henderson|555-1763|christopher.henderson763@mail.test|104 Pine Blvd||1
+764|Maria Price|555-1764|maria.price764@mail.test|991 Pine Blvd||1
+765|Lucy Wilson|555-1765|lucy.wilson765@mail.test|299 Cedar Ln|After-hours pickup|1
+766|Eleanor Brooks|555-1766|eleanor.brooks766@mail.test|37 Valley Dr|Warranty work|0
+767|Olivia Cook|555-1767|olivia.cook767@mail.test|867 Highland Ave|After-hours pickup|1
+768|Aurora Baker|555-1768|aurora.baker768@mail.test|679 Pine Blvd|AAA member|1
+769|Ethan Sanchez|555-1769|ethan.sanchez769@mail.test|379 Cedar Ln|AAA member|1
+770|Helen Martin|555-1770|helen.martin770@mail.test|830 Lincoln Way|After-hours pickup|0
+771|Priya Young|555-1771|priya.young771@mail.test|83 Maple Ct|After-hours pickup|1
+772|John Bell|555-1772|john.bell772@mail.test|49 Highland Ave||1
+773|Dylan Nelson|555-1773|dylan.nelson773@mail.test|208 Pine Blvd|AAA member|1
+774|Aria Clark|555-1774|aria.clark774@mail.test|857 Mill Rd||1
+775|Anthony Myers|555-1775|anthony.myers775@mail.test|840 Highland Ave|Cash buyer|1
+776|Victoria Bell|555-1776|victoria.bell776@mail.test|481 Maple Ct|Prefers morning drop-off|1
+777|Tina Wood|555-1777|tina.wood777@mail.test|1 River Rd|Cash buyer|0
+778|Aaron Morales|555-1778|aaron.morales778@mail.test|185 Highland Ave|Needs inspection sticker|1
+779|Ryan Stewart|555-1779|ryan.stewart779@mail.test|373 Park Place|Warranty work|1
+780|Nadia Wright|555-1780|nadia.wright780@mail.test|96 Valley Dr|Text before calling|1
+781|Brian Collins|555-1781|brian.collins781@mail.test|862 Bay Rd||1
+782|Kelly Taylor|555-1782|kelly.taylor782@mail.test|887 Highland Ave|Parts special order|1
+783|Marcus Wright|555-1783|marcus.wright783@mail.test|824 Ridgeway|Military discount|1
+784|Thomas Bradley|555-1784|thomas.bradley784@mail.test|329 Maple Ct|Prefers morning drop-off|1
+785|Nora Brooks|555-1785|nora.brooks785@mail.test|505 Elm St|After-hours pickup|1
+786|Lily Wilson|555-1786|lily.wilson786@mail.test|562 Bay Rd|After-hours pickup|1
+787|Emma Green|555-1787|emma.green787@mail.test|56 Main St||1
+788|Robert Rogers|555-1788|robert.rogers788@mail.test|189 Valley Dr|Local delivery OK|1
+789|Aisha Walker|555-1789|aisha.walker789@mail.test|65 Mill Rd|Student discount|1
+790|Tina Howard|555-1790|tina.howard790@mail.test|674 Elm St|Needs inspection sticker|1
+791|Tom Bailey|555-1791|tom.bailey791@mail.test|510 Mill Rd|Cash buyer|1
+792|Mason Mitchell|555-1792|mason.mitchell792@mail.test|463 Maple Ct|AAA member|1
+793|Dominic Harris|555-1793|dominic.harris793@mail.test|164 Harbor Rd|Student discount|1
+794|Emily Perry|555-1794|emily.perry794@mail.test|245 Highland Ave|Cash buyer|1
+795|Claire Clark|555-1795|claire.clark795@mail.test|409 Orchard Ln|Text before calling|1
+796|Lucy Martin|555-1796|lucy.martin796@mail.test|780 Church St||1
+797|Mia Taylor|555-1797|mia.taylor797@mail.test|415 Elm St|Student discount|1
+798|Aaron Gonzalez|555-1798|aaron.gonzalez798@mail.test|508 Park Place|Student discount|1
+799|Charles Cooper|555-1799|charles.cooper799@mail.test|755 Orchard Ln|Prefers morning drop-off|1
+800|Stella Bell|555-1800|stella.bell800@mail.test|722 Washington Ave|Text before calling|1
+801|Josiah Baker|555-1801|josiah.baker801@mail.test|377 Main St|Prefers morning drop-off|1
+802|Isabella Butler|555-1802|isabella.butler802@mail.test|98 Harbor Rd|Repeat customer|1
+803|Brooklyn Russell|555-1803|brooklyn.russell803@mail.test|451 Bay Rd||1
+804|Nolan Price|555-1804|nolan.price804@mail.test|775 Maple Ct|Shuttle requested|1
+805|Isaac Henderson 805|555-1805|isaac.henderson805@mail.test|192 River Rd|Repeat customer|1
+806|Mia Alvarez|555-1806|mia.alvarez806@mail.test|280 Mill Rd|Student discount|1
+807|Anthony Peterson|555-1807|anthony.peterson807@mail.test|220 Industrial Pkwy|Looking at used SUVs|1
+808|Lisa White 808|555-1808|lisa.white808@mail.test|583 Elm St|Prefers morning drop-off|1
+809|Noah Collins|555-1809|noah.collins809@mail.test|700 Bay Rd|Military discount|1
+810|Chris Wright|555-1810|chris.wright810@mail.test|689 Depot St|Shuttle requested|1
+811|Eleanor Richardson|555-1811|eleanor.richardson811@mail.test|743 Pine Blvd|Cash buyer|1
+812|Sara Ramirez|555-1812|sara.ramirez812@mail.test|447 Washington Ave|After-hours pickup|1
+813|Eleanor Richardson|555-1813|eleanor.richardson813@mail.test|348 Industrial Pkwy|Fleet account|1
+814|Hannah Foster|555-1814|hannah.foster814@mail.test|497 Industrial Pkwy|Looking at used SUVs|1
+815|Addison Walker 815|555-1815|addison.walker815@mail.test|484 Lincoln Way||1
+816|Victoria Flores 816|555-1816|victoria.flores816@mail.test|2 Park Place||1
+817|Sam Reed 817|555-1817|sam.reed817@mail.test|664 Church St|Needs inspection sticker|1
+818|Brian Richardson|555-1818|brian.richardson818@mail.test|424 Pine Blvd|Corporate PO required|1
+819|Julian Wright|555-1819|julian.wright819@mail.test|900 River Rd|Text before calling|1
+820|Christopher Harris|555-1820|christopher.harris820@mail.test|528 Orchard Ln|Corporate PO required|1
+821|Tom Evans|555-1821|tom.evans821@mail.test|78 Lakeview|Warranty work|1
+822|Lily Sanders|555-1822|lily.sanders822@mail.test|510 Park Place|Shuttle requested|1
+823|Leo Chen|555-1823|leo.chen823@mail.test|887 River Rd|Prefers morning drop-off|1
+824|Josiah Edwards|555-1824|josiah.edwards824@mail.test|346 Elm St|Parts special order|1
+825|Andre Jackson|555-1825|andre.jackson825@mail.test|604 Bay Rd|Wait in lounge|1
+826|Thomas Okonkwo|555-1826|thomas.okonkwo826@mail.test|903 Elm St|Local delivery OK|1
+827|Eli Peterson|555-1827|eli.peterson827@mail.test|160 Oak Ave|Wait in lounge|1
+828|Amelia Nguyen|555-1828|amelia.nguyen828@mail.test|218 Industrial Pkwy|Cash buyer|1
+829|Mason Butler|555-1829|mason.butler829@mail.test|148 Harbor Rd|Needs inspection sticker|1
+830|Caleb Gray|555-1830|caleb.gray830@mail.test|503 Pine Blvd|Prefers morning drop-off|1
+831|Olivia Butler|555-1831|olivia.butler831@mail.test|746 Washington Ave|Cash buyer|1
+832|Joseph Garcia|555-1832|joseph.garcia832@mail.test|459 Washington Ave|Needs inspection sticker|1
+833|Jordan Wilson|555-1833|jordan.wilson833@mail.test|709 Elm St|Parts special order|1
+834|Liam Garcia|555-1834|liam.garcia834@mail.test|488 Oak Ave|After-hours pickup|1
+835|Mia Rahman|555-1835|mia.rahman835@mail.test|757 Elm St|Military discount|1
+836|Grace Nelson|555-1836|grace.nelson836@mail.test|866 Harbor Rd|Fleet account|1
+837|Mike Richardson|555-1837|mike.richardson837@mail.test|144 Industrial Pkwy|Corporate PO required|1
+838|Benjamin Park|555-1838|benjamin.park838@mail.test|567 Pine Blvd|Shuttle requested|1
+839|Anthony Okonkwo|555-1839|anthony.okonkwo839@mail.test|224 Industrial Pkwy|Needs inspection sticker|1
+840|Joshua Shah|555-1840|joshua.shah840@mail.test|116 Oak Ave|Corporate PO required|1
+841|Daniel Torres|555-1841|daniel.torres841@mail.test|548 Industrial Pkwy|Warranty work|1
+842|Mateo Torres|555-1842|mateo.torres842@mail.test|265 Valley Dr||1
+843|Amelia Fisher|555-1843|amelia.fisher843@mail.test|373 Maple Ct|VIP waiter|1
+844|Stella Hernandez|555-1844|stella.hernandez844@mail.test|118 Church St|Looking at used SUVs|1
+845|Abigail Reyes|555-1845|abigail.reyes845@mail.test|932 Lincoln Way|After-hours pickup|1
+846|Zoey Brooks|555-1846|zoey.brooks846@mail.test|308 River Rd|Warranty work|1
+847|Joseph Wood|555-1847|joseph.wood847@mail.test|818 Industrial Pkwy|AAA member|1
+848|Leo Flores|555-1848|leo.flores848@mail.test|101 Washington Ave|Prefers morning drop-off|1
+849|Brooklyn Allen|555-1849|brooklyn.allen849@mail.test|697 Elm St|Looking at used SUVs|1
+850|Hannah Park|555-1850|hannah.park850@mail.test|794 Ridgeway|Repeat customer|1
+851|Robert Torres|555-1851|robert.torres851@mail.test|325 Industrial Pkwy|Fleet account|1
+852|Victoria Kim 852|555-1852|victoria.kim852@mail.test|719 Oak Ave|Repeat customer|1
+853|Liam Cook|555-1853|liam.cook853@mail.test|991 Harbor Rd|Text before calling|1
+854|Victoria Gonzalez 854|555-1854|victoria.gonzalez854@mail.test|655 Depot St|Prefers morning drop-off|1
+855|Bella Roberts|555-1855|bella.roberts855@mail.test|113 Orchard Ln|Fleet account|1
+856|Bella Hassan|555-1856|bella.hassan856@mail.test|92 Highland Ave||1
+857|Elizabeth Baker|555-1857|elizabeth.baker857@mail.test|156 Washington Ave|Corporate PO required|1
+858|Joshua Anderson|555-1858|joshua.anderson858@mail.test|764 Bay Rd|VIP waiter|1
+859|Lucy OBrien 859|555-1859|lucy.obrien859@mail.test|208 River Rd|Local delivery OK|1
+860|Ella Kowalski|555-1860|ella.kowalski860@mail.test|988 Orchard Ln|Prefers morning drop-off|1
+861|Dylan Powell|555-1861|dylan.powell861@mail.test|103 Church St|Needs inspection sticker|1
+862|Anthony Adams|555-1862|anthony.adams862@mail.test|256 Sunset Blvd|Wait in lounge|1
+863|John Shah|555-1863|john.shah863@mail.test|623 Lakeview|Wait in lounge|1
+864|Harper Gray|555-1864|harper.gray864@mail.test|168 Highland Ave|VIP waiter|1
+865|Diego Ramirez|555-1865|diego.ramirez865@mail.test|867 Pine Blvd|Looking at used SUVs|1
+866|Maria Williams|555-1866|maria.williams866@mail.test|709 Lakeview|Military discount|1
+867|Nolan Price|555-1867|nolan.price867@mail.test|957 Park Place|Cash buyer|1
+868|Kelly Rossi|555-1868|kelly.rossi868@mail.test|299 Orchard Ln|Needs inspection sticker|1
+869|Charlotte Robinson|555-1869|charlotte.robinson869@mail.test|182 Oak Ave||1
+870|Henry Watson|555-1870|henry.watson870@mail.test|922 Harbor Rd|After-hours pickup|1
+871|Diego Evans|555-1871|diego.evans871@mail.test|441 Orchard Ln|Shuttle requested|1
+872|Ryan Turner 872|555-1872|ryan.turner872@mail.test|562 Valley Dr|Repeat customer|1
+873|Priya Moore|555-1873|priya.moore873@mail.test|14 Lincoln Way|Shuttle requested|1
+874|Kelly Morgan|555-1874|kelly.morgan874@mail.test|78 Highland Ave|Needs inspection sticker|1
+875|Zoey Torres|555-1875|zoey.torres875@mail.test|985 Bay Rd|After-hours pickup|1
+876|Tom Bennett|555-1876|tom.bennett876@mail.test|94 Elm St|Prefers morning drop-off|1
+877|David Flores|555-1877|david.flores877@mail.test|40 Church St|Text before calling|1
+878|Adrian Nguyen|555-1878|adrian.nguyen878@mail.test|724 Ridgeway|Shuttle requested|1
+879|Scarlett Henderson|555-1879|scarlett.henderson879@mail.test|735 Mill Rd|Fleet account|1
+880|Alexander Murphy|555-1880|alexander.murphy880@mail.test|887 Depot St|AAA member|1
+881|Violet Ward|555-1881|violet.ward881@mail.test|284 Sunset Blvd|After-hours pickup|1
+882|Leah Harris|555-1882|leah.harris882@mail.test|815 Mill Rd|Student discount|1
+883|Victoria Hughes|555-1883|victoria.hughes883@mail.test|133 Harbor Rd|Local delivery OK|1
+884|Nora Kim|555-1884|nora.kim884@mail.test|263 Valley Dr|Student discount|1
+885|Leah Wilson|555-1885|leah.wilson885@mail.test|888 Ridgeway|Needs inspection sticker|1
+886|Chris Ramirez|555-1886|chris.ramirez886@mail.test|799 Elm St||1
+887|John Cox|555-1887|john.cox887@mail.test|315 Sunset Blvd|Shuttle requested|1
+888|Ryan Gutierrez|555-1888|ryan.gutierrez888@mail.test|2 Pine Blvd|Student discount|1
+889|Ethan Kelly|555-1889|ethan.kelly889@mail.test|934 Cedar Ln|Student discount|1
+890|Owen Hassan|555-1890|owen.hassan890@mail.test|948 Orchard Ln|Repeat customer|1
+891|Sofia Hill|555-1891|sofia.hill891@mail.test|907 Church St|Warranty work|1
+892|Isabella Bradley|555-1892|isabella.bradley892@mail.test|198 Harbor Rd|Looking at used SUVs|1
+893|Riley King|555-1893|riley.king893@mail.test|934 Oak Ave|Cash buyer|1
+894|Nora Park|555-1894|nora.park894@mail.test|486 Mill Rd|Shuttle requested|1
+895|Hazel Harris|555-1895|hazel.harris895@mail.test|354 Sunset Blvd|Military discount|1
+896|Alexander Cook|555-1896|alexander.cook896@mail.test|507 River Rd|VIP waiter|1
+897|Eli Price|555-1897|eli.price897@mail.test|261 River Rd|Parts special order|1
+898|Chen Robinson|555-1898|chen.robinson898@mail.test|769 Mill Rd|Needs inspection sticker|1
+899|Adrian Foster|555-1899|adrian.foster899@mail.test|448 Park Place|Corporate PO required|1
+900|Aaron Nguyen|555-1900|aaron.nguyen900@mail.test|671 Orchard Ln|Warranty work|1
+901|Joshua Sullivan|555-1901|joshua.sullivan901@mail.test|225 Ridgeway|Needs inspection sticker|1
+902|Hazel Diaz|555-1902|hazel.diaz902@mail.test|763 Industrial Pkwy|Fleet account|1
+903|Nora Kim|555-1903|nora.kim903@mail.test|406 Elm St||1
+904|Bella Roberts|555-1904|bella.roberts904@mail.test|192 Elm St|VIP waiter|1
+905|Jamal Hernandez|555-1905|jamal.hernandez905@mail.test|779 Mill Rd|Corporate PO required|1
+906|Ethan Bennett 906|555-1906|ethan.bennett906@mail.test|781 Mill Rd|Looking at used SUVs|1
+907|Eleanor Garcia|555-1907|eleanor.garcia907@mail.test|141 Bay Rd|Corporate PO required|1
+908|Lucy Bailey|555-1908|lucy.bailey908@mail.test|402 Pine Blvd|Prefers morning drop-off|1
+909|Samuel Morgan|555-1909|samuel.morgan909@mail.test|254 Church St|Warranty work|1
+910|Eleanor Peterson|555-1910|eleanor.peterson910@mail.test|557 Harbor Rd|AAA member|1
+911|Nadia Barnes|555-1911|nadia.barnes911@mail.test|296 Harbor Rd|Needs inspection sticker|1
+912|Natalie Powell|555-1912|natalie.powell912@mail.test|828 Orchard Ln|After-hours pickup|1
+913|Nolan Jenkins|555-1913|nolan.jenkins913@mail.test|146 Lakeview|Prefers morning drop-off|1
+914|Natalie Morales|555-1914|natalie.morales914@mail.test|314 Oak Ave|Military discount|1
+915|Evelyn Taylor|555-1915|evelyn.taylor915@mail.test|568 Highland Ave|Fleet account|1
+916|Amelia Gomez|555-1916|amelia.gomez916@mail.test|475 Church St|Needs inspection sticker|1
+917|Andre Butler|555-1917|andre.butler917@mail.test|239 Cedar Ln|Text before calling|1
+918|Luke Butler|555-1918|luke.butler918@mail.test|959 Church St|Prefers morning drop-off|1
+919|Christopher Jenkins|555-1919|christopher.jenkins919@mail.test|320 Washington Ave|Corporate PO required|1
+920|Angela Hassan|555-1920|angela.hassan920@mail.test|783 Highland Ave|Fleet account|1
+921|Sofia Jenkins|555-1921|sofia.jenkins921@mail.test|39 Elm St|Text before calling|1
+922|Julian Rahman|555-1922|julian.rahman922@mail.test|610 Industrial Pkwy|Prefers morning drop-off|1
+923|Matthew Henderson|555-1923|matthew.henderson923@mail.test|730 Industrial Pkwy|Local delivery OK|1
+924|Caleb Martinez|555-1924|caleb.martinez924@mail.test|380 Orchard Ln|Parts special order|1
+925|Tom Lewis|555-1925|tom.lewis925@mail.test|173 Ridgeway|Wait in lounge|1
+926|Ryan Rivera 926|555-1926|ryan.rivera926@mail.test|189 Elm St|Local delivery OK|1
+927|Chen Turner|555-1927|chen.turner927@mail.test|154 Pine Blvd|After-hours pickup|1
+928|Sofia Chen|555-1928|sofia.chen928@mail.test|798 Cedar Ln|Military discount|1
+929|Adrian Martin|555-1929|adrian.martin929@mail.test|744 Orchard Ln|Text before calling|1
+930|Owen Cruz|555-1930|owen.cruz930@mail.test|965 Lakeview|Warranty work|1
+931|Maria Lewis|555-1931|maria.lewis931@mail.test|594 Church St|Prefers morning drop-off|1
+932|Amelia Edwards|555-1932|amelia.edwards932@mail.test|663 Harbor Rd|AAA member|1
+933|Aisha Brooks|555-1933|aisha.brooks933@mail.test|973 Park Place||1
+934|William Lee|555-1934|william.lee934@mail.test|143 Valley Dr|AAA member|1
+935|Riley Henderson|555-1935|riley.henderson935@mail.test|859 Elm St|Local delivery OK|1
+936|Aisha Walker|555-1936|aisha.walker936@mail.test|367 Washington Ave|Wait in lounge|1
+937|Andrew Allen|555-1937|andrew.allen937@mail.test|545 River Rd|Looking at used SUVs|0
+938|Aaron Bailey|555-1938|aaron.bailey938@mail.test|250 Harbor Rd|AAA member|1
+939|Riley Sanchez|555-1939|riley.sanchez939@mail.test|862 Sunset Blvd|Warranty work|1
+940|Nathan Gutierrez|555-1940|nathan.gutierrez940@mail.test|189 Bay Rd|AAA member|1
+941|Josiah Parker|555-1941|josiah.parker941@mail.test|589 Main St|Shuttle requested|1
+942|Chen Wilson|555-1942|chen.wilson942@mail.test|159 Orchard Ln|Needs inspection sticker|1
+943|Ella Scott|555-1943|ella.scott943@mail.test|858 Park Place|AAA member|1
+944|Andre Gonzalez|555-1944|andre.gonzalez944@mail.test|511 Mill Rd|Shuttle requested|1
+945|Everly Clark|555-1945|everly.clark945@mail.test|450 Depot St|Corporate PO required|1
+946|Gabriel Ross|555-1946|gabriel.ross946@mail.test|875 Depot St|AAA member|1
+947|Chris Patel|555-1947|chris.patel947@mail.test|15 River Rd|Shuttle requested|1
+948|Ella Robinson|555-1948|ella.robinson948@mail.test|787 Ridgeway|Looking at used SUVs|1
+949|Alexander Anderson|555-1949|alexander.anderson949@mail.test|964 Industrial Pkwy||1
+950|Joseph Lewis 950|555-1950|joseph.lewis950@mail.test|605 Highland Ave|Military discount|1
+951|Aisha Cooper|555-1951|aisha.cooper951@mail.test|109 Highland Ave|After-hours pickup|1
+952|Leah Baker|555-1952|leah.baker952@mail.test|482 Maple Ct|Cash buyer|1
+953|Caleb Williams|555-1953|caleb.williams953@mail.test|326 Lincoln Way|Prefers morning drop-off|1
+954|Adrian Patel|555-1954|adrian.patel954@mail.test|700 Bay Rd|Repeat customer|1
+955|Tom Hughes 955|555-1955|tom.hughes955@mail.test|256 Cedar Ln|Prefers morning drop-off|0
+956|Aria Roberts|555-1956|aria.roberts956@mail.test|360 Lincoln Way|Prefers morning drop-off|1
+957|Sam Adams|555-1957|sam.adams957@mail.test|271 Main St||1
+958|Maria OBrien|555-1958|maria.obrien958@mail.test|582 Cedar Ln|Wait in lounge|1
+959|Zoey Santos|555-1959|zoey.santos959@mail.test|580 Church St|Looking at used SUVs|1
+960|Adrian Wilson|555-1960|adrian.wilson960@mail.test|989 Mill Rd|Needs inspection sticker|1
+961|Dominic Young|555-1961|dominic.young961@mail.test|606 Pine Blvd|Corporate PO required|1
+962|Jordan Rogers|555-1962|jordan.rogers962@mail.test|776 Elm St|Parts special order|1
+963|Harper Thomas|555-1963|harper.thomas963@mail.test|235 Lincoln Way|Local delivery OK|1
+964|Nadia Gutierrez|555-1964|nadia.gutierrez964@mail.test|622 Oak Ave|Warranty work|1
+965|Ella Ward|555-1965|ella.ward965@mail.test|527 Ridgeway|Shuttle requested|1
+966|Mia Lee|555-1966|mia.lee966@mail.test|637 Lincoln Way|Prefers morning drop-off|1
+967|Emily Wright|555-1967|emily.wright967@mail.test|998 Highland Ave|Military discount|1
+968|Jamal Scott|555-1968|jamal.scott968@mail.test|39 Washington Ave|Military discount|0
+969|Bella Ramirez|555-1969|bella.ramirez969@mail.test|182 Lakeview|Parts special order|1
+970|Chen James|555-1970|chen.james970@mail.test|659 River Rd|After-hours pickup|1
+971|Christopher Ortiz|555-1971|christopher.ortiz971@mail.test|731 Mill Rd|Needs inspection sticker|1
+972|Andrew Carter|555-1972|andrew.carter972@mail.test|717 Pine Blvd||1
+973|Tina Cox|555-1973|tina.cox973@mail.test|510 Cedar Ln||1
+974|Lily Adams|555-1974|lily.adams974@mail.test|851 Valley Dr|Needs inspection sticker|1
+975|Mia Turner|555-1975|mia.turner975@mail.test|876 Valley Dr|Student discount|1
+976|Joseph Bennett|555-1976|joseph.bennett976@mail.test|792 Oak Ave|Corporate PO required|1
+977|Josiah Ramirez|555-1977|josiah.ramirez977@mail.test|779 Depot St|Wait in lounge|1
+978|Andre Ortiz 978|555-1978|andre.ortiz978@mail.test|961 Ridgeway|Student discount|1
+979|Eleanor Torres|555-1979|eleanor.torres979@mail.test|725 Sunset Blvd|AAA member|1
+980|Adrian Edwards|555-1980|adrian.edwards980@mail.test|749 Pine Blvd|AAA member|0
+981|Christopher Jackson|555-1981|christopher.jackson981@mail.test|747 Pine Blvd|Military discount|1
+982|Ella Flores|555-1982|ella.flores982@mail.test|846 Maple Ct|After-hours pickup|1
+983|Noah Johansson|555-1983|noah.johansson983@mail.test|577 Main St|Cash buyer|1
+984|Andrew Gray|555-1984|andrew.gray984@mail.test|869 Maple Ct|Military discount|1
+985|Mia Kowalski|555-1985|mia.kowalski985@mail.test|316 Bay Rd|Needs inspection sticker|1
+986|Anthony Ward|555-1986|anthony.ward986@mail.test|875 Lincoln Way|Text before calling|1
+987|Lucy Hill|555-1987|lucy.hill987@mail.test|428 Valley Dr|Wait in lounge|1
+988|Angela Watson|555-1988|angela.watson988@mail.test|579 Ridgeway|Military discount|1
+989|Kelly Torres|555-1989|kelly.torres989@mail.test|516 Church St|Fleet account|1
+990|Helen Bailey|555-1990|helen.bailey990@mail.test|329 Orchard Ln|AAA member|1
+991|Andre Watson|555-1991|andre.watson991@mail.test|159 River Rd|Student discount|1
+992|Riley Henderson|555-1992|riley.henderson992@mail.test|905 Lincoln Way||0
+993|Chloe Wright 993|555-1993|chloe.wright993@mail.test|869 Mill Rd|VIP waiter|1
+994|Robert Lee|555-1994|robert.lee994@mail.test|855 Depot St|After-hours pickup|1
+995|Ella Barnes|555-1995|ella.barnes995@mail.test|572 Pine Blvd|Corporate PO required|1
+996|Emma Lewis|555-1996|emma.lewis996@mail.test|353 Mill Rd|Prefers morning drop-off|1
+997|Henry Thompson|555-1997|henry.thompson997@mail.test|966 Industrial Pkwy|Shuttle requested|1
+998|Aria Fisher|555-1998|aria.fisher998@mail.test|87 Main St|After-hours pickup|1
+999|Michael Nguyen|555-1999|michael.nguyen999@mail.test|148 Highland Ave|Military discount|1
+1000|Nora Torres|555-2000|nora.torres1000@mail.test|336 Depot St||1
+1001|Stella Nelson|555-2001|stella.nelson1001@mail.test|656 Harbor Rd|Corporate PO required|1
+1002|Diego Myers|555-2002|diego.myers1002@mail.test|688 Depot St|Shuttle requested|1
+1003|Addison Evans|555-2003|addison.evans1003@mail.test|119 Cedar Ln|Local delivery OK|1
+1004|Priya Murphy|555-2004|priya.murphy1004@mail.test|391 Orchard Ln|Parts special order|1
+1005|Skylar Brooks|555-2005|skylar.brooks1005@mail.test|171 Cedar Ln|Repeat customer|1
+1006|Leah Chen|555-2006|leah.chen1006@mail.test|213 Mill Rd|Wait in lounge|1
+1007|James Hill|555-2007|james.hill1007@mail.test|957 Sunset Blvd|VIP waiter|1
+1008|Andre Brooks|555-2008|andre.brooks1008@mail.test|646 Ridgeway||0
+1009|Mateo Bell|555-2009|mateo.bell1009@mail.test|968 Elm St||1
+1010|Samuel Sanchez|555-2010|samuel.sanchez1010@mail.test|946 Elm St|Local delivery OK|1
+1011|John Fisher|555-2011|john.fisher1011@mail.test|52 Orchard Ln|Cash buyer|1
+1012|Chris Allen|555-2012|chris.allen1012@mail.test|994 Maple Ct|Local delivery OK|1
+1013|Abigail Fisher|555-2013|abigail.fisher1013@mail.test|607 Oak Ave|Needs inspection sticker|1
+1014|Chen Collins|555-2014|chen.collins1014@mail.test|726 Main St|Military discount|1
+1015|Skylar Cook|555-2015|skylar.cook1015@mail.test|212 Maple Ct|Military discount|1
+1016|Nathan Rossi|555-2016|nathan.rossi1016@mail.test|523 River Rd|Repeat customer|1
+1017|Leo Sullivan|555-2017|leo.sullivan1017@mail.test|561 Mill Rd|Repeat customer|1
+1018|Zoe Wilson|555-2018|zoe.wilson1018@mail.test|229 Park Place||1
+1019|Scarlett Anderson 1019|555-2019|scarlett.anderson1019@mail.test|404 Valley Dr|Text before calling|1
+1020|Hazel Russell|555-2020|hazel.russell1020@mail.test|308 Lakeview|Parts special order|1
+1021|Everly Wright|555-2021|everly.wright1021@mail.test|348 Bay Rd||1
+1022|Sofia Wilson|555-2022|sofia.wilson1022@mail.test|655 Oak Ave|Prefers morning drop-off|1
+1023|Brooklyn Foster|555-2023|brooklyn.foster1023@mail.test|700 Park Place|Military discount|1
+1024|Mia Gray|555-2024|mia.gray1024@mail.test|823 Cedar Ln|VIP waiter|1
+1025|Noah Lopez|555-2025|noah.lopez1025@mail.test|329 Church St|Fleet account|1
+1026|Grace Cox|555-2026|grace.cox1026@mail.test|146 Highland Ave|Text before calling|0
+1027|Elizabeth Stewart|555-2027|elizabeth.stewart1027@mail.test|211 River Rd|Warranty work|1
+1028|Julian Young|555-2028|julian.young1028@mail.test|378 Park Place|Corporate PO required|1
+1029|Paisley Shah|555-2029|paisley.shah1029@mail.test|671 Maple Ct|Corporate PO required|1
+1030|Chloe Wright|555-2030|chloe.wright1030@mail.test|352 Orchard Ln|VIP waiter|1
+1031|Victoria Nguyen|555-2031|victoria.nguyen1031@mail.test|206 Orchard Ln|Fleet account|1
+1032|Violet Perry|555-2032|violet.perry1032@mail.test|275 Depot St|Student discount|1
+1033|Gabriel Kowalski|555-2033|gabriel.kowalski1033@mail.test|948 Highland Ave|Local delivery OK|0
+1034|Olivia Richardson|555-2034|olivia.richardson1034@mail.test|379 Lincoln Way|Shuttle requested|1
+1035|Skylar Morales|555-2035|skylar.morales1035@mail.test|626 Lincoln Way|Local delivery OK|1
+1036|Hazel Sanders 1036|555-2036|hazel.sanders1036@mail.test|413 Oak Ave|Parts special order|1
+1037|Brooklyn Okonkwo|555-2037|brooklyn.okonkwo1037@mail.test|804 Depot St||1
+1038|Audrey Lee|555-2038|audrey.lee1038@mail.test|383 Sunset Blvd|Local delivery OK|1
+1039|Sara Fisher|555-2039|sara.fisher1039@mail.test|490 Pine Blvd|Student discount|1
+1040|Joseph Ross|555-2040|joseph.ross1040@mail.test|681 Harbor Rd|VIP waiter|1
+1041|Violet Lee|555-2041|violet.lee1041@mail.test|160 Orchard Ln|Text before calling|1
+1042|Owen Williams|555-2042|owen.williams1042@mail.test|147 Lincoln Way|Text before calling|1
+1043|Scarlett Thomas|555-2043|scarlett.thomas1043@mail.test|18 Pine Blvd||1
+1044|Olivia Williams|555-2044|olivia.williams1044@mail.test|864 Ridgeway|Looking at used SUVs|1
+1045|Joshua Lewis|555-2045|joshua.lewis1045@mail.test|480 Bay Rd|Prefers morning drop-off|1
+1046|Eli Nguyen|555-2046|eli.nguyen1046@mail.test|253 Highland Ave|Cash buyer|0
+1047|Nolan Jackson|555-2047|nolan.jackson1047@mail.test|90 Sunset Blvd|VIP waiter|1
+1048|Claire Torres|555-2048|claire.torres1048@mail.test|54 Orchard Ln|Military discount|1
+1049|Anthony Powell|555-2049|anthony.powell1049@mail.test|263 Bay Rd|Parts special order|0
+1050|Matthew Reed 1050|555-2050|matthew.reed1050@mail.test|912 Elm St|Looking at used SUVs|1
+1051|Leah Hassan|555-2051|leah.hassan1051@mail.test|866 Sunset Blvd|Prefers morning drop-off|1
+1052|Charles Cruz|555-2052|charles.cruz1052@mail.test|751 Bay Rd||1
+1053|Ava Fisher|555-2053|ava.fisher1053@mail.test|628 Main St|Repeat customer|1
+1054|John Murphy 1054|555-2054|john.murphy1054@mail.test|217 Industrial Pkwy|Repeat customer|1
+1055|Eli Nguyen|555-2055|eli.nguyen1055@mail.test|62 Pine Blvd||1
+1056|Charlotte Foster|555-2056|charlotte.foster1056@mail.test|523 Cedar Ln|Repeat customer|1
+1057|Daniel Lopez|555-2057|daniel.lopez1057@mail.test|623 Lakeview|Local delivery OK|1
+1058|Marcus Adams|555-2058|marcus.adams1058@mail.test|885 Bay Rd|Warranty work|1
+1059|Luke Fisher|555-2059|luke.fisher1059@mail.test|828 Lakeview|Parts special order|1
+1060|Luna Thompson|555-2060|luna.thompson1060@mail.test|930 Pine Blvd|AAA member|1
+1061|Marcus OBrien|555-2061|marcus.obrien1061@mail.test|978 Washington Ave|Cash buyer|1
+1062|Chloe Whitaker|555-2062|chloe.whitaker1062@mail.test|513 Park Place||1
+1063|Nolan Lewis|555-2063|nolan.lewis1063@mail.test|348 Mill Rd|Parts special order|0
+1064|Zoe Phillips|555-2064|zoe.phillips1064@mail.test|718 Cedar Ln|Parts special order|1
+1065|Robert King|555-2065|robert.king1065@mail.test|244 Cedar Ln|Shuttle requested|1
+1066|Chen Gomez|555-2066|chen.gomez1066@mail.test|495 Highland Ave|After-hours pickup|1
+1067|Aria Baker|555-2067|aria.baker1067@mail.test|527 Park Place||0
+1068|John Hill|555-2068|john.hill1068@mail.test|658 Orchard Ln|Local delivery OK|1
+1069|Josiah Howard|555-2069|josiah.howard1069@mail.test|743 Sunset Blvd|After-hours pickup|1
+1070|Joseph Mitchell|555-2070|joseph.mitchell1070@mail.test|726 Lincoln Way||1
+1071|Aisha Sanders 1071|555-2071|aisha.sanders1071@mail.test|922 Harbor Rd|Corporate PO required|1
+1072|Emily Garcia|555-2072|emily.garcia1072@mail.test|654 Main St|Shuttle requested|1
+1073|Lucas Morris|555-2073|lucas.morris1073@mail.test|474 Highland Ave|Local delivery OK|1
+1074|Charlotte Torres|555-2074|charlotte.torres1074@mail.test|348 Orchard Ln|Needs inspection sticker|1
+1075|Alexander Martinez 1075|555-2075|alexander.martinez1075@mail.test|212 Mill Rd|Warranty work|1
+1076|Luke Gray|555-2076|luke.gray1076@mail.test|212 Maple Ct|Wait in lounge|1
+1077|Tina Sanchez|555-2077|tina.sanchez1077@mail.test|119 Highland Ave|Military discount|1
+1078|Adrian Alvarez|555-2078|adrian.alvarez1078@mail.test|385 Sunset Blvd|Military discount|1
+1079|Scarlett Martin|555-2079|scarlett.martin1079@mail.test|704 Orchard Ln|Repeat customer|1
+1080|Brooklyn Martin|555-2080|brooklyn.martin1080@mail.test|876 Church St|After-hours pickup|1
+1081|Evelyn Jenkins|555-2081|evelyn.jenkins1081@mail.test|5 Ridgeway|Wait in lounge|1
+1082|Lily Adams|555-2082|lily.adams1082@mail.test|205 Industrial Pkwy|Corporate PO required|1
+1083|Thomas Wilson|555-2083|thomas.wilson1083@mail.test|203 River Rd|Parts special order|1
+1084|Thomas Lewis|555-2084|thomas.lewis1084@mail.test|55 Orchard Ln|VIP waiter|1
+1085|Nathan Gonzalez|555-2085|nathan.gonzalez1085@mail.test|356 Park Place|Cash buyer|1
+1086|Diego Lee 1086|555-2086|diego.lee1086@mail.test|561 Cedar Ln|Military discount|1
+1087|Brooklyn Wright|555-2087|brooklyn.wright1087@mail.test|705 Pine Blvd|Corporate PO required|1
+1088|Tom Ross|555-2088|tom.ross1088@mail.test|102 Pine Blvd|Corporate PO required|1
+1089|Kelly Chen|555-2089|kelly.chen1089@mail.test|452 Cedar Ln|Military discount|1
+1090|Andre Foster|555-2090|andre.foster1090@mail.test|548 Lincoln Way|Wait in lounge|1
+1091|Sam Moore|555-2091|sam.moore1091@mail.test|887 Lincoln Way|After-hours pickup|1
+1092|Thomas Kowalski|555-2092|thomas.kowalski1092@mail.test|979 Ridgeway|VIP waiter|1
+1093|Isabella Brooks|555-2093|isabella.brooks1093@mail.test|776 River Rd|Looking at used SUVs|1
+1094|James Powell|555-2094|james.powell1094@mail.test|970 Highland Ave|Shuttle requested|1
+1095|Nora Bennett|555-2095|nora.bennett1095@mail.test|33 Lincoln Way|Student discount|1
+1096|Aria Long|555-2096|aria.long1096@mail.test|829 Washington Ave|VIP waiter|1
+1097|Gabriel Myers|555-2097|gabriel.myers1097@mail.test|265 Bay Rd|Prefers morning drop-off|1
+1098|David Foster|555-2098|david.foster1098@mail.test|773 Lincoln Way|Military discount|1
+1099|Diego Martinez|555-2099|diego.martinez1099@mail.test|429 Industrial Pkwy|Text before calling|1
+1100|John Clark|555-2100|john.clark1100@mail.test|952 Depot St|Shuttle requested|1
+1101|Gabriel Brooks|555-2101|gabriel.brooks1101@mail.test|125 Bay Rd|Text before calling|1
+1102|Maria Morales|555-2102|maria.morales1102@mail.test|461 Maple Ct|Warranty work|1
+1103|Benjamin Moore|555-2103|benjamin.moore1103@mail.test|38 Maple Ct|Warranty work|1
+1104|Elizabeth White|555-2104|elizabeth.white1104@mail.test|944 Cedar Ln|Local delivery OK|1
+1105|Aisha Myers|555-2105|aisha.myers1105@mail.test|162 Depot St|Military discount|1
+1106|Christopher Bennett|555-2106|christopher.bennett1106@mail.test|568 River Rd|Corporate PO required|1
+1107|Leo Scott|555-2107|leo.scott1107@mail.test|664 Church St||1
+1108|Adrian Young|555-2108|adrian.young1108@mail.test|532 Maple Ct|Corporate PO required|1
+1109|Jordan Collins|555-2109|jordan.collins1109@mail.test|418 Washington Ave|Shuttle requested|1
+1110|Ruth Ramirez|555-2110|ruth.ramirez1110@mail.test|674 Bay Rd|Needs inspection sticker|1
+1111|Ella Flores|555-2111|ella.flores1111@mail.test|616 Elm St|After-hours pickup|1
+1112|Josiah Cook|555-2112|josiah.cook1112@mail.test|854 Valley Dr||1
+1113|Leo Nguyen|555-2113|leo.nguyen1113@mail.test|253 Washington Ave||1
+1114|Claire Evans|555-2114|claire.evans1114@mail.test|686 Depot St|AAA member|1
+1115|Matthew Whitaker|555-2115|matthew.whitaker1115@mail.test|528 Lincoln Way|Wait in lounge|1
+1116|Lily Green|555-2116|lily.green1116@mail.test|506 Mill Rd|Looking at used SUVs|1
+1117|Amelia Jackson|555-2117|amelia.jackson1117@mail.test|991 Highland Ave|Fleet account|1
+1118|Ruth Gutierrez|555-2118|ruth.gutierrez1118@mail.test|939 Elm St|Cash buyer|1
+1119|Diego Chen|555-2119|diego.chen1119@mail.test|111 Industrial Pkwy|Corporate PO required|1
+1120|Everly Sanders 1120|555-2120|everly.sanders1120@mail.test|496 Industrial Pkwy|Local delivery OK|1
+1121|Natalie Robinson|555-2121|natalie.robinson1121@mail.test|551 Mill Rd|Prefers morning drop-off|1
+1122|Andre Kowalski|555-2122|andre.kowalski1122@mail.test|427 Maple Ct|Local delivery OK|1
+1123|Chris Ramirez|555-2123|chris.ramirez1123@mail.test|716 Maple Ct|After-hours pickup|1
+1124|Ruth Jenkins 1124|555-2124|ruth.jenkins1124@mail.test|868 Sunset Blvd|Cash buyer|1
+1125|Matthew Howard|555-2125|matthew.howard1125@mail.test|160 Orchard Ln|Repeat customer|1
+1126|Sofia Hughes|555-2126|sofia.hughes1126@mail.test|544 Elm St|Cash buyer|1
+1127|Ruth OBrien|555-2127|ruth.obrien1127@mail.test|652 Valley Dr|Prefers morning drop-off|1
+1128|Joseph Sanchez|555-2128|joseph.sanchez1128@mail.test|550 Depot St||1
+1129|Joseph Hassan|555-2129|joseph.hassan1129@mail.test|605 Ridgeway|Local delivery OK|1
+1130|Mason Mitchell|555-2130|mason.mitchell1130@mail.test|922 Valley Dr|Local delivery OK|1
+1131|Ella Peterson|555-2131|ella.peterson1131@mail.test|962 Depot St||1
+1132|Olivia Powell|555-2132|olivia.powell1132@mail.test|484 Main St|Text before calling|1
+1133|Jamal Barnes|555-2133|jamal.barnes1133@mail.test|643 Orchard Ln|Warranty work|1
+1134|Chloe Parker|555-2134|chloe.parker1134@mail.test|296 Maple Ct|Local delivery OK|1
+1135|Paisley Anderson|555-2135|paisley.anderson1135@mail.test|785 Highland Ave|Looking at used SUVs|1
+1136|Daniel Kowalski|555-2136|daniel.kowalski1136@mail.test|273 Lakeview||1
+1137|Chris Shah|555-2137|chris.shah1137@mail.test|623 Washington Ave|Cash buyer|1
+1138|Alexander Patel|555-2138|alexander.patel1138@mail.test|515 Park Place|Looking at used SUVs|1
+1139|Isabella Perry|555-2139|isabella.perry1139@mail.test|329 Highland Ave|Cash buyer|1
+1140|Josiah Hughes|555-2140|josiah.hughes1140@mail.test|689 Highland Ave|Text before calling|1
+1141|Bella Turner|555-2141|bella.turner1141@mail.test|866 Main St|Military discount|1
+1142|Aurora Shah|555-2142|aurora.shah1142@mail.test|169 Oak Ave|Wait in lounge|1
+1143|Daniel Rogers|555-2143|daniel.rogers1143@mail.test|168 Mill Rd|Cash buyer|1
+1144|Michael Price|555-2144|michael.price1144@mail.test|844 Sunset Blvd|Needs inspection sticker|1
+1145|Josiah Wood|555-2145|josiah.wood1145@mail.test|79 Pine Blvd|Prefers morning drop-off|1
+1146|Aaron James|555-2146|aaron.james1146@mail.test|532 Sunset Blvd|Warranty work|1
+1147|Aisha Adams|555-2147|aisha.adams1147@mail.test|491 Lakeview||1
+1148|Nathan Sanders|555-2148|nathan.sanders1148@mail.test|633 Maple Ct||1
+1149|Chen Scott|555-2149|chen.scott1149@mail.test|795 Orchard Ln|Student discount|1
+1150|Grace Lopez|555-2150|grace.lopez1150@mail.test|631 Industrial Pkwy|Prefers morning drop-off|1
+1151|Ethan Parker|555-2151|ethan.parker1151@mail.test|247 Lakeview|Needs inspection sticker|1
+1152|Samuel Morris|555-2152|samuel.morris1152@mail.test|42 Park Place|Text before calling|1
+1153|David Scott 1153|555-2153|david.scott1153@mail.test|140 Main St|AAA member|1
+1154|Nathan Rossi|555-2154|nathan.rossi1154@mail.test|710 Depot St||1
+1155|Owen Brooks|555-2155|owen.brooks1155@mail.test|422 Church St||1
+1156|Diego Henderson|555-2156|diego.henderson1156@mail.test|398 Oak Ave|Needs inspection sticker|1
+1157|Dylan Cook|555-2157|dylan.cook1157@mail.test|524 Washington Ave|After-hours pickup|1
+1158|Thomas Cook|555-2158|thomas.cook1158@mail.test|791 Oak Ave|Shuttle requested|1
+1159|Aria Kelly|555-2159|aria.kelly1159@mail.test|376 Ridgeway|Prefers morning drop-off|1
+1160|Isaac Cox|555-2160|isaac.cox1160@mail.test|448 Elm St|Corporate PO required|1
+1161|Noah Evans|555-2161|noah.evans1161@mail.test|600 Sunset Blvd|VIP waiter|1
+1162|Nolan Young|555-2162|nolan.young1162@mail.test|362 Oak Ave||1
+1163|Adrian Russell|555-2163|adrian.russell1163@mail.test|181 Lincoln Way|Local delivery OK|1
+1164|Eli Cooper|555-2164|eli.cooper1164@mail.test|217 Valley Dr|Looking at used SUVs|1
+1165|Sara Hernandez|555-2165|sara.hernandez1165@mail.test|317 Main St|VIP waiter|1
+1166|Claire Thomas|555-2166|claire.thomas1166@mail.test|216 Park Place|Military discount|1
+1167|Owen Myers|555-2167|owen.myers1167@mail.test|811 Industrial Pkwy|Looking at used SUVs|1
+1168|Olivia Mitchell|555-2168|olivia.mitchell1168@mail.test|85 Orchard Ln|Text before calling|1
+1169|Andre Lopez|555-2169|andre.lopez1169@mail.test|74 Mill Rd|Local delivery OK|1
+1170|Maria Bell|555-2170|maria.bell1170@mail.test|424 Oak Ave|Parts special order|1
+1171|Christopher Foster|555-2171|christopher.foster1171@mail.test|721 Highland Ave|AAA member|1
+1172|Maria Santos|555-2172|maria.santos1172@mail.test|613 Cedar Ln|Cash buyer|1
+1173|Grace Diaz|555-2173|grace.diaz1173@mail.test|310 Washington Ave|Needs inspection sticker|1
+1174|Zoey Sullivan|555-2174|zoey.sullivan1174@mail.test|289 Ridgeway|Warranty work|1
+1175|Abigail Bradley|555-2175|abigail.bradley1175@mail.test|747 Oak Ave|Looking at used SUVs|1
+1176|Jordan Evans|555-2176|jordan.evans1176@mail.test|997 Harbor Rd|Wait in lounge|1
+1177|Sara Collins|555-2177|sara.collins1177@mail.test|809 Main St||1
+1178|Mateo Green|555-2178|mateo.green1178@mail.test|786 Washington Ave|Military discount|1
+1179|Olivia Hernandez|555-2179|olivia.hernandez1179@mail.test|79 Elm St|Student discount|1
+1180|Josiah Kim|555-2180|josiah.kim1180@mail.test|403 Pine Blvd|Looking at used SUVs|1
+1181|Marcus Carter|555-2181|marcus.carter1181@mail.test|184 Oak Ave|Student discount|1
+1182|Priya Garcia|555-2182|priya.garcia1182@mail.test|603 Valley Dr|Repeat customer|1
+1183|Jamal Fisher|555-2183|jamal.fisher1183@mail.test|890 Valley Dr|Needs inspection sticker|1
+1184|Daniel Henderson|555-2184|daniel.henderson1184@mail.test|114 Washington Ave||1
+1185|Evelyn Henderson|555-2185|evelyn.henderson1185@mail.test|577 Mill Rd|Text before calling|1
+1186|Samuel Mitchell|555-2186|samuel.mitchell1186@mail.test|31 Cedar Ln|Student discount|1
+1187|Mateo Watson|555-2187|mateo.watson1187@mail.test|50 Mill Rd|Military discount|1
+1188|Andrew Torres|555-2188|andrew.torres1188@mail.test|752 Valley Dr|Military discount|1
+1189|Sofia Bailey|555-2189|sofia.bailey1189@mail.test|681 Elm St|Text before calling|1

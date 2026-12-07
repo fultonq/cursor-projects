@@ -1,0 +1,1922 @@
+# id|invoice_id|sku|description|qty|unit_price|line_total
+1|1|LABOR|Radiator hose seepage|2.50|129.00|322.50
+2|1|PARTS|Parts|1.00|129.00|129.00
+3|2|LABOR|Spark plugs and coils|0.50|129.00|64.50
+4|2|PARTS|Parts|1.00|54.00|54.00
+5|3|LABOR|State inspection and oil change|5.50|129.00|709.50
+6|4|LABOR|Door lock actuator RR|2.50|129.00|322.50
+7|4|PARTS|Parts|1.00|54.00|54.00
+8|5|LABOR|Timing belt inspection|4.00|129.00|516.00
+9|6|LABOR|Spark plugs and coils|1.50|129.00|193.50
+10|6|PARTS|Parts|1.00|24.95|24.95
+11|7|LABOR|Fleet van: charging system check|1.00|129.00|129.00
+12|7|PARTS|Parts|1.00|39.95|39.95
+13|8|LABOR|Cabin and engine air filters|1.00|129.00|129.00
+14|8|PARTS|Parts|1.00|14.95|14.95
+15|9|SVC|Waiting special-order water pump|1.00|67.47|67.47
+16|10|LABOR|Customer request: tire rotation quote|5.50|129.00|709.50
+17|11|LABOR|Fleet van: charging system check|1.50|129.00|193.50
+18|12|LABOR|Check engine light diagnose|2.00|129.00|258.00
+19|12|PARTS|Parts|1.00|24.95|24.95
+20|13|LABOR|Alternator noise diagnose|3.00|129.00|387.00
+21|13|PARTS|Parts|1.00|24.95|24.95
+22|14|LABOR|Spark plugs and coils|2.50|129.00|322.50
+23|14|PARTS|Parts|1.00|279.00|279.00
+24|15|LABOR|Timing belt inspection|1.50|129.00|193.50
+25|15|PARTS|Parts|1.00|54.00|54.00
+26|16|LABOR|Fuel pump pressure test|4.00|129.00|516.00
+27|16|PARTS|Parts|1.00|189.00|189.00
+28|17|LABOR|Spark plugs and coils|2.50|129.00|322.50
+29|17|PARTS|Parts|1.00|129.00|129.00
+30|18|LABOR|Radiator hose seepage|2.00|129.00|258.00
+31|18|PARTS|Parts|1.00|39.95|39.95
+32|19|LABOR|Cabin and engine air filters|1.00|129.00|129.00
+33|19|PARTS|Parts|1.00|54.00|54.00
+34|20|LABOR|EVAP purge solenoid code|5.50|129.00|709.50
+35|20|PARTS|Parts|1.00|24.95|24.95
+36|21|LABOR|Wiper motor replacement|4.00|129.00|516.00
+37|21|PARTS|Parts|1.00|14.95|14.95
+38|22|PARTS|Parts|1.00|54.00|54.00
+39|23|PARTS|Parts|1.00|14.95|14.95
+40|24|LABOR|Brake fluid flush DOT4|1.00|129.00|129.00
+41|24|PARTS|Parts|1.00|279.00|279.00
+42|25|LABOR|Headlight aiming and bulb set|5.50|129.00|709.50
+43|25|PARTS|Parts|1.00|14.95|14.95
+44|26|LABOR|Waiting special-order water pump|0.50|129.00|64.50
+45|26|PARTS|Parts|1.00|79.95|79.95
+46|27|LABOR|State inspection and oil change|5.50|129.00|709.50
+47|28|LABOR|Battery test and replacement|5.50|129.00|709.50
+48|29|PARTS|Parts|1.00|14.95|14.95
+49|30|LABOR|Coolant flush and thermostat|3.00|129.00|387.00
+50|30|PARTS|Parts|1.00|129.00|129.00
+51|31|LABOR|State inspection and oil change|3.00|129.00|387.00
+52|32|LABOR|Door lock actuator RR|1.00|129.00|129.00
+53|32|PARTS|Parts|1.00|24.95|24.95
+54|33|LABOR|Brake fluid flush DOT4|1.50|129.00|193.50
+55|33|PARTS|Parts|1.00|14.95|14.95
+56|34|LABOR|Suspension clunk over bumps|1.00|129.00|129.00
+57|34|PARTS|Parts|1.00|279.00|279.00
+58|35|LABOR|Brake pulsation diagnose and pads|5.50|129.00|709.50
+59|35|PARTS|Parts|1.00|14.95|14.95
+60|36|LABOR|Coolant flush and thermostat|0.50|129.00|64.50
+61|36|PARTS|Parts|1.00|279.00|279.00
+62|37|LABOR|Wheel bearing rumble LF|5.50|129.00|709.50
+63|38|LABOR|Battery test and replacement|2.00|129.00|258.00
+64|38|PARTS|Parts|1.00|279.00|279.00
+65|39|LABOR|Alignment check after curb strike|2.00|129.00|258.00
+66|39|PARTS|Parts|1.00|279.00|279.00
+67|40|LABOR|O2 sensor bank 1 replacement|2.00|129.00|258.00
+68|40|PARTS|Parts|1.00|14.95|14.95
+69|41|LABOR|Serpentine belt and tensioner|3.00|129.00|387.00
+70|41|PARTS|Parts|1.00|54.00|54.00
+71|42|LABOR|Differential fluid service|5.50|129.00|709.50
+72|42|PARTS|Parts|1.00|54.00|54.00
+73|43|LABOR|Radiator hose seepage|3.00|129.00|387.00
+74|43|PARTS|Parts|1.00|39.95|39.95
+75|44|LABOR|Oil change and multi-point inspection|4.00|129.00|516.00
+76|44|PARTS|Parts|1.00|39.95|39.95
+77|45|LABOR|Differential fluid service|5.50|129.00|709.50
+78|45|PARTS|Parts|1.00|54.00|54.00
+79|46|LABOR|Alignment check after curb strike|5.50|129.00|709.50
+80|46|PARTS|Parts|1.00|14.95|14.95
+81|47|LABOR|Pre-purchase inspection|1.00|129.00|129.00
+82|47|PARTS|Parts|1.00|24.95|24.95
+83|48|LABOR|Timing belt inspection|0.50|129.00|64.50
+84|49|LABOR|Exhaust leak repair|1.00|129.00|129.00
+85|49|PARTS|Parts|1.00|79.95|79.95
+86|50|LABOR|Door lock actuator RR|1.00|129.00|129.00
+87|50|PARTS|Parts|1.00|54.00|54.00
+88|51|PARTS|Parts|1.00|54.00|54.00
+89|52|LABOR|Fleet van: charging system check|4.00|129.00|516.00
+90|53|LABOR|Exhaust leak repair|5.50|129.00|709.50
+91|53|PARTS|Parts|1.00|129.00|129.00
+92|54|LABOR|Pre-sale detail and safety check|2.00|129.00|258.00
+93|54|PARTS|Parts|1.00|39.95|39.95
+94|55|LABOR|Wheel bearing rumble LF|2.50|129.00|322.50
+95|55|PARTS|Parts|1.00|54.00|54.00
+96|56|PARTS|Parts|1.00|39.95|39.95
+97|57|LABOR|Wheel bearing rumble LF|1.50|129.00|193.50
+98|57|PARTS|Parts|1.00|39.95|39.95
+99|58|LABOR|Suspension clunk over bumps|5.50|129.00|709.50
+100|59|LABOR|EVAP purge solenoid code|0.50|129.00|64.50
+101|59|PARTS|Parts|1.00|279.00|279.00
+102|60|LABOR|Cabin and engine air filters|4.00|129.00|516.00
+103|60|PARTS|Parts|1.00|279.00|279.00
+104|61|LABOR|Rust perforation estimate|4.00|129.00|516.00
+105|61|PARTS|Parts|1.00|279.00|279.00
+106|62|LABOR|Differential fluid service|2.00|129.00|258.00
+107|62|PARTS|Parts|1.00|24.95|24.95
+108|63|LABOR|Fleet van: charging system check|4.00|129.00|516.00
+109|63|PARTS|Parts|1.00|79.95|79.95
+110|64|LABOR|Check engine light diagnose|3.00|129.00|387.00
+111|64|PARTS|Parts|1.00|79.95|79.95
+112|65|LABOR|Power window regulator RF|0.50|129.00|64.50
+113|65|PARTS|Parts|1.00|39.95|39.95
+114|66|PARTS|Parts|1.00|39.95|39.95
+115|67|LABOR|Brake fluid flush DOT4|2.00|129.00|258.00
+116|67|PARTS|Parts|1.00|39.95|39.95
+117|68|LABOR|Serpentine belt and tensioner|1.00|129.00|129.00
+118|68|PARTS|Parts|1.00|39.95|39.95
+119|69|LABOR|Pre-purchase inspection|5.50|129.00|709.50
+120|69|PARTS|Parts|1.00|189.00|189.00
+121|70|LABOR|Pre-sale detail and safety check|3.00|129.00|387.00
+122|70|PARTS|Parts|1.00|79.95|79.95
+123|71|LABOR|Fleet van: charging system check|1.00|129.00|129.00
+124|71|PARTS|Parts|1.00|189.00|189.00
+125|72|LABOR|Alignment check after curb strike|3.00|129.00|387.00
+126|72|PARTS|Parts|1.00|24.95|24.95
+127|73|LABOR|Wheel bearing rumble LF|4.00|129.00|516.00
+128|73|PARTS|Parts|1.00|39.95|39.95
+129|74|LABOR|Customer request: tire rotation quote|1.00|129.00|129.00
+130|74|PARTS|Parts|1.00|129.00|129.00
+131|75|LABOR|Alignment check after curb strike|1.50|129.00|193.50
+132|75|PARTS|Parts|1.00|54.00|54.00
+133|76|LABOR|Suspension clunk over bumps|1.50|129.00|193.50
+134|76|PARTS|Parts|1.00|279.00|279.00
+135|77|LABOR|Tire rotation and balance|0.50|129.00|64.50
+136|77|PARTS|Parts|1.00|129.00|129.00
+137|78|PARTS|Parts|1.00|54.00|54.00
+138|79|PARTS|Parts|1.00|24.95|24.95
+139|80|LABOR|O2 sensor bank 1 replacement|4.00|129.00|516.00
+140|80|PARTS|Parts|1.00|79.95|79.95
+141|81|LABOR|Transmission fluid service|1.00|129.00|129.00
+142|81|PARTS|Parts|1.00|24.95|24.95
+143|82|LABOR|Radiator hose seepage|3.00|129.00|387.00
+144|82|PARTS|Parts|1.00|79.95|79.95
+145|83|LABOR|AC recharge and leak test|2.50|129.00|322.50
+146|83|PARTS|Parts|1.00|14.95|14.95
+147|84|LABOR|Tire rotation and balance|3.00|129.00|387.00
+148|84|PARTS|Parts|1.00|79.95|79.95
+149|85|LABOR|State inspection and oil change|1.00|129.00|129.00
+150|85|PARTS|Parts|1.00|24.95|24.95
+151|86|LABOR|Pre-purchase inspection|4.00|129.00|516.00
+152|86|PARTS|Parts|1.00|14.95|14.95
+153|87|LABOR|Starter intermittent no-crank|0.50|129.00|64.50
+154|87|PARTS|Parts|1.00|189.00|189.00
+155|88|LABOR|Alignment check after curb strike|2.00|129.00|258.00
+156|88|PARTS|Parts|1.00|279.00|279.00
+157|89|LABOR|Rust perforation estimate|2.00|129.00|258.00
+158|89|PARTS|Parts|1.00|279.00|279.00
+159|90|LABOR|Headlight aiming and bulb set|4.00|129.00|516.00
+160|90|PARTS|Parts|1.00|54.00|54.00
+161|91|LABOR|Tire rotation and balance|0.50|129.00|64.50
+162|91|PARTS|Parts|1.00|279.00|279.00
+163|92|LABOR|Fleet van: charging system check|1.00|129.00|129.00
+164|92|PARTS|Parts|1.00|129.00|129.00
+165|93|LABOR|Suspension clunk over bumps|4.00|129.00|516.00
+166|93|PARTS|Parts|1.00|129.00|129.00
+167|94|LABOR|Cabin and engine air filters|2.50|129.00|322.50
+168|94|PARTS|Parts|1.00|79.95|79.95
+169|95|LABOR|AC recharge and leak test|1.50|129.00|193.50
+170|95|PARTS|Parts|1.00|129.00|129.00
+171|96|LABOR|Oil change and multi-point inspection|2.00|129.00|258.00
+172|96|PARTS|Parts|1.00|189.00|189.00
+173|97|LABOR|Cabin and engine air filters|1.50|129.00|193.50
+174|97|PARTS|Parts|1.00|279.00|279.00
+175|98|LABOR|Coolant flush and thermostat|1.50|129.00|193.50
+176|98|PARTS|Parts|1.00|129.00|129.00
+177|99|LABOR|EVAP purge solenoid code|1.00|129.00|129.00
+178|99|PARTS|Parts|1.00|189.00|189.00
+179|100|LABOR|Oil change and multi-point inspection|2.00|129.00|258.00
+180|100|PARTS|Parts|1.00|54.00|54.00
+181|101|LABOR|Oil change and multi-point inspection|1.50|129.00|193.50
+182|101|PARTS|Parts|1.00|14.95|14.95
+183|102|PARTS|Parts|1.00|54.00|54.00
+184|103|LABOR|Brake pulsation diagnose and pads|2.00|129.00|258.00
+185|103|PARTS|Parts|1.00|129.00|129.00
+186|104|LABOR|Brake pulsation diagnose and pads|1.50|129.00|193.50
+187|104|PARTS|Parts|1.00|14.95|14.95
+188|105|LABOR|Rust perforation estimate|2.50|129.00|322.50
+189|105|PARTS|Parts|1.00|54.00|54.00
+190|106|LABOR|Timing belt inspection|1.00|129.00|129.00
+191|106|PARTS|Parts|1.00|39.95|39.95
+192|107|LABOR|Door lock actuator RR|2.50|129.00|322.50
+193|107|PARTS|Parts|1.00|14.95|14.95
+194|108|LABOR|Spark plugs and coils|1.00|129.00|129.00
+195|108|PARTS|Parts|1.00|279.00|279.00
+196|109|LABOR|Starter intermittent no-crank|1.50|129.00|193.50
+197|109|PARTS|Parts|1.00|129.00|129.00
+198|110|LABOR|Brake fluid flush DOT4|4.00|129.00|516.00
+199|110|PARTS|Parts|1.00|24.95|24.95
+200|111|LABOR|Alternator noise diagnose|4.00|129.00|516.00
+201|111|PARTS|Parts|1.00|279.00|279.00
+202|112|LABOR|Fleet van: charging system check|5.50|129.00|709.50
+203|112|PARTS|Parts|1.00|54.00|54.00
+204|113|LABOR|Transmission fluid service|0.50|129.00|64.50
+205|113|PARTS|Parts|1.00|39.95|39.95
+206|114|LABOR|Radiator hose seepage|2.50|129.00|322.50
+207|114|PARTS|Parts|1.00|39.95|39.95
+208|115|LABOR|Exhaust leak repair|1.50|129.00|193.50
+209|115|PARTS|Parts|1.00|189.00|189.00
+210|116|LABOR|Check engine light diagnose|5.50|129.00|709.50
+211|116|PARTS|Parts|1.00|39.95|39.95
+212|117|LABOR|Alternator noise diagnose|1.00|129.00|129.00
+213|117|PARTS|Parts|1.00|79.95|79.95
+214|118|LABOR|Differential fluid service|4.00|129.00|516.00
+215|119|LABOR|O2 sensor bank 1 replacement|1.00|129.00|129.00
+216|119|PARTS|Parts|1.00|24.95|24.95
+217|120|LABOR|Brake pulsation diagnose and pads|0.50|129.00|64.50
+218|120|PARTS|Parts|1.00|24.95|24.95
+219|121|LABOR|Door lock actuator RR|1.00|129.00|129.00
+220|121|PARTS|Parts|1.00|79.95|79.95
+221|122|LABOR|Check engine light diagnose|5.50|129.00|709.50
+222|122|PARTS|Parts|1.00|39.95|39.95
+223|123|PARTS|Parts|1.00|79.95|79.95
+224|124|LABOR|Timing belt inspection|2.50|129.00|322.50
+225|124|PARTS|Parts|1.00|24.95|24.95
+226|125|LABOR|Waiting special-order water pump|2.50|129.00|322.50
+227|125|PARTS|Parts|1.00|189.00|189.00
+228|126|LABOR|Door lock actuator RR|3.00|129.00|387.00
+229|126|PARTS|Parts|1.00|189.00|189.00
+230|127|SVC|Wheel bearing rumble LF|1.00|201.44|201.44
+231|128|LABOR|Starter intermittent no-crank|1.50|129.00|193.50
+232|128|PARTS|Parts|1.00|24.95|24.95
+233|129|LABOR|Transmission fluid service|4.00|129.00|516.00
+234|130|LABOR|Cabin and engine air filters|5.50|129.00|709.50
+235|130|PARTS|Parts|1.00|54.00|54.00
+236|131|LABOR|Timing belt inspection|1.00|129.00|129.00
+237|131|PARTS|Parts|1.00|79.95|79.95
+238|132|LABOR|O2 sensor bank 1 replacement|3.00|129.00|387.00
+239|132|PARTS|Parts|1.00|129.00|129.00
+240|133|LABOR|AC recharge and leak test|4.00|129.00|516.00
+241|133|PARTS|Parts|1.00|54.00|54.00
+242|134|LABOR|Customer request: tire rotation quote|5.50|129.00|709.50
+243|134|PARTS|Parts|1.00|129.00|129.00
+244|135|LABOR|Rust perforation estimate|1.50|129.00|193.50
+245|135|PARTS|Parts|1.00|79.95|79.95
+246|136|LABOR|Alignment check after curb strike|1.00|129.00|129.00
+247|136|PARTS|Parts|1.00|39.95|39.95
+248|137|LABOR|Serpentine belt and tensioner|4.00|129.00|516.00
+249|137|PARTS|Parts|1.00|39.95|39.95
+250|138|LABOR|Spark plugs and coils|3.00|129.00|387.00
+251|138|PARTS|Parts|1.00|79.95|79.95
+252|139|LABOR|Timing belt inspection|2.50|129.00|322.50
+253|139|PARTS|Parts|1.00|279.00|279.00
+254|140|LABOR|Check engine light diagnose|0.50|129.00|64.50
+255|140|PARTS|Parts|1.00|279.00|279.00
+256|141|LABOR|Pre-sale detail and safety check|5.50|129.00|709.50
+257|141|PARTS|Parts|1.00|54.00|54.00
+258|142|LABOR|Brake fluid flush DOT4|1.50|129.00|193.50
+259|142|PARTS|Parts|1.00|39.95|39.95
+260|143|PARTS|Parts|1.00|129.00|129.00
+261|144|LABOR|State inspection and oil change|4.00|129.00|516.00
+262|144|PARTS|Parts|1.00|79.95|79.95
+263|145|LABOR|AC recharge and leak test|0.50|129.00|64.50
+264|145|PARTS|Parts|1.00|129.00|129.00
+265|146|LABOR|Exhaust leak repair|3.00|129.00|387.00
+266|146|PARTS|Parts|1.00|54.00|54.00
+267|147|LABOR|Starter intermittent no-crank|1.00|129.00|129.00
+268|147|PARTS|Parts|1.00|79.95|79.95
+269|148|PARTS|Parts|1.00|39.95|39.95
+270|149|LABOR|Serpentine belt and tensioner|2.00|129.00|258.00
+271|149|PARTS|Parts|1.00|14.95|14.95
+272|150|LABOR|Wheel bearing rumble LF|5.50|129.00|709.50
+273|150|PARTS|Parts|1.00|14.95|14.95
+274|151|PARTS|Parts|1.00|79.95|79.95
+275|152|LABOR|Waiting special-order water pump|0.50|129.00|64.50
+276|152|PARTS|Parts|1.00|189.00|189.00
+277|153|LABOR|Differential fluid service|3.00|129.00|387.00
+278|153|PARTS|Parts|1.00|129.00|129.00
+279|154|LABOR|Cabin and engine air filters|2.50|129.00|322.50
+280|154|PARTS|Parts|1.00|54.00|54.00
+281|155|LABOR|Check engine light diagnose|1.00|129.00|129.00
+282|155|PARTS|Parts|1.00|189.00|189.00
+283|156|LABOR|Power window regulator RF|2.50|129.00|322.50
+284|156|PARTS|Parts|1.00|54.00|54.00
+285|157|LABOR|Customer request: tire rotation quote|3.00|129.00|387.00
+286|157|PARTS|Parts|1.00|189.00|189.00
+287|158|LABOR|Fleet van: charging system check|1.50|129.00|193.50
+288|158|PARTS|Parts|1.00|279.00|279.00
+289|159|LABOR|Headlight aiming and bulb set|1.50|129.00|193.50
+290|159|PARTS|Parts|1.00|39.95|39.95
+291|160|LABOR|Pre-sale detail and safety check|0.50|129.00|64.50
+292|160|PARTS|Parts|1.00|129.00|129.00
+293|161|LABOR|Alignment check after curb strike|4.00|129.00|516.00
+294|161|PARTS|Parts|1.00|39.95|39.95
+295|162|LABOR|Differential fluid service|1.00|129.00|129.00
+296|162|PARTS|Parts|1.00|279.00|279.00
+297|163|PARTS|Parts|1.00|14.95|14.95
+298|164|LABOR|Check engine light diagnose|2.50|129.00|322.50
+299|165|LABOR|Power window regulator RF|1.00|129.00|129.00
+300|165|PARTS|Parts|1.00|54.00|54.00
+301|166|LABOR|AC recharge and leak test|2.00|129.00|258.00
+302|166|PARTS|Parts|1.00|79.95|79.95
+303|167|LABOR|Oil change and multi-point inspection|3.00|129.00|387.00
+304|167|PARTS|Parts|1.00|279.00|279.00
+305|168|LABOR|Brake fluid flush DOT4|2.00|129.00|258.00
+306|169|LABOR|Brake pulsation diagnose and pads|1.00|129.00|129.00
+307|169|PARTS|Parts|1.00|54.00|54.00
+308|170|LABOR|AC recharge and leak test|2.00|129.00|258.00
+309|170|PARTS|Parts|1.00|54.00|54.00
+310|171|LABOR|Customer request: tire rotation quote|5.50|129.00|709.50
+311|171|PARTS|Parts|1.00|24.95|24.95
+312|172|LABOR|State inspection and oil change|0.50|129.00|64.50
+313|172|PARTS|Parts|1.00|79.95|79.95
+314|173|LABOR|Cabin and engine air filters|0.50|129.00|64.50
+315|173|PARTS|Parts|1.00|79.95|79.95
+316|174|LABOR|Pre-purchase inspection|2.50|129.00|322.50
+317|174|PARTS|Parts|1.00|24.95|24.95
+318|175|PARTS|Parts|1.00|279.00|279.00
+319|176|LABOR|Fuel pump pressure test|1.00|129.00|129.00
+320|176|PARTS|Parts|1.00|79.95|79.95
+321|177|LABOR|Coolant flush and thermostat|5.50|129.00|709.50
+322|177|PARTS|Parts|1.00|39.95|39.95
+323|178|LABOR|Radiator hose seepage|0.50|129.00|64.50
+324|178|PARTS|Parts|1.00|279.00|279.00
+325|179|LABOR|Rust perforation estimate|4.00|129.00|516.00
+326|179|PARTS|Parts|1.00|279.00|279.00
+327|180|PARTS|Parts|1.00|39.95|39.95
+328|181|LABOR|Cabin and engine air filters|0.50|129.00|64.50
+329|181|PARTS|Parts|1.00|279.00|279.00
+330|182|LABOR|Power window regulator RF|4.00|129.00|516.00
+331|182|PARTS|Parts|1.00|279.00|279.00
+332|183|LABOR|Tire rotation and balance|5.50|129.00|709.50
+333|183|PARTS|Parts|1.00|279.00|279.00
+334|184|LABOR|Fuel pump pressure test|1.00|129.00|129.00
+335|184|PARTS|Parts|1.00|279.00|279.00
+336|185|LABOR|Timing belt inspection|0.50|129.00|64.50
+337|185|PARTS|Parts|1.00|14.95|14.95
+338|186|LABOR|Oil change and multi-point inspection|2.50|129.00|322.50
+339|186|PARTS|Parts|1.00|14.95|14.95
+340|187|LABOR|Battery test and replacement|1.50|129.00|193.50
+341|187|PARTS|Parts|1.00|79.95|79.95
+342|188|LABOR|State inspection and oil change|5.50|129.00|709.50
+343|188|PARTS|Parts|1.00|129.00|129.00
+344|189|PARTS|Parts|1.00|279.00|279.00
+345|190|LABOR|Waiting special-order water pump|1.00|129.00|129.00
+346|190|PARTS|Parts|1.00|14.95|14.95
+347|191|LABOR|Battery test and replacement|0.50|129.00|64.50
+348|191|PARTS|Parts|1.00|14.95|14.95
+349|192|PARTS|Parts|1.00|24.95|24.95
+350|193|LABOR|Alignment check after curb strike|2.00|129.00|258.00
+351|193|PARTS|Parts|1.00|79.95|79.95
+352|194|LABOR|Fleet van: charging system check|1.00|129.00|129.00
+353|194|PARTS|Parts|1.00|24.95|24.95
+354|195|LABOR|Customer request: tire rotation quote|0.50|129.00|64.50
+355|195|PARTS|Parts|1.00|79.95|79.95
+356|196|LABOR|Exhaust leak repair|1.50|129.00|193.50
+357|196|PARTS|Parts|1.00|39.95|39.95
+358|197|LABOR|Oil change and multi-point inspection|1.00|129.00|129.00
+359|198|LABOR|Door lock actuator RR|1.00|129.00|129.00
+360|198|PARTS|Parts|1.00|129.00|129.00
+361|199|LABOR|Rust perforation estimate|2.00|129.00|258.00
+362|199|PARTS|Parts|1.00|24.95|24.95
+363|200|LABOR|Cabin and engine air filters|1.50|129.00|193.50
+364|200|PARTS|Parts|1.00|24.95|24.95
+365|201|PARTS|Parts|1.00|14.95|14.95
+366|202|LABOR|AC recharge and leak test|2.50|129.00|322.50
+367|202|PARTS|Parts|1.00|54.00|54.00
+368|203|LABOR|Serpentine belt and tensioner|0.50|129.00|64.50
+369|203|PARTS|Parts|1.00|54.00|54.00
+370|204|LABOR|Brake fluid flush DOT4|2.50|129.00|322.50
+371|204|PARTS|Parts|1.00|79.95|79.95
+372|205|LABOR|Differential fluid service|3.00|129.00|387.00
+373|205|PARTS|Parts|1.00|189.00|189.00
+374|206|LABOR|Brake fluid flush DOT4|0.50|129.00|64.50
+375|206|PARTS|Parts|1.00|39.95|39.95
+376|207|LABOR|AC recharge and leak test|5.50|129.00|709.50
+377|208|LABOR|Door lock actuator RR|2.00|129.00|258.00
+378|208|PARTS|Parts|1.00|79.95|79.95
+379|209|LABOR|Check engine light diagnose|5.50|129.00|709.50
+380|209|PARTS|Parts|1.00|279.00|279.00
+381|210|LABOR|Differential fluid service|1.00|129.00|129.00
+382|210|PARTS|Parts|1.00|129.00|129.00
+383|211|LABOR|Wheel bearing rumble LF|1.50|129.00|193.50
+384|211|PARTS|Parts|1.00|129.00|129.00
+385|212|LABOR|State inspection and oil change|4.00|129.00|516.00
+386|212|PARTS|Parts|1.00|39.95|39.95
+387|213|LABOR|Customer request: tire rotation quote|2.00|129.00|258.00
+388|213|PARTS|Parts|1.00|279.00|279.00
+389|214|LABOR|Suspension clunk over bumps|1.00|129.00|129.00
+390|214|PARTS|Parts|1.00|39.95|39.95
+391|215|LABOR|Rust perforation estimate|0.50|129.00|64.50
+392|215|PARTS|Parts|1.00|14.95|14.95
+393|216|LABOR|Brake pulsation diagnose and pads|3.00|129.00|387.00
+394|216|PARTS|Parts|1.00|189.00|189.00
+395|217|LABOR|Battery test and replacement|2.50|129.00|322.50
+396|217|PARTS|Parts|1.00|129.00|129.00
+397|218|LABOR|Coolant flush and thermostat|4.00|129.00|516.00
+398|218|PARTS|Parts|1.00|24.95|24.95
+399|219|LABOR|Rust perforation estimate|0.50|129.00|64.50
+400|219|PARTS|Parts|1.00|279.00|279.00
+401|220|LABOR|Wiper motor replacement|4.00|129.00|516.00
+402|220|PARTS|Parts|1.00|279.00|279.00
+403|221|LABOR|Wiper motor replacement|2.50|129.00|322.50
+404|222|LABOR|Wheel bearing rumble LF|1.50|129.00|193.50
+405|222|PARTS|Parts|1.00|189.00|189.00
+406|223|LABOR|Serpentine belt and tensioner|2.50|129.00|322.50
+407|223|PARTS|Parts|1.00|79.95|79.95
+408|224|LABOR|Serpentine belt and tensioner|2.00|129.00|258.00
+409|224|PARTS|Parts|1.00|39.95|39.95
+410|225|LABOR|Alignment check after curb strike|3.00|129.00|387.00
+411|225|PARTS|Parts|1.00|24.95|24.95
+412|226|LABOR|Alternator noise diagnose|5.50|129.00|709.50
+413|226|PARTS|Parts|1.00|129.00|129.00
+414|227|LABOR|Wiper motor replacement|1.50|129.00|193.50
+415|227|PARTS|Parts|1.00|39.95|39.95
+416|228|LABOR|Pre-sale detail and safety check|0.50|129.00|64.50
+417|228|PARTS|Parts|1.00|279.00|279.00
+418|229|PARTS|Parts|1.00|129.00|129.00
+419|230|LABOR|Oil change and multi-point inspection|1.00|129.00|129.00
+420|230|PARTS|Parts|1.00|129.00|129.00
+421|231|LABOR|Headlight aiming and bulb set|1.00|129.00|129.00
+422|231|PARTS|Parts|1.00|79.95|79.95
+423|232|LABOR|Suspension clunk over bumps|0.50|129.00|64.50
+424|232|PARTS|Parts|1.00|129.00|129.00
+425|233|LABOR|Door lock actuator RR|0.50|129.00|64.50
+426|233|PARTS|Parts|1.00|39.95|39.95
+427|234|LABOR|Pre-sale detail and safety check|1.50|129.00|193.50
+428|235|PARTS|Parts|1.00|79.95|79.95
+429|236|LABOR|Tire rotation and balance|3.00|129.00|387.00
+430|236|PARTS|Parts|1.00|14.95|14.95
+431|237|LABOR|Battery test and replacement|0.50|129.00|64.50
+432|237|PARTS|Parts|1.00|189.00|189.00
+433|238|PARTS|Parts|1.00|39.95|39.95
+434|239|LABOR|Brake fluid flush DOT4|5.50|129.00|709.50
+435|239|PARTS|Parts|1.00|129.00|129.00
+436|240|LABOR|Transmission fluid service|3.00|129.00|387.00
+437|240|PARTS|Parts|1.00|189.00|189.00
+438|241|LABOR|Tire rotation and balance|5.50|129.00|709.50
+439|242|LABOR|Wiper motor replacement|2.50|129.00|322.50
+440|242|PARTS|Parts|1.00|24.95|24.95
+441|243|LABOR|Headlight aiming and bulb set|1.50|129.00|193.50
+442|243|PARTS|Parts|1.00|54.00|54.00
+443|244|LABOR|State inspection and oil change|2.00|129.00|258.00
+444|244|PARTS|Parts|1.00|79.95|79.95
+445|245|LABOR|Tire rotation and balance|3.00|129.00|387.00
+446|246|LABOR|Cabin and engine air filters|0.50|129.00|64.50
+447|247|LABOR|Oil change and multi-point inspection|5.50|129.00|709.50
+448|247|PARTS|Parts|1.00|189.00|189.00
+449|248|LABOR|Fleet van: charging system check|2.00|129.00|258.00
+450|248|PARTS|Parts|1.00|14.95|14.95
+451|249|LABOR|Coolant flush and thermostat|1.00|129.00|129.00
+452|249|PARTS|Parts|1.00|24.95|24.95
+453|250|LABOR|Spark plugs and coils|0.50|129.00|64.50
+454|250|PARTS|Parts|1.00|279.00|279.00
+455|251|LABOR|Alternator noise diagnose|1.00|129.00|129.00
+456|252|LABOR|Oil change and multi-point inspection|1.00|129.00|129.00
+457|252|PARTS|Parts|1.00|189.00|189.00
+458|253|LABOR|EVAP purge solenoid code|1.50|129.00|193.50
+459|253|PARTS|Parts|1.00|129.00|129.00
+460|254|LABOR|Rust perforation estimate|0.50|129.00|64.50
+461|254|PARTS|Parts|1.00|279.00|279.00
+462|255|LABOR|Rust perforation estimate|2.00|129.00|258.00
+463|255|PARTS|Parts|1.00|39.95|39.95
+464|256|LABOR|EVAP purge solenoid code|5.50|129.00|709.50
+465|256|PARTS|Parts|1.00|24.95|24.95
+466|257|LABOR|Alternator noise diagnose|2.00|129.00|258.00
+467|258|LABOR|Oil change and multi-point inspection|3.00|129.00|387.00
+468|258|PARTS|Parts|1.00|279.00|279.00
+469|259|PARTS|Parts|1.00|129.00|129.00
+470|260|LABOR|Wiper motor replacement|0.50|129.00|64.50
+471|261|LABOR|Fuel pump pressure test|4.00|129.00|516.00
+472|261|PARTS|Parts|1.00|279.00|279.00
+473|262|LABOR|Wiper motor replacement|1.50|129.00|193.50
+474|262|PARTS|Parts|1.00|79.95|79.95
+475|263|LABOR|Fleet van: charging system check|1.00|129.00|129.00
+476|263|PARTS|Parts|1.00|129.00|129.00
+477|264|LABOR|O2 sensor bank 1 replacement|3.00|129.00|387.00
+478|264|PARTS|Parts|1.00|39.95|39.95
+479|265|LABOR|Headlight aiming and bulb set|2.50|129.00|322.50
+480|265|PARTS|Parts|1.00|14.95|14.95
+481|266|LABOR|Power window regulator RF|4.00|129.00|516.00
+482|266|PARTS|Parts|1.00|24.95|24.95
+483|267|LABOR|Door lock actuator RR|2.00|129.00|258.00
+484|268|LABOR|Cabin and engine air filters|1.00|129.00|129.00
+485|268|PARTS|Parts|1.00|14.95|14.95
+486|269|LABOR|Waiting special-order water pump|1.00|129.00|129.00
+487|269|PARTS|Parts|1.00|279.00|279.00
+488|270|LABOR|Check engine light diagnose|0.50|129.00|64.50
+489|270|PARTS|Parts|1.00|54.00|54.00
+490|271|LABOR|AC recharge and leak test|1.00|129.00|129.00
+491|271|PARTS|Parts|1.00|24.95|24.95
+492|272|LABOR|Brake pulsation diagnose and pads|2.00|129.00|258.00
+493|273|LABOR|Brake pulsation diagnose and pads|1.50|129.00|193.50
+494|273|PARTS|Parts|1.00|189.00|189.00
+495|274|LABOR|Exhaust leak repair|0.50|129.00|64.50
+496|274|PARTS|Parts|1.00|24.95|24.95
+497|275|LABOR|Transmission fluid service|3.00|129.00|387.00
+498|276|LABOR|AC recharge and leak test|4.00|129.00|516.00
+499|277|LABOR|Cabin and engine air filters|5.50|129.00|709.50
+500|277|PARTS|Parts|1.00|39.95|39.95
+501|278|LABOR|Brake pulsation diagnose and pads|4.00|129.00|516.00
+502|278|PARTS|Parts|1.00|14.95|14.95
+503|279|LABOR|Wheel bearing rumble LF|4.00|129.00|516.00
+504|279|PARTS|Parts|1.00|129.00|129.00
+505|280|LABOR|Oil change and multi-point inspection|3.00|129.00|387.00
+506|280|PARTS|Parts|1.00|129.00|129.00
+507|281|LABOR|Alignment check after curb strike|2.50|129.00|322.50
+508|281|PARTS|Parts|1.00|39.95|39.95
+509|282|LABOR|Alignment check after curb strike|5.50|129.00|709.50
+510|282|PARTS|Parts|1.00|14.95|14.95
+511|283|LABOR|Pre-sale detail and safety check|0.50|129.00|64.50
+512|283|PARTS|Parts|1.00|189.00|189.00
+513|284|PARTS|Parts|1.00|189.00|189.00
+514|285|LABOR|Alternator noise diagnose|4.00|129.00|516.00
+515|285|PARTS|Parts|1.00|39.95|39.95
+516|286|LABOR|Alignment check after curb strike|2.00|129.00|258.00
+517|286|PARTS|Parts|1.00|14.95|14.95
+518|287|LABOR|Alternator noise diagnose|0.50|129.00|64.50
+519|287|PARTS|Parts|1.00|24.95|24.95
+520|288|PARTS|Parts|1.00|54.00|54.00
+521|289|LABOR|Battery test and replacement|2.00|129.00|258.00
+522|290|PARTS|Parts|1.00|79.95|79.95
+523|291|LABOR|Pre-sale detail and safety check|5.50|129.00|709.50
+524|291|PARTS|Parts|1.00|39.95|39.95
+525|292|LABOR|Spark plugs and coils|2.00|129.00|258.00
+526|292|PARTS|Parts|1.00|189.00|189.00
+527|293|LABOR|Fleet van: charging system check|1.00|129.00|129.00
+528|293|PARTS|Parts|1.00|39.95|39.95
+529|294|LABOR|Wheel bearing rumble LF|1.50|129.00|193.50
+530|294|PARTS|Parts|1.00|14.95|14.95
+531|295|LABOR|Serpentine belt and tensioner|2.50|129.00|322.50
+532|295|PARTS|Parts|1.00|39.95|39.95
+533|296|LABOR|AC recharge and leak test|3.00|129.00|387.00
+534|296|PARTS|Parts|1.00|79.95|79.95
+535|297|LABOR|Battery test and replacement|0.50|129.00|64.50
+536|297|PARTS|Parts|1.00|129.00|129.00
+537|298|LABOR|Serpentine belt and tensioner|0.50|129.00|64.50
+538|298|PARTS|Parts|1.00|24.95|24.95
+539|299|LABOR|Headlight aiming and bulb set|3.00|129.00|387.00
+540|299|PARTS|Parts|1.00|79.95|79.95
+541|300|LABOR|Suspension clunk over bumps|2.00|129.00|258.00
+542|300|PARTS|Parts|1.00|39.95|39.95
+543|301|LABOR|Serpentine belt and tensioner|1.50|129.00|193.50
+544|301|PARTS|Parts|1.00|39.95|39.95
+545|302|LABOR|Fleet van: charging system check|2.50|129.00|322.50
+546|302|PARTS|Parts|1.00|39.95|39.95
+547|303|LABOR|Wheel bearing rumble LF|3.00|129.00|387.00
+548|303|PARTS|Parts|1.00|39.95|39.95
+549|304|LABOR|State inspection and oil change|4.00|129.00|516.00
+550|304|PARTS|Parts|1.00|54.00|54.00
+551|305|LABOR|Radiator hose seepage|5.50|129.00|709.50
+552|305|PARTS|Parts|1.00|14.95|14.95
+553|306|LABOR|Radiator hose seepage|0.50|129.00|64.50
+554|306|PARTS|Parts|1.00|14.95|14.95
+555|307|LABOR|Tire rotation and balance|2.00|129.00|258.00
+556|307|PARTS|Parts|1.00|79.95|79.95
+557|308|LABOR|Waiting special-order water pump|1.00|129.00|129.00
+558|308|PARTS|Parts|1.00|189.00|189.00
+559|309|LABOR|Waiting special-order water pump|4.00|129.00|516.00
+560|309|PARTS|Parts|1.00|279.00|279.00
+561|310|LABOR|Pre-purchase inspection|2.00|129.00|258.00
+562|310|PARTS|Parts|1.00|189.00|189.00
+563|311|LABOR|Exhaust leak repair|2.50|129.00|322.50
+564|311|PARTS|Parts|1.00|24.95|24.95
+565|312|LABOR|Battery test and replacement|0.50|129.00|64.50
+566|312|PARTS|Parts|1.00|24.95|24.95
+567|313|LABOR|Wheel bearing rumble LF|4.00|129.00|516.00
+568|313|PARTS|Parts|1.00|279.00|279.00
+569|314|LABOR|AC recharge and leak test|2.00|129.00|258.00
+570|314|PARTS|Parts|1.00|189.00|189.00
+571|315|LABOR|Wheel bearing rumble LF|2.00|129.00|258.00
+572|315|PARTS|Parts|1.00|279.00|279.00
+573|316|PARTS|Parts|1.00|39.95|39.95
+574|317|LABOR|Cabin and engine air filters|2.00|129.00|258.00
+575|317|PARTS|Parts|1.00|14.95|14.95
+576|318|LABOR|Starter intermittent no-crank|2.50|129.00|322.50
+577|318|PARTS|Parts|1.00|39.95|39.95
+578|319|LABOR|Customer request: tire rotation quote|0.50|129.00|64.50
+579|319|PARTS|Parts|1.00|24.95|24.95
+580|320|LABOR|O2 sensor bank 1 replacement|1.50|129.00|193.50
+581|321|LABOR|Radiator hose seepage|2.00|129.00|258.00
+582|321|PARTS|Parts|1.00|14.95|14.95
+583|322|LABOR|Starter intermittent no-crank|4.00|129.00|516.00
+584|322|PARTS|Parts|1.00|54.00|54.00
+585|323|LABOR|Timing belt inspection|2.00|129.00|258.00
+586|323|PARTS|Parts|1.00|24.95|24.95
+587|324|LABOR|Battery test and replacement|4.00|129.00|516.00
+588|324|PARTS|Parts|1.00|79.95|79.95
+589|325|LABOR|Differential fluid service|4.00|129.00|516.00
+590|325|PARTS|Parts|1.00|54.00|54.00
+591|326|LABOR|Alignment check after curb strike|2.00|129.00|258.00
+592|326|PARTS|Parts|1.00|189.00|189.00
+593|327|LABOR|Timing belt inspection|1.50|129.00|193.50
+594|327|PARTS|Parts|1.00|14.95|14.95
+595|328|LABOR|Spark plugs and coils|2.50|129.00|322.50
+596|328|PARTS|Parts|1.00|14.95|14.95
+597|329|LABOR|Battery test and replacement|4.00|129.00|516.00
+598|329|PARTS|Parts|1.00|14.95|14.95
+599|330|LABOR|Door lock actuator RR|4.00|129.00|516.00
+600|330|PARTS|Parts|1.00|79.95|79.95
+601|331|LABOR|Door lock actuator RR|2.00|129.00|258.00
+602|331|PARTS|Parts|1.00|79.95|79.95
+603|332|PARTS|Parts|1.00|189.00|189.00
+604|333|LABOR|Battery test and replacement|3.00|129.00|387.00
+605|333|PARTS|Parts|1.00|79.95|79.95
+606|334|LABOR|Alternator noise diagnose|5.50|129.00|709.50
+607|334|PARTS|Parts|1.00|79.95|79.95
+608|335|LABOR|Waiting special-order water pump|5.50|129.00|709.50
+609|335|PARTS|Parts|1.00|79.95|79.95
+610|336|SVC|Serpentine belt and tensioner|1.00|119.27|119.27
+611|337|LABOR|Spark plugs and coils|1.00|129.00|129.00
+612|337|PARTS|Parts|1.00|54.00|54.00
+613|338|LABOR|State inspection and oil change|0.50|129.00|64.50
+614|338|PARTS|Parts|1.00|279.00|279.00
+615|339|LABOR|Alignment check after curb strike|1.50|129.00|193.50
+616|339|PARTS|Parts|1.00|24.95|24.95
+617|340|LABOR|Power window regulator RF|5.50|129.00|709.50
+618|340|PARTS|Parts|1.00|279.00|279.00
+619|341|LABOR|Pre-sale detail and safety check|1.00|129.00|129.00
+620|341|PARTS|Parts|1.00|24.95|24.95
+621|342|PARTS|Parts|1.00|39.95|39.95
+622|343|LABOR|Exhaust leak repair|2.00|129.00|258.00
+623|343|PARTS|Parts|1.00|14.95|14.95
+624|344|LABOR|Oil change and multi-point inspection|2.00|129.00|258.00
+625|344|PARTS|Parts|1.00|24.95|24.95
+626|345|LABOR|Rust perforation estimate|1.00|129.00|129.00
+627|345|PARTS|Parts|1.00|129.00|129.00
+628|346|LABOR|Coolant flush and thermostat|2.50|129.00|322.50
+629|346|PARTS|Parts|1.00|79.95|79.95
+630|347|LABOR|Customer request: tire rotation quote|4.00|129.00|516.00
+631|347|PARTS|Parts|1.00|54.00|54.00
+632|348|LABOR|Battery test and replacement|0.50|129.00|64.50
+633|348|PARTS|Parts|1.00|279.00|279.00
+634|349|LABOR|Alignment check after curb strike|1.00|129.00|129.00
+635|349|PARTS|Parts|1.00|129.00|129.00
+636|350|LABOR|O2 sensor bank 1 replacement|3.00|129.00|387.00
+637|350|PARTS|Parts|1.00|14.95|14.95
+638|351|LABOR|Brake pulsation diagnose and pads|0.50|129.00|64.50
+639|351|PARTS|Parts|1.00|54.00|54.00
+640|352|LABOR|Battery test and replacement|1.50|129.00|193.50
+641|352|PARTS|Parts|1.00|24.95|24.95
+642|353|LABOR|Pre-sale detail and safety check|4.00|129.00|516.00
+643|353|PARTS|Parts|1.00|24.95|24.95
+644|354|PARTS|Parts|1.00|79.95|79.95
+645|355|LABOR|Check engine light diagnose|3.00|129.00|387.00
+646|355|PARTS|Parts|1.00|24.95|24.95
+647|356|PARTS|Parts|1.00|79.95|79.95
+648|357|LABOR|Starter intermittent no-crank|3.00|129.00|387.00
+649|357|PARTS|Parts|1.00|79.95|79.95
+650|358|LABOR|Pre-sale detail and safety check|4.00|129.00|516.00
+651|358|PARTS|Parts|1.00|279.00|279.00
+652|359|LABOR|Wiper motor replacement|3.00|129.00|387.00
+653|359|PARTS|Parts|1.00|54.00|54.00
+654|360|LABOR|Cabin and engine air filters|1.00|129.00|129.00
+655|360|PARTS|Parts|1.00|129.00|129.00
+656|361|LABOR|State inspection and oil change|3.00|129.00|387.00
+657|361|PARTS|Parts|1.00|189.00|189.00
+658|362|LABOR|Alternator noise diagnose|2.50|129.00|322.50
+659|362|PARTS|Parts|1.00|189.00|189.00
+660|363|LABOR|Timing belt inspection|2.00|129.00|258.00
+661|363|PARTS|Parts|1.00|79.95|79.95
+662|364|LABOR|Rust perforation estimate|1.00|129.00|129.00
+663|364|PARTS|Parts|1.00|189.00|189.00
+664|365|LABOR|Check engine light diagnose|1.00|129.00|129.00
+665|366|LABOR|EVAP purge solenoid code|1.00|129.00|129.00
+666|366|PARTS|Parts|1.00|39.95|39.95
+667|367|LABOR|Exhaust leak repair|1.50|129.00|193.50
+668|367|PARTS|Parts|1.00|14.95|14.95
+669|368|LABOR|AC recharge and leak test|4.00|129.00|516.00
+670|368|PARTS|Parts|1.00|79.95|79.95
+671|369|PARTS|Parts|1.00|39.95|39.95
+672|370|LABOR|Transmission fluid service|2.00|129.00|258.00
+673|371|PARTS|Parts|1.00|129.00|129.00
+674|372|LABOR|EVAP purge solenoid code|3.00|129.00|387.00
+675|372|PARTS|Parts|1.00|279.00|279.00
+676|373|LABOR|Starter intermittent no-crank|3.00|129.00|387.00
+677|373|PARTS|Parts|1.00|54.00|54.00
+678|374|LABOR|Oil change and multi-point inspection|5.50|129.00|709.50
+679|374|PARTS|Parts|1.00|129.00|129.00
+680|375|LABOR|Coolant flush and thermostat|0.50|129.00|64.50
+681|376|LABOR|Wiper motor replacement|3.00|129.00|387.00
+682|376|PARTS|Parts|1.00|39.95|39.95
+683|377|LABOR|Brake pulsation diagnose and pads|0.50|129.00|64.50
+684|377|PARTS|Parts|1.00|14.95|14.95
+685|378|LABOR|Exhaust leak repair|5.50|129.00|709.50
+686|378|PARTS|Parts|1.00|79.95|79.95
+687|379|LABOR|Waiting special-order water pump|4.00|129.00|516.00
+688|379|PARTS|Parts|1.00|129.00|129.00
+689|380|PARTS|Parts|1.00|129.00|129.00
+690|381|LABOR|O2 sensor bank 1 replacement|2.00|129.00|258.00
+691|381|PARTS|Parts|1.00|39.95|39.95
+692|382|PARTS|Parts|1.00|39.95|39.95
+693|383|LABOR|Fleet van: charging system check|2.50|129.00|322.50
+694|383|PARTS|Parts|1.00|24.95|24.95
+695|384|LABOR|Customer request: tire rotation quote|0.50|129.00|64.50
+696|384|PARTS|Parts|1.00|24.95|24.95
+697|385|LABOR|Brake fluid flush DOT4|0.50|129.00|64.50
+698|385|PARTS|Parts|1.00|189.00|189.00
+699|386|LABOR|Customer request: tire rotation quote|0.50|129.00|64.50
+700|387|LABOR|Timing belt inspection|2.00|129.00|258.00
+701|387|PARTS|Parts|1.00|189.00|189.00
+702|388|LABOR|Suspension clunk over bumps|1.50|129.00|193.50
+703|388|PARTS|Parts|1.00|79.95|79.95
+704|389|PARTS|Parts|1.00|279.00|279.00
+705|390|LABOR|Door lock actuator RR|2.00|129.00|258.00
+706|390|PARTS|Parts|1.00|54.00|54.00
+707|391|LABOR|Wheel bearing rumble LF|2.50|129.00|322.50
+708|391|PARTS|Parts|1.00|189.00|189.00
+709|392|LABOR|Transmission fluid service|5.50|129.00|709.50
+710|393|LABOR|Exhaust leak repair|1.00|129.00|129.00
+711|393|PARTS|Parts|1.00|14.95|14.95
+712|394|LABOR|Customer request: tire rotation quote|4.00|129.00|516.00
+713|394|PARTS|Parts|1.00|279.00|279.00
+714|395|LABOR|Starter intermittent no-crank|4.00|129.00|516.00
+715|395|PARTS|Parts|1.00|24.95|24.95
+716|396|LABOR|Wiper motor replacement|3.00|129.00|387.00
+717|396|PARTS|Parts|1.00|14.95|14.95
+718|397|LABOR|Tire rotation and balance|2.50|129.00|322.50
+719|397|PARTS|Parts|1.00|79.95|79.95
+720|398|LABOR|Rust perforation estimate|2.50|129.00|322.50
+721|398|PARTS|Parts|1.00|189.00|189.00
+722|399|LABOR|Suspension clunk over bumps|3.00|129.00|387.00
+723|399|PARTS|Parts|1.00|189.00|189.00
+724|400|LABOR|Differential fluid service|2.00|129.00|258.00
+725|400|PARTS|Parts|1.00|189.00|189.00
+726|401|LABOR|Waiting special-order water pump|2.50|129.00|322.50
+727|401|PARTS|Parts|1.00|129.00|129.00
+728|402|LABOR|Fuel pump pressure test|1.00|129.00|129.00
+729|402|PARTS|Parts|1.00|39.95|39.95
+730|403|LABOR|Headlight aiming and bulb set|5.50|129.00|709.50
+731|403|PARTS|Parts|1.00|129.00|129.00
+732|404|LABOR|Spark plugs and coils|4.00|129.00|516.00
+733|404|PARTS|Parts|1.00|79.95|79.95
+734|405|PARTS|Parts|1.00|24.95|24.95
+735|406|LABOR|Rust perforation estimate|5.50|129.00|709.50
+736|406|PARTS|Parts|1.00|14.95|14.95
+737|407|PARTS|Parts|1.00|54.00|54.00
+738|408|LABOR|Differential fluid service|5.50|129.00|709.50
+739|409|LABOR|Battery test and replacement|1.50|129.00|193.50
+740|409|PARTS|Parts|1.00|79.95|79.95
+741|410|LABOR|Transmission fluid service|1.00|129.00|129.00
+742|410|PARTS|Parts|1.00|24.95|24.95
+743|411|LABOR|Wheel bearing rumble LF|5.50|129.00|709.50
+744|411|PARTS|Parts|1.00|129.00|129.00
+745|412|LABOR|Timing belt inspection|0.50|129.00|64.50
+746|412|PARTS|Parts|1.00|39.95|39.95
+747|413|LABOR|Fleet van: charging system check|2.00|129.00|258.00
+748|413|PARTS|Parts|1.00|54.00|54.00
+749|414|LABOR|Alternator noise diagnose|3.00|129.00|387.00
+750|414|PARTS|Parts|1.00|14.95|14.95
+751|415|PARTS|Parts|1.00|79.95|79.95
+752|416|LABOR|Battery test and replacement|0.50|129.00|64.50
+753|416|PARTS|Parts|1.00|189.00|189.00
+754|417|LABOR|Transmission fluid service|0.50|129.00|64.50
+755|417|PARTS|Parts|1.00|189.00|189.00
+756|418|LABOR|Headlight aiming and bulb set|2.50|129.00|322.50
+757|418|PARTS|Parts|1.00|54.00|54.00
+758|419|LABOR|Fuel pump pressure test|1.50|129.00|193.50
+759|419|PARTS|Parts|1.00|79.95|79.95
+760|420|LABOR|Cabin and engine air filters|2.00|129.00|258.00
+761|420|PARTS|Parts|1.00|54.00|54.00
+762|421|LABOR|EVAP purge solenoid code|3.00|129.00|387.00
+763|421|PARTS|Parts|1.00|14.95|14.95
+764|422|LABOR|Headlight aiming and bulb set|2.50|129.00|322.50
+765|422|PARTS|Parts|1.00|79.95|79.95
+766|423|LABOR|Coolant flush and thermostat|1.50|129.00|193.50
+767|423|PARTS|Parts|1.00|189.00|189.00
+768|424|LABOR|Waiting special-order water pump|0.50|129.00|64.50
+769|424|PARTS|Parts|1.00|129.00|129.00
+770|425|LABOR|Tire rotation and balance|1.00|129.00|129.00
+771|425|PARTS|Parts|1.00|24.95|24.95
+772|426|LABOR|Alternator noise diagnose|5.50|129.00|709.50
+773|426|PARTS|Parts|1.00|129.00|129.00
+774|427|PARTS|Parts|1.00|129.00|129.00
+775|428|PARTS|Parts|1.00|24.95|24.95
+776|429|LABOR|O2 sensor bank 1 replacement|0.50|129.00|64.50
+777|429|PARTS|Parts|1.00|79.95|79.95
+778|430|LABOR|Starter intermittent no-crank|0.50|129.00|64.50
+779|430|PARTS|Parts|1.00|54.00|54.00
+780|431|LABOR|Waiting special-order water pump|1.00|129.00|129.00
+781|431|PARTS|Parts|1.00|129.00|129.00
+782|432|LABOR|Rust perforation estimate|5.50|129.00|709.50
+783|432|PARTS|Parts|1.00|279.00|279.00
+784|433|LABOR|Alignment check after curb strike|2.00|129.00|258.00
+785|433|PARTS|Parts|1.00|39.95|39.95
+786|434|LABOR|Timing belt inspection|2.00|129.00|258.00
+787|434|PARTS|Parts|1.00|189.00|189.00
+788|435|LABOR|EVAP purge solenoid code|5.50|129.00|709.50
+789|436|LABOR|Wiper motor replacement|2.00|129.00|258.00
+790|436|PARTS|Parts|1.00|39.95|39.95
+791|437|LABOR|Oil change and multi-point inspection|1.00|129.00|129.00
+792|437|PARTS|Parts|1.00|79.95|79.95
+793|438|LABOR|Starter intermittent no-crank|5.50|129.00|709.50
+794|438|PARTS|Parts|1.00|54.00|54.00
+795|439|LABOR|Fuel pump pressure test|2.50|129.00|322.50
+796|439|PARTS|Parts|1.00|54.00|54.00
+797|440|LABOR|Pre-sale detail and safety check|1.00|129.00|129.00
+798|440|PARTS|Parts|1.00|54.00|54.00
+799|441|LABOR|Radiator hose seepage|1.00|129.00|129.00
+800|441|PARTS|Parts|1.00|189.00|189.00
+801|442|LABOR|Waiting special-order water pump|3.00|129.00|387.00
+802|442|PARTS|Parts|1.00|24.95|24.95
+803|443|LABOR|Door lock actuator RR|3.00|129.00|387.00
+804|443|PARTS|Parts|1.00|24.95|24.95
+805|444|LABOR|Alternator noise diagnose|1.00|129.00|129.00
+806|444|PARTS|Parts|1.00|279.00|279.00
+807|445|LABOR|Differential fluid service|2.50|129.00|322.50
+808|445|PARTS|Parts|1.00|39.95|39.95
+809|446|PARTS|Parts|1.00|39.95|39.95
+810|447|LABOR|Oil change and multi-point inspection|5.50|129.00|709.50
+811|447|PARTS|Parts|1.00|189.00|189.00
+812|448|LABOR|Headlight aiming and bulb set|4.00|129.00|516.00
+813|448|PARTS|Parts|1.00|24.95|24.95
+814|449|LABOR|Timing belt inspection|0.50|129.00|64.50
+815|449|PARTS|Parts|1.00|129.00|129.00
+816|450|LABOR|Waiting special-order water pump|2.00|129.00|258.00
+817|450|PARTS|Parts|1.00|129.00|129.00
+818|451|LABOR|Door lock actuator RR|2.50|129.00|322.50
+819|452|LABOR|Headlight aiming and bulb set|1.00|129.00|129.00
+820|452|PARTS|Parts|1.00|79.95|79.95
+821|453|LABOR|Alternator noise diagnose|4.00|129.00|516.00
+822|453|PARTS|Parts|1.00|39.95|39.95
+823|454|LABOR|Brake fluid flush DOT4|1.00|129.00|129.00
+824|454|PARTS|Parts|1.00|39.95|39.95
+825|455|LABOR|Pre-purchase inspection|4.00|129.00|516.00
+826|455|PARTS|Parts|1.00|14.95|14.95
+827|456|LABOR|Customer request: tire rotation quote|1.00|129.00|129.00
+828|456|PARTS|Parts|1.00|54.00|54.00
+829|457|LABOR|Exhaust leak repair|2.50|129.00|322.50
+830|457|PARTS|Parts|1.00|39.95|39.95
+831|458|LABOR|Spark plugs and coils|5.50|129.00|709.50
+832|458|PARTS|Parts|1.00|24.95|24.95
+833|459|LABOR|Brake fluid flush DOT4|2.50|129.00|322.50
+834|459|PARTS|Parts|1.00|79.95|79.95
+835|460|LABOR|Tire rotation and balance|1.00|129.00|129.00
+836|460|PARTS|Parts|1.00|54.00|54.00
+837|461|LABOR|Wheel bearing rumble LF|1.00|129.00|129.00
+838|461|PARTS|Parts|1.00|39.95|39.95
+839|462|LABOR|Pre-purchase inspection|0.50|129.00|64.50
+840|462|PARTS|Parts|1.00|79.95|79.95
+841|463|LABOR|Wiper motor replacement|1.50|129.00|193.50
+842|463|PARTS|Parts|1.00|79.95|79.95
+843|464|LABOR|Suspension clunk over bumps|0.50|129.00|64.50
+844|464|PARTS|Parts|1.00|129.00|129.00
+845|465|LABOR|Spark plugs and coils|1.00|129.00|129.00
+846|465|PARTS|Parts|1.00|39.95|39.95
+847|466|LABOR|Oil change and multi-point inspection|4.00|129.00|516.00
+848|467|LABOR|Rust perforation estimate|3.00|129.00|387.00
+849|467|PARTS|Parts|1.00|129.00|129.00
+850|468|LABOR|Pre-purchase inspection|0.50|129.00|64.50
+851|468|PARTS|Parts|1.00|79.95|79.95
+852|469|LABOR|Check engine light diagnose|0.50|129.00|64.50
+853|470|LABOR|Headlight aiming and bulb set|4.00|129.00|516.00
+854|470|PARTS|Parts|1.00|189.00|189.00
+855|471|LABOR|Spark plugs and coils|1.00|129.00|129.00
+856|471|PARTS|Parts|1.00|24.95|24.95
+857|472|LABOR|Power window regulator RF|5.50|129.00|709.50
+858|472|PARTS|Parts|1.00|189.00|189.00
+859|473|LABOR|Check engine light diagnose|2.00|129.00|258.00
+860|473|PARTS|Parts|1.00|14.95|14.95
+861|474|LABOR|Transmission fluid service|1.00|129.00|129.00
+862|474|PARTS|Parts|1.00|279.00|279.00
+863|475|LABOR|Alignment check after curb strike|4.00|129.00|516.00
+864|475|PARTS|Parts|1.00|54.00|54.00
+865|476|LABOR|Wheel bearing rumble LF|0.50|129.00|64.50
+866|476|PARTS|Parts|1.00|39.95|39.95
+867|477|LABOR|Power window regulator RF|2.00|129.00|258.00
+868|477|PARTS|Parts|1.00|279.00|279.00
+869|478|LABOR|Tire rotation and balance|5.50|129.00|709.50
+870|478|PARTS|Parts|1.00|14.95|14.95
+871|479|LABOR|Door lock actuator RR|2.00|129.00|258.00
+872|480|LABOR|EVAP purge solenoid code|5.50|129.00|709.50
+873|480|PARTS|Parts|1.00|189.00|189.00
+874|481|LABOR|Suspension clunk over bumps|4.00|129.00|516.00
+875|481|PARTS|Parts|1.00|79.95|79.95
+876|482|LABOR|Brake pulsation diagnose and pads|2.50|129.00|322.50
+877|483|SVC|Door lock actuator RR|1.00|126.18|126.18
+878|484|LABOR|Fuel pump pressure test|3.00|129.00|387.00
+879|484|PARTS|Parts|1.00|129.00|129.00
+880|485|SVC|Alignment check after curb strike|1.00|159.80|159.80
+881|486|LABOR|Serpentine belt and tensioner|2.50|129.00|322.50
+882|486|PARTS|Parts|1.00|129.00|129.00
+883|487|LABOR|Brake fluid flush DOT4|1.00|129.00|129.00
+884|487|PARTS|Parts|1.00|39.95|39.95
+885|488|LABOR|Alignment check after curb strike|5.50|129.00|709.50
+886|488|PARTS|Parts|1.00|39.95|39.95
+887|489|LABOR|Pre-purchase inspection|2.50|129.00|322.50
+888|489|PARTS|Parts|1.00|79.95|79.95
+889|490|LABOR|Alternator noise diagnose|1.00|129.00|129.00
+890|490|PARTS|Parts|1.00|189.00|189.00
+891|491|LABOR|Battery test and replacement|2.00|129.00|258.00
+892|491|PARTS|Parts|1.00|189.00|189.00
+893|492|LABOR|Check engine light diagnose|4.00|129.00|516.00
+894|492|PARTS|Parts|1.00|129.00|129.00
+895|493|LABOR|Timing belt inspection|5.50|129.00|709.50
+896|493|PARTS|Parts|1.00|54.00|54.00
+897|494|LABOR|Waiting special-order water pump|2.00|129.00|258.00
+898|494|PARTS|Parts|1.00|129.00|129.00
+899|495|LABOR|Exhaust leak repair|2.00|129.00|258.00
+900|495|PARTS|Parts|1.00|39.95|39.95
+901|496|LABOR|Rust perforation estimate|1.50|129.00|193.50
+902|496|PARTS|Parts|1.00|79.95|79.95
+903|497|LABOR|Starter intermittent no-crank|5.50|129.00|709.50
+904|497|PARTS|Parts|1.00|54.00|54.00
+905|498|LABOR|Brake pulsation diagnose and pads|4.00|129.00|516.00
+906|498|PARTS|Parts|1.00|24.95|24.95
+907|499|LABOR|Cabin and engine air filters|4.00|129.00|516.00
+908|499|PARTS|Parts|1.00|79.95|79.95
+909|500|LABOR|Starter intermittent no-crank|5.50|129.00|709.50
+910|500|PARTS|Parts|1.00|79.95|79.95
+911|501|LABOR|Oil change and multi-point inspection|5.50|129.00|709.50
+912|501|PARTS|Parts|1.00|39.95|39.95
+913|502|LABOR|Suspension clunk over bumps|3.00|129.00|387.00
+914|502|PARTS|Parts|1.00|39.95|39.95
+915|503|LABOR|Tire rotation and balance|2.00|129.00|258.00
+916|504|LABOR|Suspension clunk over bumps|3.00|129.00|387.00
+917|504|PARTS|Parts|1.00|189.00|189.00
+918|505|LABOR|State inspection and oil change|3.00|129.00|387.00
+919|505|PARTS|Parts|1.00|54.00|54.00
+920|506|LABOR|Rust perforation estimate|1.00|129.00|129.00
+921|506|PARTS|Parts|1.00|39.95|39.95
+922|507|SVC|Starter intermittent no-crank|1.00|133.65|133.65
+923|508|LABOR|Serpentine belt and tensioner|2.00|129.00|258.00
+924|508|PARTS|Parts|1.00|14.95|14.95
+925|509|PARTS|Parts|1.00|14.95|14.95
+926|510|LABOR|O2 sensor bank 1 replacement|2.00|129.00|258.00
+927|510|PARTS|Parts|1.00|14.95|14.95
+928|511|LABOR|Brake pulsation diagnose and pads|2.00|129.00|258.00
+929|511|PARTS|Parts|1.00|279.00|279.00
+930|512|LABOR|Differential fluid service|0.50|129.00|64.50
+931|512|PARTS|Parts|1.00|54.00|54.00
+932|513|LABOR|Timing belt inspection|3.00|129.00|387.00
+933|514|LABOR|Waiting special-order water pump|1.50|129.00|193.50
+934|514|PARTS|Parts|1.00|279.00|279.00
+935|515|LABOR|Brake fluid flush DOT4|3.00|129.00|387.00
+936|515|PARTS|Parts|1.00|129.00|129.00
+937|516|LABOR|Headlight aiming and bulb set|1.50|129.00|193.50
+938|516|PARTS|Parts|1.00|14.95|14.95
+939|517|LABOR|Rust perforation estimate|5.50|129.00|709.50
+940|518|PARTS|Parts|1.00|24.95|24.95
+941|519|LABOR|Check engine light diagnose|3.00|129.00|387.00
+942|519|PARTS|Parts|1.00|54.00|54.00
+943|520|LABOR|Wheel bearing rumble LF|5.50|129.00|709.50
+944|520|PARTS|Parts|1.00|54.00|54.00
+945|521|LABOR|Customer request: tire rotation quote|5.50|129.00|709.50
+946|521|PARTS|Parts|1.00|129.00|129.00
+947|522|LABOR|O2 sensor bank 1 replacement|5.50|129.00|709.50
+948|522|PARTS|Parts|1.00|39.95|39.95
+949|523|LABOR|Customer request: tire rotation quote|1.50|129.00|193.50
+950|523|PARTS|Parts|1.00|189.00|189.00
+951|524|LABOR|Pre-purchase inspection|0.50|129.00|64.50
+952|524|PARTS|Parts|1.00|54.00|54.00
+953|525|LABOR|Waiting special-order water pump|1.00|129.00|129.00
+954|525|PARTS|Parts|1.00|129.00|129.00
+955|526|LABOR|Brake pulsation diagnose and pads|5.50|129.00|709.50
+956|526|PARTS|Parts|1.00|189.00|189.00
+957|527|LABOR|AC recharge and leak test|5.50|129.00|709.50
+958|527|PARTS|Parts|1.00|54.00|54.00
+959|528|LABOR|Brake fluid flush DOT4|1.00|129.00|129.00
+960|528|PARTS|Parts|1.00|14.95|14.95
+961|529|LABOR|Brake fluid flush DOT4|4.00|129.00|516.00
+962|530|LABOR|Rust perforation estimate|3.00|129.00|387.00
+963|530|PARTS|Parts|1.00|279.00|279.00
+964|531|LABOR|Door lock actuator RR|1.50|129.00|193.50
+965|531|PARTS|Parts|1.00|24.95|24.95
+966|532|LABOR|Wiper motor replacement|2.50|129.00|322.50
+967|532|PARTS|Parts|1.00|189.00|189.00
+968|533|LABOR|Cabin and engine air filters|2.00|129.00|258.00
+969|533|PARTS|Parts|1.00|54.00|54.00
+970|534|LABOR|O2 sensor bank 1 replacement|0.50|129.00|64.50
+971|534|PARTS|Parts|1.00|54.00|54.00
+972|535|SVC|Check engine light diagnose|1.00|126.17|126.17
+973|536|LABOR|Cabin and engine air filters|4.00|129.00|516.00
+974|536|PARTS|Parts|1.00|79.95|79.95
+975|537|LABOR|Radiator hose seepage|2.50|129.00|322.50
+976|537|PARTS|Parts|1.00|79.95|79.95
+977|538|LABOR|Customer request: tire rotation quote|4.00|129.00|516.00
+978|538|PARTS|Parts|1.00|129.00|129.00
+979|539|LABOR|Radiator hose seepage|4.00|129.00|516.00
+980|539|PARTS|Parts|1.00|39.95|39.95
+981|540|LABOR|State inspection and oil change|2.50|129.00|322.50
+982|540|PARTS|Parts|1.00|39.95|39.95
+983|541|LABOR|Coolant flush and thermostat|5.50|129.00|709.50
+984|541|PARTS|Parts|1.00|189.00|189.00
+985|542|LABOR|Pre-purchase inspection|3.00|129.00|387.00
+986|542|PARTS|Parts|1.00|279.00|279.00
+987|543|LABOR|Oil change and multi-point inspection|1.00|129.00|129.00
+988|544|LABOR|Oil change and multi-point inspection|4.00|129.00|516.00
+989|544|PARTS|Parts|1.00|39.95|39.95
+990|545|LABOR|Fuel pump pressure test|2.00|129.00|258.00
+991|545|PARTS|Parts|1.00|54.00|54.00
+992|546|LABOR|Starter intermittent no-crank|5.50|129.00|709.50
+993|546|PARTS|Parts|1.00|39.95|39.95
+994|547|LABOR|Radiator hose seepage|1.00|129.00|129.00
+995|547|PARTS|Parts|1.00|39.95|39.95
+996|548|LABOR|Brake fluid flush DOT4|4.00|129.00|516.00
+997|548|PARTS|Parts|1.00|79.95|79.95
+998|549|PARTS|Parts|1.00|279.00|279.00
+999|550|LABOR|Alignment check after curb strike|1.50|129.00|193.50
+1000|550|PARTS|Parts|1.00|79.95|79.95
+1001|551|LABOR|Brake fluid flush DOT4|2.00|129.00|258.00
+1002|551|PARTS|Parts|1.00|24.95|24.95
+1003|552|LABOR|Starter intermittent no-crank|1.00|129.00|129.00
+1004|552|PARTS|Parts|1.00|279.00|279.00
+1005|553|LABOR|Wheel bearing rumble LF|1.50|129.00|193.50
+1006|553|PARTS|Parts|1.00|279.00|279.00
+1007|554|LABOR|Battery test and replacement|4.00|129.00|516.00
+1008|554|PARTS|Parts|1.00|279.00|279.00
+1009|555|LABOR|Oil change and multi-point inspection|1.00|129.00|129.00
+1010|555|PARTS|Parts|1.00|129.00|129.00
+1011|556|LABOR|Pre-purchase inspection|3.00|129.00|387.00
+1012|556|PARTS|Parts|1.00|54.00|54.00
+1013|557|LABOR|Starter intermittent no-crank|3.00|129.00|387.00
+1014|557|PARTS|Parts|1.00|39.95|39.95
+1015|558|LABOR|Waiting special-order water pump|1.00|129.00|129.00
+1016|558|PARTS|Parts|1.00|24.95|24.95
+1017|559|LABOR|Rust perforation estimate|1.50|129.00|193.50
+1018|559|PARTS|Parts|1.00|54.00|54.00
+1019|560|LABOR|State inspection and oil change|2.50|129.00|322.50
+1020|560|PARTS|Parts|1.00|24.95|24.95
+1021|561|PARTS|Parts|1.00|54.00|54.00
+1022|562|LABOR|Customer request: tire rotation quote|5.50|129.00|709.50
+1023|562|PARTS|Parts|1.00|129.00|129.00
+1024|563|PARTS|Parts|1.00|189.00|189.00
+1025|564|LABOR|Radiator hose seepage|5.50|129.00|709.50
+1026|564|PARTS|Parts|1.00|14.95|14.95
+1027|565|LABOR|Timing belt inspection|1.50|129.00|193.50
+1028|565|PARTS|Parts|1.00|79.95|79.95
+1029|566|LABOR|Fuel pump pressure test|2.00|129.00|258.00
+1030|566|PARTS|Parts|1.00|189.00|189.00
+1031|567|LABOR|Wiper motor replacement|5.50|129.00|709.50
+1032|567|PARTS|Parts|1.00|14.95|14.95
+1033|568|PARTS|Parts|1.00|24.95|24.95
+1034|569|PARTS|Parts|1.00|14.95|14.95
+1035|570|LABOR|Cabin and engine air filters|3.00|129.00|387.00
+1036|571|LABOR|Brake pulsation diagnose and pads|2.50|129.00|322.50
+1037|571|PARTS|Parts|1.00|54.00|54.00
+1038|572|LABOR|EVAP purge solenoid code|1.00|129.00|129.00
+1039|572|PARTS|Parts|1.00|39.95|39.95
+1040|573|LABOR|State inspection and oil change|2.50|129.00|322.50
+1041|573|PARTS|Parts|1.00|129.00|129.00
+1042|574|LABOR|Alignment check after curb strike|1.00|129.00|129.00
+1043|574|PARTS|Parts|1.00|54.00|54.00
+1044|575|LABOR|Coolant flush and thermostat|1.00|129.00|129.00
+1045|575|PARTS|Parts|1.00|14.95|14.95
+1046|576|LABOR|Headlight aiming and bulb set|4.00|129.00|516.00
+1047|576|PARTS|Parts|1.00|129.00|129.00
+1048|577|LABOR|Brake fluid flush DOT4|0.50|129.00|64.50
+1049|578|LABOR|Fleet van: charging system check|1.00|129.00|129.00
+1050|578|PARTS|Parts|1.00|129.00|129.00
+1051|579|LABOR|Customer request: tire rotation quote|1.00|129.00|129.00
+1052|579|PARTS|Parts|1.00|279.00|279.00
+1053|580|LABOR|Oil change and multi-point inspection|0.50|129.00|64.50
+1054|580|PARTS|Parts|1.00|189.00|189.00
+1055|581|LABOR|EVAP purge solenoid code|5.50|129.00|709.50
+1056|582|LABOR|Check engine light diagnose|5.50|129.00|709.50
+1057|582|PARTS|Parts|1.00|279.00|279.00
+1058|583|LABOR|Suspension clunk over bumps|4.00|129.00|516.00
+1059|583|PARTS|Parts|1.00|79.95|79.95
+1060|584|LABOR|Suspension clunk over bumps|5.50|129.00|709.50
+1061|584|PARTS|Parts|1.00|39.95|39.95
+1062|585|PARTS|Parts|1.00|79.95|79.95
+1063|586|LABOR|Brake fluid flush DOT4|1.00|129.00|129.00
+1064|586|PARTS|Parts|1.00|54.00|54.00
+1065|587|LABOR|Coolant flush and thermostat|2.50|129.00|322.50
+1066|587|PARTS|Parts|1.00|39.95|39.95
+1067|588|LABOR|Headlight aiming and bulb set|2.00|129.00|258.00
+1068|588|PARTS|Parts|1.00|79.95|79.95
+1069|589|LABOR|Oil change and multi-point inspection|1.50|129.00|193.50
+1070|589|PARTS|Parts|1.00|279.00|279.00
+1071|590|LABOR|Brake fluid flush DOT4|5.50|129.00|709.50
+1072|590|PARTS|Parts|1.00|279.00|279.00
+1073|591|LABOR|Pre-purchase inspection|5.50|129.00|709.50
+1074|591|PARTS|Parts|1.00|39.95|39.95
+1075|592|LABOR|Wiper motor replacement|1.50|129.00|193.50
+1076|592|PARTS|Parts|1.00|39.95|39.95
+1077|593|LABOR|Timing belt inspection|5.50|129.00|709.50
+1078|594|LABOR|Door lock actuator RR|1.50|129.00|193.50
+1079|595|SVC|Fleet van: charging system check|1.00|191.35|191.35
+1080|596|LABOR|Check engine light diagnose|1.50|129.00|193.50
+1081|596|PARTS|Parts|1.00|14.95|14.95
+1082|597|PARTS|Parts|1.00|39.95|39.95
+1083|598|LABOR|EVAP purge solenoid code|4.00|129.00|516.00
+1084|598|PARTS|Parts|1.00|39.95|39.95
+1085|599|LABOR|Alignment check after curb strike|2.50|129.00|322.50
+1086|599|PARTS|Parts|1.00|39.95|39.95
+1087|600|LABOR|Headlight aiming and bulb set|5.50|129.00|709.50
+1088|600|PARTS|Parts|1.00|24.95|24.95
+1089|601|LABOR|Starter intermittent no-crank|4.00|129.00|516.00
+1090|601|PARTS|Parts|1.00|54.00|54.00
+1091|602|LABOR|Wiper motor replacement|3.00|129.00|387.00
+1092|602|PARTS|Parts|1.00|279.00|279.00
+1093|603|PARTS|Parts|1.00|14.95|14.95
+1094|604|PARTS|Parts|1.00|279.00|279.00
+1095|605|LABOR|Coolant flush and thermostat|4.00|129.00|516.00
+1096|605|PARTS|Parts|1.00|14.95|14.95
+1097|606|LABOR|Tire rotation and balance|1.00|129.00|129.00
+1098|606|PARTS|Parts|1.00|54.00|54.00
+1099|607|LABOR|Differential fluid service|0.50|129.00|64.50
+1100|608|LABOR|O2 sensor bank 1 replacement|2.00|129.00|258.00
+1101|608|PARTS|Parts|1.00|39.95|39.95
+1102|609|LABOR|Brake fluid flush DOT4|4.00|129.00|516.00
+1103|609|PARTS|Parts|1.00|14.95|14.95
+1104|610|LABOR|Differential fluid service|3.00|129.00|387.00
+1105|610|PARTS|Parts|1.00|54.00|54.00
+1106|611|LABOR|Rust perforation estimate|4.00|129.00|516.00
+1107|612|LABOR|Fuel pump pressure test|2.00|129.00|258.00
+1108|612|PARTS|Parts|1.00|129.00|129.00
+1109|613|LABOR|Alternator noise diagnose|3.00|129.00|387.00
+1110|613|PARTS|Parts|1.00|279.00|279.00
+1111|614|LABOR|Battery test and replacement|0.50|129.00|64.50
+1112|614|PARTS|Parts|1.00|79.95|79.95
+1113|615|LABOR|Alternator noise diagnose|0.50|129.00|64.50
+1114|615|PARTS|Parts|1.00|39.95|39.95
+1115|616|LABOR|Wheel bearing rumble LF|3.00|129.00|387.00
+1116|616|PARTS|Parts|1.00|14.95|14.95
+1117|617|LABOR|Fleet van: charging system check|1.50|129.00|193.50
+1118|617|PARTS|Parts|1.00|189.00|189.00
+1119|618|LABOR|Check engine light diagnose|5.50|129.00|709.50
+1120|618|PARTS|Parts|1.00|189.00|189.00
+1121|619|LABOR|Alignment check after curb strike|2.00|129.00|258.00
+1122|619|PARTS|Parts|1.00|14.95|14.95
+1123|620|LABOR|Alignment check after curb strike|4.00|129.00|516.00
+1124|620|PARTS|Parts|1.00|14.95|14.95
+1125|621|LABOR|Wiper motor replacement|2.50|129.00|322.50
+1126|621|PARTS|Parts|1.00|79.95|79.95
+1127|622|LABOR|Exhaust leak repair|1.50|129.00|193.50
+1128|622|PARTS|Parts|1.00|129.00|129.00
+1129|623|LABOR|Pre-purchase inspection|4.00|129.00|516.00
+1130|623|PARTS|Parts|1.00|129.00|129.00
+1131|624|LABOR|O2 sensor bank 1 replacement|1.50|129.00|193.50
+1132|624|PARTS|Parts|1.00|14.95|14.95
+1133|625|LABOR|Customer request: tire rotation quote|1.00|129.00|129.00
+1134|625|PARTS|Parts|1.00|54.00|54.00
+1135|626|LABOR|Fleet van: charging system check|5.50|129.00|709.50
+1136|626|PARTS|Parts|1.00|39.95|39.95
+1137|627|LABOR|Fuel pump pressure test|5.50|129.00|709.50
+1138|627|PARTS|Parts|1.00|54.00|54.00
+1139|628|LABOR|O2 sensor bank 1 replacement|2.00|129.00|258.00
+1140|629|LABOR|Customer request: tire rotation quote|0.50|129.00|64.50
+1141|629|PARTS|Parts|1.00|279.00|279.00
+1142|630|LABOR|Pre-sale detail and safety check|4.00|129.00|516.00
+1143|630|PARTS|Parts|1.00|189.00|189.00
+1144|631|LABOR|Suspension clunk over bumps|5.50|129.00|709.50
+1145|631|PARTS|Parts|1.00|129.00|129.00
+1146|632|LABOR|Check engine light diagnose|1.00|129.00|129.00
+1147|632|PARTS|Parts|1.00|54.00|54.00
+1148|633|LABOR|Rust perforation estimate|1.00|129.00|129.00
+1149|633|PARTS|Parts|1.00|24.95|24.95
+1150|634|LABOR|Battery test and replacement|2.00|129.00|258.00
+1151|634|PARTS|Parts|1.00|24.95|24.95
+1152|635|LABOR|Alignment check after curb strike|0.50|129.00|64.50
+1153|635|PARTS|Parts|1.00|129.00|129.00
+1154|636|LABOR|Exhaust leak repair|3.00|129.00|387.00
+1155|636|PARTS|Parts|1.00|279.00|279.00
+1156|637|LABOR|Headlight aiming and bulb set|1.50|129.00|193.50
+1157|637|PARTS|Parts|1.00|279.00|279.00
+1158|638|LABOR|Brake fluid flush DOT4|1.50|129.00|193.50
+1159|638|PARTS|Parts|1.00|14.95|14.95
+1160|639|PARTS|Parts|1.00|189.00|189.00
+1161|640|PARTS|Parts|1.00|54.00|54.00
+1162|641|LABOR|Cabin and engine air filters|5.50|129.00|709.50
+1163|641|PARTS|Parts|1.00|39.95|39.95
+1164|642|LABOR|Brake fluid flush DOT4|2.50|129.00|322.50
+1165|642|PARTS|Parts|1.00|14.95|14.95
+1166|643|LABOR|Wiper motor replacement|2.50|129.00|322.50
+1167|643|PARTS|Parts|1.00|54.00|54.00
+1168|644|LABOR|Coolant flush and thermostat|2.50|129.00|322.50
+1169|644|PARTS|Parts|1.00|39.95|39.95
+1170|645|PARTS|Parts|1.00|54.00|54.00
+1171|646|LABOR|Customer request: tire rotation quote|2.50|129.00|322.50
+1172|646|PARTS|Parts|1.00|24.95|24.95
+1173|647|LABOR|Transmission fluid service|3.00|129.00|387.00
+1174|647|PARTS|Parts|1.00|79.95|79.95
+1175|648|LABOR|Brake fluid flush DOT4|3.00|129.00|387.00
+1176|648|PARTS|Parts|1.00|39.95|39.95
+1177|649|LABOR|Tire rotation and balance|5.50|129.00|709.50
+1178|649|PARTS|Parts|1.00|189.00|189.00
+1179|650|LABOR|Power window regulator RF|4.00|129.00|516.00
+1180|651|LABOR|AC recharge and leak test|1.50|129.00|193.50
+1181|651|PARTS|Parts|1.00|279.00|279.00
+1182|652|LABOR|Suspension clunk over bumps|3.00|129.00|387.00
+1183|652|PARTS|Parts|1.00|24.95|24.95
+1184|653|LABOR|Oil change and multi-point inspection|5.50|129.00|709.50
+1185|653|PARTS|Parts|1.00|14.95|14.95
+1186|654|LABOR|Transmission fluid service|2.50|129.00|322.50
+1187|654|PARTS|Parts|1.00|189.00|189.00
+1188|655|LABOR|Check engine light diagnose|1.50|129.00|193.50
+1189|655|PARTS|Parts|1.00|129.00|129.00
+1190|656|LABOR|Radiator hose seepage|2.00|129.00|258.00
+1191|656|PARTS|Parts|1.00|54.00|54.00
+1192|657|LABOR|AC recharge and leak test|1.50|129.00|193.50
+1193|657|PARTS|Parts|1.00|79.95|79.95
+1194|658|LABOR|Serpentine belt and tensioner|2.00|129.00|258.00
+1195|658|PARTS|Parts|1.00|129.00|129.00
+1196|659|LABOR|Headlight aiming and bulb set|1.50|129.00|193.50
+1197|659|PARTS|Parts|1.00|54.00|54.00
+1198|660|LABOR|Check engine light diagnose|1.50|129.00|193.50
+1199|660|PARTS|Parts|1.00|79.95|79.95
+1200|661|PARTS|Parts|1.00|79.95|79.95
+1201|662|LABOR|Pre-purchase inspection|1.00|129.00|129.00
+1202|662|PARTS|Parts|1.00|24.95|24.95
+1203|663|LABOR|Radiator hose seepage|0.50|129.00|64.50
+1204|663|PARTS|Parts|1.00|24.95|24.95
+1205|664|LABOR|Radiator hose seepage|5.50|129.00|709.50
+1206|664|PARTS|Parts|1.00|79.95|79.95
+1207|665|PARTS|Parts|1.00|14.95|14.95
+1208|666|LABOR|Alternator noise diagnose|1.50|129.00|193.50
+1209|666|PARTS|Parts|1.00|279.00|279.00
+1210|667|LABOR|Brake pulsation diagnose and pads|2.50|129.00|322.50
+1211|667|PARTS|Parts|1.00|279.00|279.00
+1212|668|LABOR|Brake pulsation diagnose and pads|2.00|129.00|258.00
+1213|668|PARTS|Parts|1.00|24.95|24.95
+1214|669|LABOR|Door lock actuator RR|3.00|129.00|387.00
+1215|669|PARTS|Parts|1.00|79.95|79.95
+1216|670|LABOR|Battery test and replacement|0.50|129.00|64.50
+1217|670|PARTS|Parts|1.00|24.95|24.95
+1218|671|PARTS|Parts|1.00|54.00|54.00
+1219|672|LABOR|State inspection and oil change|1.00|129.00|129.00
+1220|672|PARTS|Parts|1.00|279.00|279.00
+1221|673|LABOR|Differential fluid service|0.50|129.00|64.50
+1222|673|PARTS|Parts|1.00|279.00|279.00
+1223|674|LABOR|Brake fluid flush DOT4|4.00|129.00|516.00
+1224|674|PARTS|Parts|1.00|39.95|39.95
+1225|675|LABOR|Brake fluid flush DOT4|1.00|129.00|129.00
+1226|675|PARTS|Parts|1.00|24.95|24.95
+1227|676|LABOR|Transmission fluid service|2.50|129.00|322.50
+1228|676|PARTS|Parts|1.00|79.95|79.95
+1229|677|PARTS|Parts|1.00|279.00|279.00
+1230|678|LABOR|Starter intermittent no-crank|1.50|129.00|193.50
+1231|678|PARTS|Parts|1.00|129.00|129.00
+1232|679|LABOR|Alternator noise diagnose|1.00|129.00|129.00
+1233|679|PARTS|Parts|1.00|79.95|79.95
+1234|680|LABOR|Exhaust leak repair|5.50|129.00|709.50
+1235|680|PARTS|Parts|1.00|54.00|54.00
+1236|681|LABOR|Radiator hose seepage|3.00|129.00|387.00
+1237|681|PARTS|Parts|1.00|39.95|39.95
+1238|682|PARTS|Parts|1.00|54.00|54.00
+1239|683|LABOR|Fuel pump pressure test|1.00|129.00|129.00
+1240|683|PARTS|Parts|1.00|54.00|54.00
+1241|684|LABOR|Spark plugs and coils|3.00|129.00|387.00
+1242|684|PARTS|Parts|1.00|129.00|129.00
+1243|685|LABOR|Pre-purchase inspection|2.50|129.00|322.50
+1244|685|PARTS|Parts|1.00|279.00|279.00
+1245|686|LABOR|O2 sensor bank 1 replacement|2.00|129.00|258.00
+1246|686|PARTS|Parts|1.00|14.95|14.95
+1247|687|LABOR|Power window regulator RF|2.00|129.00|258.00
+1248|687|PARTS|Parts|1.00|279.00|279.00
+1249|688|LABOR|Check engine light diagnose|4.00|129.00|516.00
+1250|688|PARTS|Parts|1.00|24.95|24.95
+1251|689|LABOR|Timing belt inspection|3.00|129.00|387.00
+1252|689|PARTS|Parts|1.00|279.00|279.00
+1253|690|LABOR|Serpentine belt and tensioner|4.00|129.00|516.00
+1254|690|PARTS|Parts|1.00|189.00|189.00
+1255|691|LABOR|Customer request: tire rotation quote|5.50|129.00|709.50
+1256|691|PARTS|Parts|1.00|54.00|54.00
+1257|692|LABOR|Brake pulsation diagnose and pads|0.50|129.00|64.50
+1258|692|PARTS|Parts|1.00|14.95|14.95
+1259|693|PARTS|Parts|1.00|24.95|24.95
+1260|694|LABOR|State inspection and oil change|2.50|129.00|322.50
+1261|694|PARTS|Parts|1.00|39.95|39.95
+1262|695|LABOR|AC recharge and leak test|3.00|129.00|387.00
+1263|696|PARTS|Parts|1.00|39.95|39.95
+1264|697|LABOR|Power window regulator RF|3.00|129.00|387.00
+1265|697|PARTS|Parts|1.00|39.95|39.95
+1266|698|LABOR|Fleet van: charging system check|1.50|129.00|193.50
+1267|698|PARTS|Parts|1.00|14.95|14.95
+1268|699|LABOR|AC recharge and leak test|5.50|129.00|709.50
+1269|699|PARTS|Parts|1.00|39.95|39.95
+1270|700|PARTS|Parts|1.00|54.00|54.00
+1271|701|LABOR|Coolant flush and thermostat|5.50|129.00|709.50
+1272|701|PARTS|Parts|1.00|129.00|129.00
+1273|702|LABOR|Fuel pump pressure test|3.00|129.00|387.00
+1274|702|PARTS|Parts|1.00|129.00|129.00
+1275|703|PARTS|Parts|1.00|14.95|14.95
+1276|704|LABOR|Wiper motor replacement|5.50|129.00|709.50
+1277|704|PARTS|Parts|1.00|279.00|279.00
+1278|705|LABOR|Differential fluid service|5.50|129.00|709.50
+1279|705|PARTS|Parts|1.00|279.00|279.00
+1280|706|LABOR|Timing belt inspection|4.00|129.00|516.00
+1281|706|PARTS|Parts|1.00|24.95|24.95
+1282|707|LABOR|Wheel bearing rumble LF|1.00|129.00|129.00
+1283|707|PARTS|Parts|1.00|54.00|54.00
+1284|708|LABOR|Coolant flush and thermostat|1.50|129.00|193.50
+1285|709|LABOR|Customer request: tire rotation quote|1.50|129.00|193.50
+1286|709|PARTS|Parts|1.00|24.95|24.95
+1287|710|LABOR|Alignment check after curb strike|1.00|129.00|129.00
+1288|710|PARTS|Parts|1.00|54.00|54.00
+1289|711|LABOR|Differential fluid service|2.00|129.00|258.00
+1290|711|PARTS|Parts|1.00|129.00|129.00
+1291|712|LABOR|Wiper motor replacement|2.00|129.00|258.00
+1292|712|PARTS|Parts|1.00|14.95|14.95
+1293|713|LABOR|State inspection and oil change|1.00|129.00|129.00
+1294|713|PARTS|Parts|1.00|129.00|129.00
+1295|714|LABOR|Pre-sale detail and safety check|2.00|129.00|258.00
+1296|714|PARTS|Parts|1.00|39.95|39.95
+1297|715|LABOR|Fuel pump pressure test|2.00|129.00|258.00
+1298|715|PARTS|Parts|1.00|14.95|14.95
+1299|716|LABOR|Differential fluid service|2.50|129.00|322.50
+1300|717|LABOR|Cabin and engine air filters|1.50|129.00|193.50
+1301|717|PARTS|Parts|1.00|129.00|129.00
+1302|718|PARTS|Parts|1.00|39.95|39.95
+1303|719|LABOR|Check engine light diagnose|3.00|129.00|387.00
+1304|719|PARTS|Parts|1.00|189.00|189.00
+1305|720|LABOR|State inspection and oil change|4.00|129.00|516.00
+1306|720|PARTS|Parts|1.00|279.00|279.00
+1307|721|LABOR|Cabin and engine air filters|1.50|129.00|193.50
+1308|721|PARTS|Parts|1.00|39.95|39.95
+1309|722|LABOR|Suspension clunk over bumps|2.00|129.00|258.00
+1310|722|PARTS|Parts|1.00|39.95|39.95
+1311|723|PARTS|Parts|1.00|39.95|39.95
+1312|724|LABOR|Exhaust leak repair|3.00|129.00|387.00
+1313|724|PARTS|Parts|1.00|39.95|39.95
+1314|725|LABOR|Serpentine belt and tensioner|2.50|129.00|322.50
+1315|725|PARTS|Parts|1.00|24.95|24.95
+1316|726|LABOR|Coolant flush and thermostat|2.50|129.00|322.50
+1317|726|PARTS|Parts|1.00|279.00|279.00
+1318|727|LABOR|Cabin and engine air filters|5.50|129.00|709.50
+1319|727|PARTS|Parts|1.00|279.00|279.00
+1320|728|LABOR|Spark plugs and coils|4.00|129.00|516.00
+1321|728|PARTS|Parts|1.00|14.95|14.95
+1322|729|LABOR|Check engine light diagnose|2.00|129.00|258.00
+1323|729|PARTS|Parts|1.00|24.95|24.95
+1324|730|PARTS|Parts|1.00|14.95|14.95
+1325|731|LABOR|Customer request: tire rotation quote|4.00|129.00|516.00
+1326|731|PARTS|Parts|1.00|129.00|129.00
+1327|732|LABOR|Alignment check after curb strike|2.00|129.00|258.00
+1328|733|PARTS|Parts|1.00|14.95|14.95
+1329|734|LABOR|Headlight aiming and bulb set|1.50|129.00|193.50
+1330|734|PARTS|Parts|1.00|279.00|279.00
+1331|735|LABOR|Fleet van: charging system check|2.00|129.00|258.00
+1332|736|LABOR|Power window regulator RF|1.00|129.00|129.00
+1333|736|PARTS|Parts|1.00|24.95|24.95
+1334|737|LABOR|Radiator hose seepage|1.00|129.00|129.00
+1335|737|PARTS|Parts|1.00|189.00|189.00
+1336|738|LABOR|EVAP purge solenoid code|2.50|129.00|322.50
+1337|738|PARTS|Parts|1.00|279.00|279.00
+1338|739|LABOR|Spark plugs and coils|3.00|129.00|387.00
+1339|739|PARTS|Parts|1.00|54.00|54.00
+1340|740|LABOR|Radiator hose seepage|1.00|129.00|129.00
+1341|740|PARTS|Parts|1.00|39.95|39.95
+1342|741|LABOR|Differential fluid service|5.50|129.00|709.50
+1343|741|PARTS|Parts|1.00|14.95|14.95
+1344|742|LABOR|Power window regulator RF|3.00|129.00|387.00
+1345|742|PARTS|Parts|1.00|189.00|189.00
+1346|743|LABOR|Headlight aiming and bulb set|1.50|129.00|193.50
+1347|743|PARTS|Parts|1.00|14.95|14.95
+1348|744|LABOR|State inspection and oil change|5.50|129.00|709.50
+1349|744|PARTS|Parts|1.00|279.00|279.00
+1350|745|LABOR|Transmission fluid service|3.00|129.00|387.00
+1351|745|PARTS|Parts|1.00|54.00|54.00
+1352|746|LABOR|Transmission fluid service|3.00|129.00|387.00
+1353|746|PARTS|Parts|1.00|129.00|129.00
+1354|747|LABOR|Alternator noise diagnose|1.50|129.00|193.50
+1355|747|PARTS|Parts|1.00|54.00|54.00
+1356|748|LABOR|Serpentine belt and tensioner|0.50|129.00|64.50
+1357|749|LABOR|State inspection and oil change|4.00|129.00|516.00
+1358|749|PARTS|Parts|1.00|39.95|39.95
+1359|750|LABOR|Check engine light diagnose|1.50|129.00|193.50
+1360|750|PARTS|Parts|1.00|54.00|54.00
+1361|751|PARTS|Parts|1.00|79.95|79.95
+1362|752|LABOR|Rust perforation estimate|1.50|129.00|193.50
+1363|753|LABOR|EVAP purge solenoid code|1.00|129.00|129.00
+1364|753|PARTS|Parts|1.00|129.00|129.00
+1365|754|PARTS|Parts|1.00|14.95|14.95
+1366|755|LABOR|Tire rotation and balance|4.00|129.00|516.00
+1367|755|PARTS|Parts|1.00|189.00|189.00
+1368|756|LABOR|Alignment check after curb strike|1.50|129.00|193.50
+1369|756|PARTS|Parts|1.00|279.00|279.00
+1370|757|LABOR|Door lock actuator RR|2.00|129.00|258.00
+1371|757|PARTS|Parts|1.00|39.95|39.95
+1372|758|LABOR|Exhaust leak repair|2.50|129.00|322.50
+1373|758|PARTS|Parts|1.00|54.00|54.00
+1374|759|LABOR|Waiting special-order water pump|3.00|129.00|387.00
+1375|759|PARTS|Parts|1.00|24.95|24.95
+1376|760|LABOR|EVAP purge solenoid code|5.50|129.00|709.50
+1377|760|PARTS|Parts|1.00|79.95|79.95
+1378|761|LABOR|Check engine light diagnose|1.00|129.00|129.00
+1379|761|PARTS|Parts|1.00|39.95|39.95
+1380|762|LABOR|Suspension clunk over bumps|3.00|129.00|387.00
+1381|762|PARTS|Parts|1.00|39.95|39.95
+1382|763|LABOR|Radiator hose seepage|5.50|129.00|709.50
+1383|763|PARTS|Parts|1.00|279.00|279.00
+1384|764|LABOR|Fleet van: charging system check|2.00|129.00|258.00
+1385|764|PARTS|Parts|1.00|24.95|24.95
+1386|765|PARTS|Parts|1.00|39.95|39.95
+1387|766|LABOR|Fuel pump pressure test|3.00|129.00|387.00
+1388|766|PARTS|Parts|1.00|189.00|189.00
+1389|767|LABOR|Check engine light diagnose|2.00|129.00|258.00
+1390|767|PARTS|Parts|1.00|24.95|24.95
+1391|768|LABOR|Timing belt inspection|5.50|129.00|709.50
+1392|768|PARTS|Parts|1.00|129.00|129.00
+1393|769|LABOR|Transmission fluid service|1.00|129.00|129.00
+1394|769|PARTS|Parts|1.00|79.95|79.95
+1395|770|LABOR|Rust perforation estimate|5.50|129.00|709.50
+1396|770|PARTS|Parts|1.00|79.95|79.95
+1397|771|PARTS|Parts|1.00|54.00|54.00
+1398|772|LABOR|Coolant flush and thermostat|1.00|129.00|129.00
+1399|773|LABOR|State inspection and oil change|4.00|129.00|516.00
+1400|773|PARTS|Parts|1.00|189.00|189.00
+1401|774|LABOR|Cabin and engine air filters|5.50|129.00|709.50
+1402|774|PARTS|Parts|1.00|24.95|24.95
+1403|775|LABOR|Coolant flush and thermostat|1.00|129.00|129.00
+1404|775|PARTS|Parts|1.00|24.95|24.95
+1405|776|LABOR|EVAP purge solenoid code|5.50|129.00|709.50
+1406|776|PARTS|Parts|1.00|129.00|129.00
+1407|777|LABOR|Alignment check after curb strike|2.50|129.00|322.50
+1408|777|PARTS|Parts|1.00|39.95|39.95
+1409|778|PARTS|Parts|1.00|189.00|189.00
+1410|779|LABOR|Coolant flush and thermostat|5.50|129.00|709.50
+1411|779|PARTS|Parts|1.00|14.95|14.95
+1412|780|LABOR|Alignment check after curb strike|2.50|129.00|322.50
+1413|780|PARTS|Parts|1.00|79.95|79.95
+1414|781|PARTS|Parts|1.00|279.00|279.00
+1415|782|LABOR|Timing belt inspection|3.00|129.00|387.00
+1416|782|PARTS|Parts|1.00|189.00|189.00
+1417|783|LABOR|Serpentine belt and tensioner|5.50|129.00|709.50
+1418|783|PARTS|Parts|1.00|79.95|79.95
+1419|784|LABOR|Alternator noise diagnose|2.00|129.00|258.00
+1420|785|LABOR|Power window regulator RF|1.50|129.00|193.50
+1421|785|PARTS|Parts|1.00|14.95|14.95
+1422|786|LABOR|O2 sensor bank 1 replacement|5.50|129.00|709.50
+1423|786|PARTS|Parts|1.00|14.95|14.95
+1424|787|LABOR|Transmission fluid service|1.50|129.00|193.50
+1425|787|PARTS|Parts|1.00|129.00|129.00
+1426|788|LABOR|Radiator hose seepage|1.50|129.00|193.50
+1427|788|PARTS|Parts|1.00|129.00|129.00
+1428|789|LABOR|Alternator noise diagnose|4.00|129.00|516.00
+1429|789|PARTS|Parts|1.00|24.95|24.95
+1430|790|LABOR|Differential fluid service|2.50|129.00|322.50
+1431|791|LABOR|Timing belt inspection|1.50|129.00|193.50
+1432|791|PARTS|Parts|1.00|14.95|14.95
+1433|792|LABOR|Coolant flush and thermostat|2.00|129.00|258.00
+1434|793|LABOR|Starter intermittent no-crank|0.50|129.00|64.50
+1435|793|PARTS|Parts|1.00|279.00|279.00
+1436|794|LABOR|Coolant flush and thermostat|2.50|129.00|322.50
+1437|794|PARTS|Parts|1.00|189.00|189.00
+1438|795|LABOR|O2 sensor bank 1 replacement|0.50|129.00|64.50
+1439|795|PARTS|Parts|1.00|129.00|129.00
+1440|796|LABOR|Oil change and multi-point inspection|5.50|129.00|709.50
+1441|796|PARTS|Parts|1.00|24.95|24.95
+1442|797|LABOR|Transmission fluid service|2.00|129.00|258.00
+1443|797|PARTS|Parts|1.00|279.00|279.00
+1444|798|LABOR|Coolant flush and thermostat|3.00|129.00|387.00
+1445|798|PARTS|Parts|1.00|279.00|279.00
+1446|799|LABOR|Customer request: tire rotation quote|1.00|129.00|129.00
+1447|799|PARTS|Parts|1.00|189.00|189.00
+1448|800|LABOR|Timing belt inspection|0.50|129.00|64.50
+1449|800|PARTS|Parts|1.00|24.95|24.95
+1450|801|LABOR|Spark plugs and coils|1.50|129.00|193.50
+1451|802|LABOR|Brake pulsation diagnose and pads|2.50|129.00|322.50
+1452|802|PARTS|Parts|1.00|279.00|279.00
+1453|803|LABOR|Exhaust leak repair|2.00|129.00|258.00
+1454|803|PARTS|Parts|1.00|79.95|79.95
+1455|804|LABOR|AC recharge and leak test|2.00|129.00|258.00
+1456|804|PARTS|Parts|1.00|39.95|39.95
+1457|805|LABOR|Waiting special-order water pump|2.00|129.00|258.00
+1458|805|PARTS|Parts|1.00|24.95|24.95
+1459|806|LABOR|Fuel pump pressure test|1.00|129.00|129.00
+1460|806|PARTS|Parts|1.00|129.00|129.00
+1461|807|LABOR|EVAP purge solenoid code|3.00|129.00|387.00
+1462|807|PARTS|Parts|1.00|39.95|39.95
+1463|808|LABOR|EVAP purge solenoid code|0.50|129.00|64.50
+1464|808|PARTS|Parts|1.00|14.95|14.95
+1465|809|LABOR|Transmission fluid service|2.50|129.00|322.50
+1466|809|PARTS|Parts|1.00|54.00|54.00
+1467|810|LABOR|Cabin and engine air filters|1.00|129.00|129.00
+1468|811|PARTS|Parts|1.00|279.00|279.00
+1469|812|LABOR|Door lock actuator RR|1.50|129.00|193.50
+1470|812|PARTS|Parts|1.00|129.00|129.00
+1471|813|PARTS|Parts|1.00|24.95|24.95
+1472|814|LABOR|Timing belt inspection|0.50|129.00|64.50
+1473|814|PARTS|Parts|1.00|129.00|129.00
+1474|815|LABOR|Alignment check after curb strike|0.50|129.00|64.50
+1475|815|PARTS|Parts|1.00|279.00|279.00
+1476|816|LABOR|Wheel bearing rumble LF|2.50|129.00|322.50
+1477|816|PARTS|Parts|1.00|79.95|79.95
+1478|817|LABOR|Wiper motor replacement|2.00|129.00|258.00
+1479|817|PARTS|Parts|1.00|39.95|39.95
+1480|818|LABOR|Radiator hose seepage|4.00|129.00|516.00
+1481|819|LABOR|Alternator noise diagnose|0.50|129.00|64.50
+1482|819|PARTS|Parts|1.00|279.00|279.00
+1483|820|LABOR|Starter intermittent no-crank|2.00|129.00|258.00
+1484|820|PARTS|Parts|1.00|279.00|279.00
+1485|821|LABOR|Customer request: tire rotation quote|0.50|129.00|64.50
+1486|821|PARTS|Parts|1.00|79.95|79.95
+1487|822|LABOR|Brake fluid flush DOT4|2.50|129.00|322.50
+1488|823|LABOR|Tire rotation and balance|1.50|129.00|193.50
+1489|823|PARTS|Parts|1.00|79.95|79.95
+1490|824|LABOR|Timing belt inspection|1.50|129.00|193.50
+1491|824|PARTS|Parts|1.00|189.00|189.00
+1492|825|LABOR|Wheel bearing rumble LF|0.50|129.00|64.50
+1493|825|PARTS|Parts|1.00|14.95|14.95
+1494|826|LABOR|Cabin and engine air filters|1.00|129.00|129.00
+1495|826|PARTS|Parts|1.00|24.95|24.95
+1496|827|PARTS|Parts|1.00|14.95|14.95
+1497|828|PARTS|Parts|1.00|54.00|54.00
+1498|829|LABOR|Check engine light diagnose|4.00|129.00|516.00
+1499|829|PARTS|Parts|1.00|39.95|39.95
+1500|830|LABOR|Alignment check after curb strike|1.00|129.00|129.00
+1501|830|PARTS|Parts|1.00|39.95|39.95
+1502|831|SVC|Check engine light diagnose|1.00|91.12|91.12
+1503|832|LABOR|Oil change and multi-point inspection|4.00|129.00|516.00
+1504|832|PARTS|Parts|1.00|79.95|79.95
+1505|833|LABOR|Transmission fluid service|1.50|129.00|193.50
+1506|833|PARTS|Parts|1.00|14.95|14.95
+1507|834|LABOR|Waiting special-order water pump|1.50|129.00|193.50
+1508|834|PARTS|Parts|1.00|39.95|39.95
+1509|835|LABOR|Radiator hose seepage|0.50|129.00|64.50
+1510|835|PARTS|Parts|1.00|279.00|279.00
+1511|836|LABOR|Differential fluid service|5.50|129.00|709.50
+1512|836|PARTS|Parts|1.00|54.00|54.00
+1513|837|LABOR|Wheel bearing rumble LF|1.50|129.00|193.50
+1514|837|PARTS|Parts|1.00|24.95|24.95
+1515|838|LABOR|Alignment check after curb strike|2.00|129.00|258.00
+1516|839|LABOR|Brake fluid flush DOT4|5.50|129.00|709.50
+1517|839|PARTS|Parts|1.00|189.00|189.00
+1518|840|LABOR|Spark plugs and coils|0.50|129.00|64.50
+1519|840|PARTS|Parts|1.00|54.00|54.00
+1520|841|PARTS|Parts|1.00|14.95|14.95
+1521|842|LABOR|Timing belt inspection|1.50|129.00|193.50
+1522|842|PARTS|Parts|1.00|189.00|189.00
+1523|843|LABOR|Door lock actuator RR|0.50|129.00|64.50
+1524|843|PARTS|Parts|1.00|279.00|279.00
+1525|844|LABOR|Oil change and multi-point inspection|2.00|129.00|258.00
+1526|844|PARTS|Parts|1.00|189.00|189.00
+1527|845|LABOR|Differential fluid service|2.00|129.00|258.00
+1528|845|PARTS|Parts|1.00|54.00|54.00
+1529|846|PARTS|Parts|1.00|24.95|24.95
+1530|847|LABOR|Alignment check after curb strike|5.50|129.00|709.50
+1531|847|PARTS|Parts|1.00|54.00|54.00
+1532|848|LABOR|Cabin and engine air filters|2.50|129.00|322.50
+1533|848|PARTS|Parts|1.00|189.00|189.00
+1534|849|LABOR|Wheel bearing rumble LF|4.00|129.00|516.00
+1535|849|PARTS|Parts|1.00|189.00|189.00
+1536|850|LABOR|Battery test and replacement|3.00|129.00|387.00
+1537|850|PARTS|Parts|1.00|189.00|189.00
+1538|851|LABOR|Pre-sale detail and safety check|4.00|129.00|516.00
+1539|851|PARTS|Parts|1.00|14.95|14.95
+1540|852|LABOR|Wiper motor replacement|2.50|129.00|322.50
+1541|852|PARTS|Parts|1.00|279.00|279.00
+1542|853|LABOR|Power window regulator RF|0.50|129.00|64.50
+1543|853|PARTS|Parts|1.00|79.95|79.95
+1544|854|LABOR|O2 sensor bank 1 replacement|5.50|129.00|709.50
+1545|854|PARTS|Parts|1.00|54.00|54.00
+1546|855|LABOR|Cabin and engine air filters|5.50|129.00|709.50
+1547|855|PARTS|Parts|1.00|39.95|39.95
+1548|856|PARTS|Parts|1.00|24.95|24.95
+1549|857|LABOR|Battery test and replacement|2.00|129.00|258.00
+1550|857|PARTS|Parts|1.00|14.95|14.95
+1551|858|LABOR|Differential fluid service|2.50|129.00|322.50
+1552|859|PARTS|Parts|1.00|24.95|24.95
+1553|860|SVC|Exhaust leak repair|1.00|145.49|145.49
+1554|861|LABOR|Alternator noise diagnose|1.50|129.00|193.50
+1555|861|PARTS|Parts|1.00|24.95|24.95
+1556|862|LABOR|Headlight aiming and bulb set|2.00|129.00|258.00
+1557|862|PARTS|Parts|1.00|39.95|39.95
+1558|863|LABOR|Cabin and engine air filters|1.50|129.00|193.50
+1559|863|PARTS|Parts|1.00|24.95|24.95
+1560|864|LABOR|Alternator noise diagnose|1.00|129.00|129.00
+1561|865|LABOR|Timing belt inspection|2.00|129.00|258.00
+1562|865|PARTS|Parts|1.00|189.00|189.00
+1563|866|LABOR|EVAP purge solenoid code|5.50|129.00|709.50
+1564|866|PARTS|Parts|1.00|79.95|79.95
+1565|867|LABOR|Pre-purchase inspection|2.50|129.00|322.50
+1566|867|PARTS|Parts|1.00|189.00|189.00
+1567|868|LABOR|Suspension clunk over bumps|1.00|129.00|129.00
+1568|868|PARTS|Parts|1.00|129.00|129.00
+1569|869|LABOR|State inspection and oil change|1.00|129.00|129.00
+1570|869|PARTS|Parts|1.00|39.95|39.95
+1571|870|LABOR|Wiper motor replacement|1.50|129.00|193.50
+1572|870|PARTS|Parts|1.00|79.95|79.95
+1573|871|LABOR|Power window regulator RF|1.50|129.00|193.50
+1574|871|PARTS|Parts|1.00|14.95|14.95
+1575|872|LABOR|Door lock actuator RR|1.00|129.00|129.00
+1576|872|PARTS|Parts|1.00|24.95|24.95
+1577|873|PARTS|Parts|1.00|129.00|129.00
+1578|874|LABOR|Radiator hose seepage|2.00|129.00|258.00
+1579|874|PARTS|Parts|1.00|279.00|279.00
+1580|875|LABOR|Wiper motor replacement|0.50|129.00|64.50
+1581|876|PARTS|Parts|1.00|279.00|279.00
+1582|877|LABOR|Alternator noise diagnose|1.00|129.00|129.00
+1583|877|PARTS|Parts|1.00|279.00|279.00
+1584|878|LABOR|Timing belt inspection|3.00|129.00|387.00
+1585|878|PARTS|Parts|1.00|14.95|14.95
+1586|879|LABOR|Exhaust leak repair|2.00|129.00|258.00
+1587|879|PARTS|Parts|1.00|54.00|54.00
+1588|880|LABOR|Brake pulsation diagnose and pads|1.50|129.00|193.50
+1589|880|PARTS|Parts|1.00|79.95|79.95
+1590|881|LABOR|Battery test and replacement|2.00|129.00|258.00
+1591|881|PARTS|Parts|1.00|79.95|79.95
+1592|882|LABOR|Headlight aiming and bulb set|2.00|129.00|258.00
+1593|882|PARTS|Parts|1.00|39.95|39.95
+1594|883|LABOR|Check engine light diagnose|5.50|129.00|709.50
+1595|883|PARTS|Parts|1.00|129.00|129.00
+1596|884|LABOR|Rust perforation estimate|1.00|129.00|129.00
+1597|885|LABOR|Rust perforation estimate|0.50|129.00|64.50
+1598|885|PARTS|Parts|1.00|14.95|14.95
+1599|886|LABOR|Check engine light diagnose|1.00|129.00|129.00
+1600|886|PARTS|Parts|1.00|39.95|39.95
+1601|887|LABOR|Headlight aiming and bulb set|1.50|129.00|193.50
+1602|887|PARTS|Parts|1.00|129.00|129.00
+1603|888|LABOR|Starter intermittent no-crank|2.00|129.00|258.00
+1604|888|PARTS|Parts|1.00|79.95|79.95
+1605|889|LABOR|Waiting special-order water pump|5.50|129.00|709.50
+1606|890|LABOR|Battery test and replacement|2.50|129.00|322.50
+1607|890|PARTS|Parts|1.00|24.95|24.95
+1608|891|LABOR|AC recharge and leak test|4.00|129.00|516.00
+1609|891|PARTS|Parts|1.00|279.00|279.00
+1610|892|LABOR|O2 sensor bank 1 replacement|0.50|129.00|64.50
+1611|892|PARTS|Parts|1.00|129.00|129.00
+1612|893|PARTS|Parts|1.00|54.00|54.00
+1613|894|LABOR|Coolant flush and thermostat|4.00|129.00|516.00
+1614|895|PARTS|Parts|1.00|129.00|129.00
+1615|896|LABOR|Oil change and multi-point inspection|0.50|129.00|64.50
+1616|896|PARTS|Parts|1.00|79.95|79.95
+1617|897|LABOR|Differential fluid service|4.00|129.00|516.00
+1618|898|LABOR|Suspension clunk over bumps|3.00|129.00|387.00
+1619|898|PARTS|Parts|1.00|39.95|39.95
+1620|899|LABOR|Check engine light diagnose|1.00|129.00|129.00
+1621|899|PARTS|Parts|1.00|129.00|129.00
+1622|900|LABOR|EVAP purge solenoid code|0.50|129.00|64.50
+1623|900|PARTS|Parts|1.00|279.00|279.00
+1624|901|LABOR|Fleet van: charging system check|2.00|129.00|258.00
+1625|901|PARTS|Parts|1.00|39.95|39.95
+1626|902|LABOR|Rust perforation estimate|2.50|129.00|322.50
+1627|902|PARTS|Parts|1.00|79.95|79.95
+1628|903|LABOR|Coolant flush and thermostat|2.50|129.00|322.50
+1629|903|PARTS|Parts|1.00|14.95|14.95
+1630|904|LABOR|State inspection and oil change|2.00|129.00|258.00
+1631|904|PARTS|Parts|1.00|189.00|189.00
+1632|905|LABOR|Wiper motor replacement|3.00|129.00|387.00
+1633|905|PARTS|Parts|1.00|189.00|189.00
+1634|906|LABOR|State inspection and oil change|5.50|129.00|709.50
+1635|906|PARTS|Parts|1.00|24.95|24.95
+1636|907|PARTS|Parts|1.00|79.95|79.95
+1637|908|PARTS|Parts|1.00|54.00|54.00
+1638|909|LABOR|Headlight aiming and bulb set|0.50|129.00|64.50
+1639|909|PARTS|Parts|1.00|14.95|14.95
+1640|910|LABOR|Alignment check after curb strike|2.50|129.00|322.50
+1641|910|PARTS|Parts|1.00|279.00|279.00
+1642|911|LABOR|Pre-sale detail and safety check|1.50|129.00|193.50
+1643|911|PARTS|Parts|1.00|279.00|279.00
+1644|912|LABOR|Differential fluid service|2.50|129.00|322.50
+1645|912|PARTS|Parts|1.00|129.00|129.00
+1646|913|LABOR|EVAP purge solenoid code|1.50|129.00|193.50
+1647|914|PARTS|Parts|1.00|39.95|39.95
+1648|915|LABOR|Check engine light diagnose|2.00|129.00|258.00
+1649|915|PARTS|Parts|1.00|129.00|129.00
+1650|916|LABOR|Transmission fluid service|5.50|129.00|709.50
+1651|916|PARTS|Parts|1.00|14.95|14.95
+1652|917|LABOR|Timing belt inspection|2.50|129.00|322.50
+1653|917|PARTS|Parts|1.00|189.00|189.00
+1654|918|LABOR|Waiting special-order water pump|1.50|129.00|193.50
+1655|918|PARTS|Parts|1.00|79.95|79.95
+1656|919|LABOR|Oil change and multi-point inspection|2.00|129.00|258.00
+1657|919|PARTS|Parts|1.00|279.00|279.00
+1658|920|PARTS|Parts|1.00|24.95|24.95
+1659|921|LABOR|Tire rotation and balance|1.50|129.00|193.50
+1660|921|PARTS|Parts|1.00|79.95|79.95
+1661|922|LABOR|Pre-sale detail and safety check|1.50|129.00|193.50
+1662|923|LABOR|Suspension clunk over bumps|2.50|129.00|322.50
+1663|923|PARTS|Parts|1.00|24.95|24.95
+1664|924|LABOR|Suspension clunk over bumps|0.50|129.00|64.50
+1665|924|PARTS|Parts|1.00|129.00|129.00
+1666|925|LABOR|Coolant flush and thermostat|3.00|129.00|387.00
+1667|925|PARTS|Parts|1.00|54.00|54.00
+1668|926|LABOR|Tire rotation and balance|1.50|129.00|193.50
+1669|926|PARTS|Parts|1.00|14.95|14.95
+1670|927|LABOR|Wiper motor replacement|4.00|129.00|516.00
+1671|927|PARTS|Parts|1.00|129.00|129.00
+1672|928|LABOR|Spark plugs and coils|1.50|129.00|193.50
+1673|928|PARTS|Parts|1.00|189.00|189.00
+1674|929|LABOR|Spark plugs and coils|5.50|129.00|709.50
+1675|929|PARTS|Parts|1.00|14.95|14.95
+1676|930|LABOR|Door lock actuator RR|5.50|129.00|709.50
+1677|930|PARTS|Parts|1.00|14.95|14.95
+1678|931|LABOR|Serpentine belt and tensioner|1.00|129.00|129.00
+1679|931|PARTS|Parts|1.00|129.00|129.00
+1680|932|LABOR|Fleet van: charging system check|1.50|129.00|193.50
+1681|932|PARTS|Parts|1.00|39.95|39.95
+1682|933|LABOR|Starter intermittent no-crank|5.50|129.00|709.50
+1683|934|LABOR|EVAP purge solenoid code|4.00|129.00|516.00
+1684|934|PARTS|Parts|1.00|24.95|24.95
+1685|935|LABOR|Customer request: tire rotation quote|4.00|129.00|516.00
+1686|935|PARTS|Parts|1.00|189.00|189.00
+1687|936|LABOR|Alternator noise diagnose|1.00|129.00|129.00
+1688|936|PARTS|Parts|1.00|14.95|14.95
+1689|937|LABOR|Brake fluid flush DOT4|1.00|129.00|129.00
+1690|937|PARTS|Parts|1.00|129.00|129.00
+1691|938|LABOR|Coolant flush and thermostat|1.50|129.00|193.50
+1692|938|PARTS|Parts|1.00|24.95|24.95
+1693|939|LABOR|Timing belt inspection|1.00|129.00|129.00
+1694|939|PARTS|Parts|1.00|189.00|189.00
+1695|940|LABOR|Serpentine belt and tensioner|1.00|129.00|129.00
+1696|940|PARTS|Parts|1.00|24.95|24.95
+1697|941|LABOR|EVAP purge solenoid code|3.00|129.00|387.00
+1698|941|PARTS|Parts|1.00|79.95|79.95
+1699|942|LABOR|O2 sensor bank 1 replacement|5.50|129.00|709.50
+1700|943|LABOR|State inspection and oil change|1.00|129.00|129.00
+1701|943|PARTS|Parts|1.00|129.00|129.00
+1702|944|PARTS|Parts|1.00|129.00|129.00
+1703|945|LABOR|AC recharge and leak test|2.50|129.00|322.50
+1704|946|LABOR|Customer request: tire rotation quote|5.50|129.00|709.50
+1705|946|PARTS|Parts|1.00|279.00|279.00
+1706|947|LABOR|Timing belt inspection|5.50|129.00|709.50
+1707|947|PARTS|Parts|1.00|14.95|14.95
+1708|948|LABOR|Door lock actuator RR|2.00|129.00|258.00
+1709|948|PARTS|Parts|1.00|279.00|279.00
+1710|949|LABOR|State inspection and oil change|2.50|129.00|322.50
+1711|949|PARTS|Parts|1.00|129.00|129.00
+1712|950|LABOR|Pre-purchase inspection|4.00|129.00|516.00
+1713|950|PARTS|Parts|1.00|54.00|54.00
+1714|951|LABOR|Radiator hose seepage|2.00|129.00|258.00
+1715|952|PARTS|Parts|1.00|39.95|39.95
+1716|953|PARTS|Parts|1.00|279.00|279.00
+1717|954|LABOR|Headlight aiming and bulb set|1.00|129.00|129.00
+1718|954|PARTS|Parts|1.00|79.95|79.95
+1719|955|PARTS|Parts|1.00|189.00|189.00
+1720|956|LABOR|Check engine light diagnose|2.00|129.00|258.00
+1721|956|PARTS|Parts|1.00|54.00|54.00
+1722|957|LABOR|Spark plugs and coils|0.50|129.00|64.50
+1723|957|PARTS|Parts|1.00|189.00|189.00
+1724|958|LABOR|Battery test and replacement|3.00|129.00|387.00
+1725|958|PARTS|Parts|1.00|79.95|79.95
+1726|959|LABOR|Differential fluid service|0.50|129.00|64.50
+1727|959|PARTS|Parts|1.00|54.00|54.00
+1728|960|LABOR|Timing belt inspection|1.00|129.00|129.00
+1729|960|PARTS|Parts|1.00|189.00|189.00
+1730|961|LABOR|Suspension clunk over bumps|1.50|129.00|193.50
+1731|961|PARTS|Parts|1.00|129.00|129.00
+1732|962|LABOR|Power window regulator RF|1.50|129.00|193.50
+1733|962|PARTS|Parts|1.00|54.00|54.00
+1734|963|LABOR|Headlight aiming and bulb set|1.50|129.00|193.50
+1735|964|LABOR|State inspection and oil change|4.00|129.00|516.00
+1736|964|PARTS|Parts|1.00|24.95|24.95
+1737|965|LABOR|O2 sensor bank 1 replacement|0.50|129.00|64.50
+1738|965|PARTS|Parts|1.00|14.95|14.95
+1739|966|LABOR|Power window regulator RF|4.00|129.00|516.00
+1740|966|PARTS|Parts|1.00|129.00|129.00
+1741|967|LABOR|Coolant flush and thermostat|1.50|129.00|193.50
+1742|967|PARTS|Parts|1.00|54.00|54.00
+1743|968|LABOR|Check engine light diagnose|4.00|129.00|516.00
+1744|968|PARTS|Parts|1.00|54.00|54.00
+1745|969|LABOR|Power window regulator RF|1.00|129.00|129.00
+1746|969|PARTS|Parts|1.00|189.00|189.00
+1747|970|LABOR|Serpentine belt and tensioner|1.00|129.00|129.00
+1748|970|PARTS|Parts|1.00|14.95|14.95
+1749|971|LABOR|Suspension clunk over bumps|1.50|129.00|193.50
+1750|971|PARTS|Parts|1.00|39.95|39.95
+1751|972|LABOR|Tire rotation and balance|1.00|129.00|129.00
+1752|972|PARTS|Parts|1.00|79.95|79.95
+1753|973|LABOR|Transmission fluid service|2.00|129.00|258.00
+1754|973|PARTS|Parts|1.00|39.95|39.95
+1755|974|LABOR|Exhaust leak repair|1.00|129.00|129.00
+1756|974|PARTS|Parts|1.00|189.00|189.00
+1757|975|LABOR|Customer request: tire rotation quote|1.00|129.00|129.00
+1758|975|PARTS|Parts|1.00|54.00|54.00
+1759|976|LABOR|Customer request: tire rotation quote|2.00|129.00|258.00
+1760|976|PARTS|Parts|1.00|54.00|54.00
+1761|977|PARTS|Parts|1.00|24.95|24.95
+1762|978|LABOR|Spark plugs and coils|1.00|129.00|129.00
+1763|978|PARTS|Parts|1.00|279.00|279.00
+1764|979|PARTS|Parts|1.00|54.00|54.00
+1765|980|LABOR|Radiator hose seepage|2.50|129.00|322.50
+1766|980|PARTS|Parts|1.00|79.95|79.95
+1767|981|LABOR|Power window regulator RF|5.50|129.00|709.50
+1768|981|PARTS|Parts|1.00|79.95|79.95
+1769|982|LABOR|State inspection and oil change|5.50|129.00|709.50
+1770|982|PARTS|Parts|1.00|129.00|129.00
+1771|983|LABOR|Check engine light diagnose|1.50|129.00|193.50
+1772|983|PARTS|Parts|1.00|39.95|39.95
+1773|984|LABOR|Transmission fluid service|0.50|129.00|64.50
+1774|984|PARTS|Parts|1.00|79.95|79.95
+1775|985|LABOR|Differential fluid service|5.50|129.00|709.50
+1776|986|LABOR|State inspection and oil change|1.50|129.00|193.50
+1777|986|PARTS|Parts|1.00|189.00|189.00
+1778|987|LABOR|Serpentine belt and tensioner|2.00|129.00|258.00
+1779|987|PARTS|Parts|1.00|279.00|279.00
+1780|988|LABOR|Power window regulator RF|2.00|129.00|258.00
+1781|988|PARTS|Parts|1.00|279.00|279.00
+1782|989|LABOR|Power window regulator RF|5.50|129.00|709.50
+1783|989|PARTS|Parts|1.00|279.00|279.00
+1784|990|LABOR|Radiator hose seepage|2.00|129.00|258.00
+1785|990|PARTS|Parts|1.00|14.95|14.95
+1786|991|LABOR|Oil change and multi-point inspection|2.00|129.00|258.00
+1787|991|PARTS|Parts|1.00|39.95|39.95
+1788|992|LABOR|Waiting special-order water pump|5.50|129.00|709.50
+1789|993|PARTS|Parts|1.00|279.00|279.00
+1790|994|LABOR|Alignment check after curb strike|2.00|129.00|258.00
+1791|994|PARTS|Parts|1.00|24.95|24.95
+1792|995|LABOR|Alignment check after curb strike|1.00|129.00|129.00
+1793|996|LABOR|Differential fluid service|1.00|129.00|129.00
+1794|996|PARTS|Parts|1.00|54.00|54.00
+1795|997|LABOR|Fleet van: charging system check|1.00|129.00|129.00
+1796|998|LABOR|State inspection and oil change|3.00|129.00|387.00
+1797|998|PARTS|Parts|1.00|79.95|79.95
+1798|999|LABOR|Wiper motor replacement|5.50|129.00|709.50
+1799|999|PARTS|Parts|1.00|54.00|54.00
+1800|1000|LABOR|State inspection and oil change|0.50|129.00|64.50
+1801|1000|PARTS|Parts|1.00|189.00|189.00
+1802|1001|LABOR|Suspension clunk over bumps|5.50|129.00|709.50
+1803|1001|PARTS|Parts|1.00|79.95|79.95
+1804|1002|PARTS|Parts|1.00|129.00|129.00
+1805|1003|LABOR|Waiting special-order water pump|2.50|129.00|322.50
+1806|1003|PARTS|Parts|1.00|279.00|279.00
+1807|1004|LABOR|EVAP purge solenoid code|4.00|129.00|516.00
+1808|1005|LABOR|Brake fluid flush DOT4|2.50|129.00|322.50
+1809|1005|PARTS|Parts|1.00|14.95|14.95
+1810|1006|LABOR|Check engine light diagnose|3.00|129.00|387.00
+1811|1006|PARTS|Parts|1.00|14.95|14.95
+1812|1007|LABOR|Alignment check after curb strike|0.50|129.00|64.50
+1813|1008|LABOR|Timing belt inspection|4.00|129.00|516.00
+1814|1009|LABOR|Differential fluid service|4.00|129.00|516.00
+1815|1009|PARTS|Parts|1.00|14.95|14.95
+1816|1010|LABOR|Brake fluid flush DOT4|5.50|129.00|709.50
+1817|1010|PARTS|Parts|1.00|39.95|39.95
+1818|1011|LABOR|Headlight aiming and bulb set|1.00|129.00|129.00
+1819|1011|PARTS|Parts|1.00|79.95|79.95
+1820|1012|LABOR|Tire rotation and balance|4.00|129.00|516.00
+1821|1012|PARTS|Parts|1.00|24.95|24.95
+1822|1013|LABOR|Tire rotation and balance|2.50|129.00|322.50
+1823|1013|PARTS|Parts|1.00|189.00|189.00
+1824|1014|LABOR|Suspension clunk over bumps|4.00|129.00|516.00
+1825|1014|PARTS|Parts|1.00|189.00|189.00
+1826|1015|LABOR|Power window regulator RF|0.50|129.00|64.50
+1827|1015|PARTS|Parts|1.00|189.00|189.00
+1828|1016|LABOR|Fleet van: charging system check|1.00|129.00|129.00
+1829|1017|LABOR|Transmission fluid service|2.50|129.00|322.50
+1830|1017|PARTS|Parts|1.00|14.95|14.95
+1831|1018|LABOR|Transmission fluid service|4.00|129.00|516.00
+1832|1018|PARTS|Parts|1.00|189.00|189.00
+1833|1019|LABOR|O2 sensor bank 1 replacement|1.00|129.00|129.00
+1834|1019|PARTS|Parts|1.00|14.95|14.95
+1835|1020|LABOR|Oil change and multi-point inspection|3.00|129.00|387.00
+1836|1020|PARTS|Parts|1.00|14.95|14.95
+1837|1021|LABOR|Transmission fluid service|5.50|129.00|709.50
+1838|1021|PARTS|Parts|1.00|129.00|129.00
+1839|1022|SVC|EVAP purge solenoid code|1.00|207.24|207.24
+1840|1023|PARTS|Parts|1.00|129.00|129.00
+1841|1024|LABOR|Radiator hose seepage|0.50|129.00|64.50
+1842|1024|PARTS|Parts|1.00|54.00|54.00
+1843|1025|LABOR|Coolant flush and thermostat|0.50|129.00|64.50
+1844|1025|PARTS|Parts|1.00|39.95|39.95
+1845|1026|LABOR|Power window regulator RF|2.50|129.00|322.50
+1846|1026|PARTS|Parts|1.00|39.95|39.95
+1847|1027|LABOR|EVAP purge solenoid code|0.50|129.00|64.50
+1848|1027|PARTS|Parts|1.00|129.00|129.00
+1849|1028|LABOR|Spark plugs and coils|4.00|129.00|516.00
+1850|1028|PARTS|Parts|1.00|189.00|189.00
+1851|1029|PARTS|Parts|1.00|279.00|279.00
+1852|1030|LABOR|Coolant flush and thermostat|1.50|129.00|193.50
+1853|1030|PARTS|Parts|1.00|14.95|14.95
+1854|1031|LABOR|Check engine light diagnose|0.50|129.00|64.50
+1855|1031|PARTS|Parts|1.00|24.95|24.95
+1856|1032|LABOR|Pre-purchase inspection|0.50|129.00|64.50
+1857|1032|PARTS|Parts|1.00|279.00|279.00
+1858|1033|LABOR|Pre-sale detail and safety check|0.50|129.00|64.50
+1859|1033|PARTS|Parts|1.00|24.95|24.95
+1860|1034|LABOR|Door lock actuator RR|0.50|129.00|64.50
+1861|1034|PARTS|Parts|1.00|24.95|24.95
+1862|1035|LABOR|Pre-purchase inspection|5.50|129.00|709.50
+1863|1035|PARTS|Parts|1.00|39.95|39.95
+1864|1036|LABOR|Customer request: tire rotation quote|2.00|129.00|258.00
+1865|1036|PARTS|Parts|1.00|24.95|24.95
+1866|1037|PARTS|Parts|1.00|24.95|24.95
+1867|1038|LABOR|Brake pulsation diagnose and pads|2.50|129.00|322.50
+1868|1038|PARTS|Parts|1.00|279.00|279.00
+1869|1039|LABOR|Door lock actuator RR|1.50|129.00|193.50
+1870|1039|PARTS|Parts|1.00|129.00|129.00
+1871|1040|LABOR|Oil change and multi-point inspection|5.50|129.00|709.50
+1872|1040|PARTS|Parts|1.00|54.00|54.00
+1873|1041|LABOR|Power window regulator RF|3.00|129.00|387.00
+1874|1042|LABOR|Fuel pump pressure test|3.00|129.00|387.00
+1875|1043|LABOR|Alignment check after curb strike|0.50|129.00|64.50
+1876|1043|PARTS|Parts|1.00|24.95|24.95
+1877|1044|PARTS|Parts|1.00|189.00|189.00
+1878|1045|LABOR|Wiper motor replacement|2.50|129.00|322.50
+1879|1045|PARTS|Parts|1.00|39.95|39.95
+1880|1046|LABOR|Wiper motor replacement|5.50|129.00|709.50
+1881|1046|PARTS|Parts|1.00|189.00|189.00
+1882|1047|LABOR|Coolant flush and thermostat|1.50|129.00|193.50
+1883|1047|PARTS|Parts|1.00|129.00|129.00
+1884|1048|LABOR|Transmission fluid service|5.50|129.00|709.50
+1885|1048|PARTS|Parts|1.00|129.00|129.00
+1886|1049|LABOR|Brake fluid flush DOT4|0.50|129.00|64.50
+1887|1049|PARTS|Parts|1.00|279.00|279.00
+1888|1050|LABOR|Starter intermittent no-crank|2.50|129.00|322.50
+1889|1050|PARTS|Parts|1.00|14.95|14.95
+1890|1051|LABOR|Fleet van: charging system check|2.00|129.00|258.00
+1891|1051|PARTS|Parts|1.00|79.95|79.95
+1892|1052|LABOR|Tire rotation and balance|0.50|129.00|64.50
+1893|1052|PARTS|Parts|1.00|24.95|24.95
+1894|1053|LABOR|Rust perforation estimate|1.50|129.00|193.50
+1895|1053|PARTS|Parts|1.00|39.95|39.95
+1896|1054|LABOR|Brake fluid flush DOT4|0.50|129.00|64.50
+1897|1054|PARTS|Parts|1.00|129.00|129.00
+1898|1055|LABOR|Alignment check after curb strike|4.00|129.00|516.00
+1899|1055|PARTS|Parts|1.00|24.95|24.95
+1900|1056|LABOR|Brake fluid flush DOT4|5.50|129.00|709.50
+1901|1056|PARTS|Parts|1.00|189.00|189.00
+1902|1057|LABOR|Starter intermittent no-crank|0.50|129.00|64.50
+1903|1057|PARTS|Parts|1.00|54.00|54.00
+1904|1058|LABOR|State inspection and oil change|1.00|129.00|129.00
+1905|1059|LABOR|Pre-purchase inspection|5.50|129.00|709.50
+1906|1059|PARTS|Parts|1.00|189.00|189.00
+1907|1060|LABOR|O2 sensor bank 1 replacement|5.50|129.00|709.50
+1908|1060|PARTS|Parts|1.00|24.95|24.95
+1909|1061|LABOR|Starter intermittent no-crank|2.00|129.00|258.00
+1910|1062|LABOR|Rust perforation estimate|0.50|129.00|64.50
+1911|1062|PARTS|Parts|1.00|39.95|39.95
+1912|1063|LABOR|Coolant flush and thermostat|1.00|129.00|129.00
+1913|1063|PARTS|Parts|1.00|129.00|129.00
+1914|1064|LABOR|Alignment check after curb strike|0.50|129.00|64.50
+1915|1064|PARTS|Parts|1.00|14.95|14.95
+1916|1065|LABOR|Cabin and engine air filters|2.00|129.00|258.00
+1917|1065|PARTS|Parts|1.00|39.95|39.95
+1918|1066|LABOR|Suspension clunk over bumps|0.50|129.00|64.50
+1919|1066|PARTS|Parts|1.00|39.95|39.95
+1920|1067|LABOR|Waiting special-order water pump|2.00|129.00|258.00
+1921|1067|PARTS|Parts|1.00|24.95|24.95

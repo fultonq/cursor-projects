@@ -1,0 +1,2417 @@
+# id|customer_id|vehicle_id|tech_id|cs_id|status|opened|closed|description|labor_hours|labor_rate|parts_total
+1|1|97|19|42|4|2026-12-25|2026-12-28|Radiator hose seepage|2.50|129.00|129.00
+2|2|99|7|41|1|2026-08-27||AC recharge and leak test|1.00|129.00|39.95
+3|2|100|17|44|4|2025-10-21|2025-10-26|Spark plugs and coils|0.50|129.00|54.00
+4|3|101|0|37|0|2026-08-06||Spark plugs and coils|0.00|129.00|189.00
+5|4|102|6|42|2|2026-01-20||Coolant flush and thermostat|2.50|129.00|0.00
+6|4|102|0|39|0|2025-05-08||Wheel bearing rumble LF|0.00|129.00|189.00
+7|4|0|17|39|1|2026-06-01||Customer request: tire rotation quote|0.50|129.00|79.95
+8|5|103|25|41|2|2026-10-26||Check engine light diagnose|0.50|129.00|129.00
+9|5|103|9|45|1|2026-02-16||Door lock actuator RR|0.00|129.00|39.95
+10|6|105|15|40|1|2026-10-19||Suspension clunk over bumps|1.00|129.00|54.00
+11|6|105|8|44|4|2025-02-17|2025-02-17|State inspection and oil change|5.50|129.00|0.00
+12|7|106|20|44|1|2026-08-10||Brake fluid flush DOT4|2.00|129.00|14.95
+13|8|107|9|45|4|2026-01-24|2026-01-28|Door lock actuator RR|2.50|129.00|54.00
+14|8|107|17|40|2|2025-01-16||Cabin and engine air filters|2.50|129.00|0.00
+15|9|109|13|38|2|2026-03-19||Spark plugs and coils|1.50|129.00|0.00
+16|9|109|16|42|2|2026-07-07||Battery test and replacement|0.50|129.00|0.00
+17|9|0|0|39|0|2026-04-06||Waiting special-order water pump|0.00|129.00|0.00
+18|10|110|3|39|1|2026-05-19||Timing belt inspection|4.00|129.00|129.00
+19|11|111|18|42|3|2026-07-21||Alignment check after curb strike|2.00|129.00|0.00
+20|12|112|18|37|4|2025-10-27|2025-10-28|Timing belt inspection|4.00|129.00|0.00
+21|13|113|18|38|1|2026-01-09||Fleet van: charging system check|3.00|129.00|129.00
+22|13|113|21|44|4|2026-11-20|2026-11-23|Spark plugs and coils|1.50|129.00|24.95
+23|13|113|16|37|2|2026-03-22||Serpentine belt and tensioner|2.00|129.00|54.00
+24|14|0|3|42|1|2026-11-19||Oil change and multi-point inspection|1.50|129.00|0.00
+25|14|114|0|41|0|2026-01-07||Timing belt inspection|0.00|129.00|14.95
+26|14|114|12|45|3|2025-09-19||Fleet van: charging system check|1.00|129.00|39.95
+27|15|0|21|40|1|2026-03-26||Door lock actuator RR|1.50|129.00|24.95
+28|15|115|23|37|4|2026-05-14|2026-05-17|Cabin and engine air filters|1.00|129.00|14.95
+29|15|115|22|42|4|2026-12-23|2026-12-28|Waiting special-order water pump|0.00|129.00|0.00
+30|16|117|7|37|1|2026-03-18||Power window regulator RF|0.00|129.00|129.00
+31|17|118|0|38|0|2026-05-06||Serpentine belt and tensioner|0.00|129.00|0.00
+32|18|119|0|39|0|2026-10-16||Alignment check after curb strike|0.00|129.00|279.00
+33|18|119|4|43|4|2026-09-03|2026-09-04|Customer request: tire rotation quote|5.50|129.00|0.00
+34|18|119|16|41|3|2025-10-24||Fleet van: charging system check|1.50|129.00|0.00
+35|19|120|0|42|0|2026-04-17||Tire rotation and balance|0.00|129.00|24.95
+36|20|121|25|40|3|2026-05-19||Check engine light diagnose|2.00|129.00|24.95
+37|20|121|5|39|4|2026-03-23|2026-03-25|Alternator noise diagnose|3.00|129.00|24.95
+38|20|121|23|45|3|2025-05-05||Spark plugs and coils|2.50|129.00|279.00
+39|21|122|3|44|1|2026-08-04||Check engine light diagnose|0.00|129.00|54.00
+40|21|122|25|44|4|2026-06-18|2026-06-23|Timing belt inspection|1.50|129.00|54.00
+41|21|122|18|39|1|2026-01-17||Battery test and replacement|1.00|129.00|39.95
+42|22|123|12|37|4|2026-08-18|2026-08-19|Fuel pump pressure test|4.00|129.00|189.00
+43|22|0|12|45|2|2026-09-17||Brake pulsation diagnose and pads|1.00|129.00|0.00
+44|22|123|5|45|4|2026-12-07|2026-12-08|Spark plugs and coils|2.50|129.00|129.00
+45|23|0|0|45|0|2026-03-21||Check engine light diagnose|0.00|129.00|0.00
+46|23|124|23|43|4|2025-09-27|2025-09-28|Radiator hose seepage|2.00|129.00|39.95
+47|24|126|13|44|1|2026-07-27||Rust perforation estimate|3.00|129.00|79.95
+48|24|126|5|44|1|2026-05-10||Fuel pump pressure test|2.00|129.00|0.00
+49|25|127|0|38|0|2026-12-25||Tire rotation and balance|0.00|129.00|0.00
+50|25|127|24|40|1|2026-01-11||Cabin and engine air filters|1.00|129.00|54.00
+51|25|127|24|37|1|2026-11-03||Wheel bearing rumble LF|4.00|129.00|189.00
+52|26|128|11|39|1|2026-07-10||Fleet van: charging system check|1.00|129.00|0.00
+53|27|129|7|40|2|2026-03-15||Starter intermittent no-crank|1.00|129.00|0.00
+54|27|129|1|44|1|2026-12-22||Power window regulator RF|1.50|129.00|79.95
+55|28|130|0|42|0|2025-07-11||Wiper motor replacement|0.00|129.00|279.00
+56|28|130|2|44|3|2026-11-13||EVAP purge solenoid code|5.50|129.00|24.95
+57|29|131|23|37|4|2026-11-13|2026-11-16|Wiper motor replacement|4.00|129.00|14.95
+58|30|132|13|38|3|2026-09-25||Customer request: tire rotation quote|0.00|129.00|54.00
+59|30|132|17|41|3|2026-02-06||Pre-sale detail and safety check|0.00|129.00|14.95
+60|31|133|6|37|4|2026-12-07|2026-12-12|Brake fluid flush DOT4|1.00|129.00|279.00
+61|31|133|12|44|4|2026-09-21|2026-09-24|Headlight aiming and bulb set|5.50|129.00|14.95
+62|32|135|6|37|1|2026-11-20||Tire rotation and balance|1.00|129.00|189.00
+63|32|135|13|40|2|2026-07-19||Timing belt inspection|2.50|129.00|79.95
+64|32|135|12|45|2|2026-01-24||State inspection and oil change|3.00|129.00|14.95
+65|33|0|20|40|2|2026-04-06||EVAP purge solenoid code|1.00|129.00|0.00
+66|33|136|17|37|1|2025-04-02||Wiper motor replacement|2.00|129.00|189.00
+67|33|136|24|45|4|2026-06-17|2026-06-17|Waiting special-order water pump|0.50|129.00|79.95
+68|34|137|11|41|1|2026-05-02||State inspection and oil change|5.50|129.00|0.00
+69|35|138|4|40|4|2026-06-25|2026-06-27|Battery test and replacement|5.50|129.00|0.00
+70|35|138|9|42|4|2026-09-20|2026-09-24|Door lock actuator RR|0.00|129.00|14.95
+71|35|138|0|40|0|2026-02-01||Differential fluid service|0.00|129.00|129.00
+72|36|139|20|40|1|2026-01-05||Battery test and replacement|2.00|129.00|0.00
+73|36|139|26|45|1|2026-08-28||Headlight aiming and bulb set|2.50|129.00|14.95
+74|37|140|0|40|0|2026-06-12||Brake pulsation diagnose and pads|0.00|129.00|39.95
+75|37|140|23|43|4|2026-05-19|2026-05-19|Coolant flush and thermostat|3.00|129.00|129.00
+76|37|140|20|40|1|2026-03-19||Door lock actuator RR|1.50|129.00|279.00
+77|38|141|20|38|4|2026-10-07|2026-10-07|State inspection and oil change|3.00|129.00|0.00
+78|38|141|22|41|3|2026-07-15||Door lock actuator RR|1.00|129.00|24.95
+79|38|141|5|40|1|2026-11-27||Timing belt inspection|3.00|129.00|39.95
+80|39|142|0|41|0|2025-01-26||Alignment check after curb strike|0.00|129.00|14.95
+81|40|143|23|42|4|2026-04-12|2026-04-14|Brake fluid flush DOT4|1.50|129.00|14.95
+82|40|143|13|45|1|2026-11-04||Brake pulsation diagnose and pads|0.00|129.00|54.00
+83|40|143|0|43|0|2026-06-10||Headlight aiming and bulb set|0.00|129.00|0.00
+84|41|145|8|43|4|2026-08-12|2026-08-12|Suspension clunk over bumps|1.00|129.00|279.00
+85|41|144|4|37|3|2026-07-11||Suspension clunk over bumps|4.00|129.00|79.95
+86|42|146|17|43|1|2025-09-12||State inspection and oil change|1.50|129.00|0.00
+87|42|0|23|37|4|2026-08-04|2026-08-07|Brake pulsation diagnose and pads|5.50|129.00|14.95
+88|42|146|2|43|1|2026-08-12||Pre-sale detail and safety check|1.50|129.00|24.95
+89|43|147|0|40|0|2026-05-15||Timing belt inspection|0.00|129.00|0.00
+90|43|147|0|41|0|2026-07-10||Tire rotation and balance|0.00|129.00|0.00
+91|44|148|1|44|1|2026-02-18||Tire rotation and balance|4.00|129.00|79.95
+92|44|148|13|44|1|2026-07-14||Timing belt inspection|1.50|129.00|0.00
+93|45|0|24|44|1|2026-11-10||Wiper motor replacement|0.50|129.00|79.95
+94|45|149|26|42|1|2026-11-26||Serpentine belt and tensioner|2.50|129.00|54.00
+95|45|149|19|42|1|2026-12-13||Cabin and engine air filters|3.00|129.00|79.95
+96|46|150|9|38|4|2026-05-12|2026-05-16|Coolant flush and thermostat|0.50|129.00|279.00
+97|47|151|26|38|2|2026-06-07||Wiper motor replacement|4.00|129.00|14.95
+98|47|151|27|41|4|2025-06-09|2025-06-11|Wheel bearing rumble LF|5.50|129.00|0.00
+99|47|151|8|43|2|2026-06-19||Oil change and multi-point inspection|0.00|129.00|129.00
+100|48|152|27|44|3|2026-03-08||EVAP purge solenoid code|0.50|129.00|39.95
+101|48|152|22|43|4|2026-06-12|2026-06-15|Battery test and replacement|2.00|129.00|279.00
+102|49|154|8|40|4|2026-11-23|2026-11-25|Alternator noise diagnose|1.50|129.00|24.95
+103|49|154|7|37|1|2026-09-01||EVAP purge solenoid code|2.50|129.00|14.95
+104|49|153|11|42|4|2026-02-07|2026-02-09|Alignment check after curb strike|2.00|129.00|279.00
+105|50|155|27|38|4|2026-12-04|2026-12-05|O2 sensor bank 1 replacement|2.00|129.00|14.95
+106|50|155|26|40|3|2025-12-05||Serpentine belt and tensioner|3.00|129.00|54.00
+107|50|155|13|43|2|2026-08-05||Power window regulator RF|1.00|129.00|279.00
+108|51|0|24|43|3|2025-04-25||Differential fluid service|5.50|129.00|54.00
+109|52|158|23|42|4|2026-04-01|2026-04-02|Radiator hose seepage|3.00|129.00|39.95
+110|52|158|13|39|4|2026-09-24|2026-09-28|Oil change and multi-point inspection|4.00|129.00|39.95
+111|53|159|0|44|0|2026-07-19||Oil change and multi-point inspection|0.00|129.00|0.00
+112|54|160|12|40|4|2026-10-04|2026-10-07|Differential fluid service|5.50|129.00|54.00
+113|54|160|2|40|4|2026-04-12|2026-04-14|Alignment check after curb strike|5.50|129.00|14.95
+114|55|161|25|44|4|2026-03-18|2026-03-23|Pre-purchase inspection|1.00|129.00|24.95
+115|55|161|17|45|4|2026-08-11|2026-08-11|Timing belt inspection|0.50|129.00|0.00
+116|56|162|0|39|0|2026-05-01||Brake fluid flush DOT4|0.00|129.00|279.00
+117|56|162|22|39|4|2026-04-26|2026-04-26|Exhaust leak repair|1.00|129.00|79.95
+118|57|163|6|37|3|2026-07-06||Door lock actuator RR|1.00|129.00|54.00
+119|57|163|0|41|0|2026-12-09||Wheel bearing rumble LF|0.00|129.00|0.00
+120|58|164|12|41|3|2026-10-09||Serpentine belt and tensioner|0.00|129.00|54.00
+121|59|166|8|41|4|2026-12-20|2026-12-25|Fleet van: charging system check|4.00|129.00|0.00
+122|59|166|0|42|0|2026-08-11||Alignment check after curb strike|0.00|129.00|129.00
+123|60|167|4|43|2|2026-03-22||Fleet van: charging system check|1.50|129.00|54.00
+124|61|169|20|39|1|2026-03-11||Headlight aiming and bulb set|2.50|129.00|39.95
+125|61|169|0|42|0|2025-02-07||Door lock actuator RR|0.00|129.00|54.00
+126|61|169|0|38|0|2026-08-16||Wiper motor replacement|0.00|129.00|129.00
+127|62|170|21|39|4|2026-07-15|2026-07-16|Exhaust leak repair|5.50|129.00|129.00
+128|63|0|16|40|1|2025-10-13||Radiator hose seepage|0.50|129.00|24.95
+129|64|0|15|44|4|2026-04-21|2026-04-24|Pre-sale detail and safety check|2.00|129.00|39.95
+130|65|174|8|42|4|2026-02-17|2026-02-19|Wheel bearing rumble LF|2.50|129.00|54.00
+131|66|175|5|42|4|2026-11-23|2026-11-28|Radiator hose seepage|0.00|129.00|39.95
+132|67|176|16|37|0|2026-02-18||Radiator hose seepage|0.00|129.00|0.00
+133|68|177|2|38|1|2026-08-17||Fuel pump pressure test|1.50|129.00|39.95
+134|68|177|15|43|4|2026-07-05|2026-07-07|Wheel bearing rumble LF|1.50|129.00|39.95
+135|68|177|27|41|2|2026-09-04||O2 sensor bank 1 replacement|1.50|129.00|24.95
+136|69|178|7|39|2|2026-12-11||Tire rotation and balance|0.00|129.00|129.00
+137|70|179|0|39|0|2026-10-16||Door lock actuator RR|0.00|129.00|14.95
+138|70|179|16|42|3|2026-08-19||Suspension clunk over bumps|5.50|129.00|0.00
+139|70|0|19|41|4|2026-02-12|2026-02-16|EVAP purge solenoid code|0.50|129.00|279.00
+140|71|180|13|40|3|2026-04-27||Cabin and engine air filters|4.00|129.00|279.00
+141|72|181|14|38|1|2026-06-08||Timing belt inspection|5.50|129.00|129.00
+142|72|181|15|39|1|2026-02-28||Differential fluid service|2.50|129.00|0.00
+143|72|181|8|37|2|2026-10-10||Pre-sale detail and safety check|2.00|129.00|79.95
+144|73|183|7|39|2|2026-07-10||Fleet van: charging system check|1.50|129.00|39.95
+145|74|184|0|41|0|2026-03-02||Tire rotation and balance|0.00|129.00|39.95
+146|74|0|19|43|4|2026-05-16|2026-05-21|Rust perforation estimate|4.00|129.00|279.00
+147|74|184|0|44|0|2026-03-15||Differential fluid service|0.00|129.00|0.00
+148|75|186|0|37|0|2026-10-13||Wiper motor replacement|0.00|129.00|54.00
+149|75|185|0|44|0|2025-09-24||Alternator noise diagnose|0.00|129.00|0.00
+150|76|187|5|37|1|2026-12-05||Pre-sale detail and safety check|3.00|129.00|24.95
+151|76|187|17|42|4|2025-09-27|2025-09-27|Differential fluid service|2.00|129.00|24.95
+152|76|187|20|38|4|2026-01-22|2026-01-23|Fleet van: charging system check|4.00|129.00|79.95
+153|77|188|25|42|4|2026-07-14|2026-07-14|Check engine light diagnose|3.00|129.00|79.95
+154|78|0|16|37|2|2026-09-13||Wheel bearing rumble LF|5.50|129.00|0.00
+155|79|190|0|40|0|2026-08-15||Customer request: tire rotation quote|0.00|129.00|0.00
+156|79|190|3|42|1|2026-12-13||Tire rotation and balance|3.00|129.00|24.95
+157|80|191|18|38|3|2026-08-27||Power window regulator RF|0.50|129.00|39.95
+158|81|192|0|38|0|2026-06-03||Brake pulsation diagnose and pads|0.00|129.00|79.95
+159|81|0|2|45|4|2026-10-06|2026-10-10|Spark plugs and coils|0.00|129.00|39.95
+160|81|0|23|43|4|2026-09-25|2026-09-26|Brake fluid flush DOT4|2.00|129.00|39.95
+161|82|0|15|39|4|2026-10-21|2026-10-23|Serpentine belt and tensioner|1.00|129.00|39.95
+162|82|194|24|42|4|2026-11-17|2026-11-17|Pre-purchase inspection|5.50|129.00|189.00
+163|82|0|10|41|3|2026-05-17||Pre-sale detail and safety check|3.00|129.00|79.95
+164|83|195|27|38|3|2026-07-25||Fleet van: charging system check|1.00|129.00|189.00
+165|84|196|25|44|1|2026-07-19||Alignment check after curb strike|3.00|129.00|24.95
+166|84|196|26|38|4|2026-04-27|2026-04-28|Wheel bearing rumble LF|4.00|129.00|39.95
+167|84|196|0|41|0|2026-02-10||Spark plugs and coils|0.00|129.00|0.00
+168|85|197|19|37|4|2025-06-09|2025-06-09|Customer request: tire rotation quote|1.00|129.00|129.00
+169|85|197|2|44|0|2026-05-23||AC recharge and leak test|0.00|129.00|129.00
+170|86|198|24|45|4|2026-05-04|2026-05-05|Alignment check after curb strike|1.50|129.00|54.00
+171|86|198|18|38|3|2026-08-10||Suspension clunk over bumps|1.50|129.00|279.00
+172|86|198|0|41|0|2026-07-11||Differential fluid service|0.00|129.00|14.95
+173|87|199|0|38|0|2025-03-22||Door lock actuator RR|0.00|129.00|14.95
+174|87|200|16|43|1|2026-09-01||Tire rotation and balance|0.50|129.00|129.00
+175|87|200|8|42|4|2026-09-17|2026-09-17|Suspension clunk over bumps|0.00|129.00|54.00
+176|88|201|0|37|0|2026-05-03||Timing belt inspection|0.00|129.00|39.95
+177|89|203|7|45|1|2026-11-05||Alternator noise diagnose|1.00|129.00|189.00
+178|90|204|13|37|4|2026-06-14|2026-06-17|State inspection and oil change|0.00|129.00|24.95
+179|91|205|8|41|1|2026-09-21||AC recharge and leak test|4.00|129.00|24.95
+180|92|206|26|37|4|2026-04-08|2026-04-10|O2 sensor bank 1 replacement|4.00|129.00|79.95
+181|93|208|15|41|4|2026-07-15|2026-07-20|Transmission fluid service|1.00|129.00|24.95
+182|94|210|7|43|3|2025-04-05||Radiator hose seepage|3.00|129.00|79.95
+183|94|210|20|38|0|2026-04-13||Exhaust leak repair|0.00|129.00|0.00
+184|94|210|2|42|1|2026-04-06||Wiper motor replacement|4.00|129.00|39.95
+185|95|211|7|37|3|2026-06-11||AC recharge and leak test|2.50|129.00|14.95
+186|95|211|24|42|4|2026-02-03|2026-02-05|Tire rotation and balance|3.00|129.00|79.95
+187|95|211|19|45|4|2025-03-10|2025-03-15|State inspection and oil change|1.00|129.00|24.95
+188|96|212|21|37|4|2026-10-25|2026-10-28|Pre-purchase inspection|4.00|129.00|14.95
+189|96|212|9|43|4|2026-07-17|2026-07-22|Starter intermittent no-crank|0.50|129.00|189.00
+190|96|212|12|43|1|2026-02-19||Alignment check after curb strike|2.00|129.00|279.00
+191|97|213|4|38|4|2026-11-28|2026-11-28|Rust perforation estimate|2.00|129.00|279.00
+192|97|213|16|40|3|2026-09-15||Headlight aiming and bulb set|4.00|129.00|54.00
+193|98|215|18|41|3|2026-05-07||Tire rotation and balance|0.50|129.00|279.00
+194|98|215|22|37|4|2026-11-06|2026-11-07|Fleet van: charging system check|1.00|129.00|129.00
+195|99|216|8|38|1|2026-10-15||Power window regulator RF|1.50|129.00|279.00
+196|99|216|6|40|4|2026-05-18|2026-05-19|Suspension clunk over bumps|4.00|129.00|129.00
+197|99|216|6|39|4|2026-10-12|2026-10-13|Cabin and engine air filters|2.50|129.00|79.95
+198|100|0|1|37|1|2026-05-25||Spark plugs and coils|4.00|129.00|0.00
+199|101|218|24|39|1|2026-10-22||Brake fluid flush DOT4|4.00|129.00|0.00
+200|102|0|23|41|4|2026-11-18|2026-11-22|AC recharge and leak test|1.50|129.00|129.00
+201|103|0|5|43|3|2026-03-21||Oil change and multi-point inspection|2.00|129.00|189.00
+202|103|0|22|37|1|2026-04-12||Power window regulator RF|3.00|129.00|54.00
+203|103|221|23|44|1|2026-08-16||Radiator hose seepage|0.00|129.00|39.95
+204|104|222|26|41|2|2025-07-04||AC recharge and leak test|1.50|129.00|0.00
+205|105|0|9|41|1|2026-05-09||AC recharge and leak test|2.50|129.00|279.00
+206|106|224|3|44|1|2025-08-16||Brake fluid flush DOT4|4.00|129.00|189.00
+207|106|224|2|40|1|2026-11-10||Pre-sale detail and safety check|3.00|129.00|14.95
+208|106|224|16|41|1|2026-08-07||Check engine light diagnose|2.50|129.00|129.00
+209|107|226|3|45|1|2026-12-18||Cabin and engine air filters|1.50|129.00|279.00
+210|107|226|23|45|3|2026-03-15||Differential fluid service|3.00|129.00|79.95
+211|107|225|13|40|4|2026-08-08|2026-08-09|Coolant flush and thermostat|1.50|129.00|129.00
+212|108|227|7|38|2|2026-08-07||Power window regulator RF|0.00|129.00|0.00
+213|109|0|9|39|1|2026-07-04||Oil change and multi-point inspection|4.00|129.00|189.00
+214|109|0|18|38|1|2026-11-25||Fleet van: charging system check|0.00|129.00|79.95
+215|110|0|4|39|4|2026-03-02|2026-03-03|EVAP purge solenoid code|1.00|129.00|189.00
+216|110|229|16|44|1|2026-09-18||Waiting special-order water pump|2.50|129.00|54.00
+217|111|230|27|44|3|2026-12-19||Oil change and multi-point inspection|2.00|129.00|54.00
+218|111|230|0|43|0|2026-09-11||Alternator noise diagnose|0.00|129.00|14.95
+219|111|230|14|45|3|2026-01-18||Oil change and multi-point inspection|1.50|129.00|14.95
+220|112|0|21|44|1|2025-11-09||Wheel bearing rumble LF|0.00|129.00|279.00
+221|112|231|15|41|1|2026-04-17||Tire rotation and balance|0.00|129.00|54.00
+222|112|231|18|41|3|2026-05-21||Brake pulsation diagnose and pads|2.00|129.00|129.00
+223|113|232|27|42|1|2026-01-14||Oil change and multi-point inspection|2.50|129.00|279.00
+224|114|233|3|40|3|2026-09-08||Brake pulsation diagnose and pads|1.50|129.00|14.95
+225|115|234|26|43|3|2026-06-20||Rust perforation estimate|2.50|129.00|54.00
+226|115|234|26|38|4|2026-10-21|2026-10-24|Timing belt inspection|1.00|129.00|39.95
+227|115|234|26|39|1|2026-07-26||Wheel bearing rumble LF|0.00|129.00|54.00
+228|116|235|0|38|0|2026-11-03||Suspension clunk over bumps|0.00|129.00|39.95
+229|116|0|8|45|4|2026-01-01|2026-01-06|Door lock actuator RR|2.50|129.00|14.95
+230|116|235|9|43|3|2026-09-07||Spark plugs and coils|1.00|129.00|279.00
+231|117|236|21|38|1|2026-09-27||EVAP purge solenoid code|2.00|129.00|24.95
+232|117|0|3|45|4|2026-08-02|2026-08-05|Starter intermittent no-crank|1.50|129.00|129.00
+233|117|236|0|43|0|2025-05-23||Waiting special-order water pump|0.00|129.00|189.00
+234|118|237|6|37|4|2026-04-15|2026-04-20|Brake fluid flush DOT4|4.00|129.00|24.95
+235|119|238|14|44|4|2026-09-12|2026-09-13|Alternator noise diagnose|4.00|129.00|279.00
+236|119|238|14|43|2|2026-04-19||Differential fluid service|1.50|129.00|0.00
+237|119|0|2|37|1|2026-10-19||Oil change and multi-point inspection|3.00|129.00|79.95
+238|120|0|23|43|4|2026-05-13|2026-05-16|Fleet van: charging system check|1.50|129.00|189.00
+239|120|240|26|39|3|2026-01-05||Fleet van: charging system check|5.50|129.00|54.00
+240|121|241|11|40|1|2026-09-24||Power window regulator RF|1.00|129.00|14.95
+241|121|241|0|41|0|2025-01-22||Pre-purchase inspection|0.00|129.00|0.00
+242|121|241|17|41|3|2026-12-14||Transmission fluid service|0.50|129.00|39.95
+243|122|242|23|40|1|2026-05-01||Fleet van: charging system check|1.50|129.00|54.00
+244|123|243|2|45|4|2026-02-02|2026-02-04|Radiator hose seepage|2.50|129.00|39.95
+245|124|245|2|40|1|2026-11-26||Door lock actuator RR|2.50|129.00|189.00
+246|124|245|7|45|3|2026-06-26||Exhaust leak repair|1.50|129.00|189.00
+247|124|0|20|43|1|2026-03-10||Door lock actuator RR|1.50|129.00|39.95
+248|125|246|23|43|1|2026-10-26||Check engine light diagnose|2.00|129.00|39.95
+249|126|247|6|44|1|2026-12-03||Check engine light diagnose|1.00|129.00|54.00
+250|126|247|10|42|4|2026-05-05|2026-05-06|Check engine light diagnose|5.50|129.00|39.95
+251|127|248|24|41|3|2026-10-12||Alternator noise diagnose|1.00|129.00|79.95
+252|128|250|2|37|0|2025-02-15||Differential fluid service|0.00|129.00|0.00
+253|128|250|2|41|2|2025-01-21||EVAP purge solenoid code|0.00|129.00|79.95
+254|129|251|0|45|0|2026-03-24||Coolant flush and thermostat|0.00|129.00|0.00
+255|130|252|6|43|4|2026-06-09|2026-06-14|Differential fluid service|4.00|129.00|0.00
+256|130|0|4|38|4|2026-11-04|2026-11-06|O2 sensor bank 1 replacement|1.00|129.00|24.95
+257|130|252|17|45|4|2026-02-04|2026-02-08|Brake pulsation diagnose and pads|0.50|129.00|24.95
+258|131|253|1|41|1|2026-06-13||Radiator hose seepage|2.00|129.00|54.00
+259|132|255|14|42|1|2026-06-12||Wiper motor replacement|1.50|129.00|14.95
+260|132|0|16|37|1|2025-08-22||Check engine light diagnose|1.00|129.00|14.95
+261|132|255|15|37|1|2026-03-15||Door lock actuator RR|1.00|129.00|79.95
+262|133|256|25|42|4|2025-05-03|2025-05-07|Check engine light diagnose|5.50|129.00|39.95
+263|134|257|0|45|0|2025-02-21||Spark plugs and coils|0.00|129.00|39.95
+264|134|257|25|42|0|2026-04-03||Brake pulsation diagnose and pads|0.00|129.00|0.00
+265|134|257|23|42|1|2026-05-26||Cabin and engine air filters|0.00|129.00|79.95
+266|135|0|16|42|4|2026-02-20|2026-02-23|Timing belt inspection|2.50|129.00|24.95
+267|136|259|1|39|2|2026-07-22||Headlight aiming and bulb set|4.00|129.00|79.95
+268|136|259|5|40|2|2026-09-25||Wheel bearing rumble LF|1.50|129.00|0.00
+269|136|259|0|43|0|2026-01-26||Tire rotation and balance|0.00|129.00|39.95
+270|137|260|10|38|1|2026-04-05||Radiator hose seepage|5.50|129.00|129.00
+271|137|260|10|37|4|2026-09-28|2026-09-28|Waiting special-order water pump|2.50|129.00|189.00
+272|137|260|11|44|3|2026-09-25||Headlight aiming and bulb set|0.50|129.00|24.95
+273|138|261|23|40|3|2026-04-03||Door lock actuator RR|3.00|129.00|189.00
+274|138|261|13|42|2|2026-06-07||Rust perforation estimate|0.50|129.00|189.00
+275|138|261|5|40|1|2026-08-03||AC recharge and leak test|3.00|129.00|14.95
+276|139|0|2|41|3|2026-07-23||Wheel bearing rumble LF|0.00|129.00|0.00
+277|140|264|22|41|4|2026-06-11|2026-06-16|Starter intermittent no-crank|1.50|129.00|24.95
+278|140|0|25|44|0|2026-01-14||Serpentine belt and tensioner|0.00|129.00|24.95
+279|140|263|12|44|1|2025-05-01||EVAP purge solenoid code|1.50|129.00|54.00
+280|141|265|10|42|3|2025-02-22||Transmission fluid service|4.00|129.00|0.00
+281|141|265|22|39|1|2026-09-10||Serpentine belt and tensioner|2.00|129.00|129.00
+282|142|267|20|37|1|2026-01-17||Radiator hose seepage|2.50|129.00|39.95
+283|142|0|26|42|1|2026-01-10||Differential fluid service|3.00|129.00|39.95
+284|142|266|20|42|3|2025-08-24||Cabin and engine air filters|5.50|129.00|54.00
+285|143|0|14|42|1|2026-04-08||Pre-sale detail and safety check|0.00|129.00|39.95
+286|143|268|19|43|1|2026-04-06||Spark plugs and coils|0.50|129.00|0.00
+287|144|270|7|41|4|2026-04-03|2026-04-05|Timing belt inspection|1.00|129.00|79.95
+288|144|270|27|40|4|2026-04-20|2026-04-21|O2 sensor bank 1 replacement|3.00|129.00|129.00
+289|145|271|27|45|1|2026-08-07||Coolant flush and thermostat|0.50|129.00|129.00
+290|145|271|25|43|1|2026-03-17||Power window regulator RF|5.50|129.00|24.95
+291|146|272|25|44|1|2026-02-24||AC recharge and leak test|4.00|129.00|54.00
+292|146|272|0|45|0|2026-09-05||Exhaust leak repair|0.00|129.00|0.00
+293|146|272|6|43|4|2026-05-27|2026-05-28|Customer request: tire rotation quote|5.50|129.00|129.00
+294|147|273|11|39|4|2026-07-24|2026-07-24|Rust perforation estimate|1.50|129.00|79.95
+295|147|0|3|42|4|2026-04-12|2026-04-15|Alignment check after curb strike|1.00|129.00|39.95
+296|148|274|7|40|1|2026-04-10||Serpentine belt and tensioner|4.00|129.00|39.95
+297|148|274|1|38|1|2026-11-15||Wiper motor replacement|0.00|129.00|189.00
+298|149|0|0|39|0|2026-08-21||Pre-purchase inspection|0.00|129.00|0.00
+299|149|275|26|41|1|2026-01-01||Coolant flush and thermostat|0.00|129.00|279.00
+300|150|0|22|38|1|2026-12-14||Spark plugs and coils|2.50|129.00|14.95
+301|151|278|0|39|0|2026-07-14||Transmission fluid service|0.00|129.00|54.00
+302|152|279|7|37|1|2025-06-20||State inspection and oil change|0.00|129.00|14.95
+303|153|280|13|41|2|2025-04-02||Headlight aiming and bulb set|0.00|129.00|279.00
+304|153|280|1|39|4|2026-03-27|2026-03-28|Spark plugs and coils|3.00|129.00|79.95
+305|154|281|1|44|4|2026-08-28|2026-08-28|Timing belt inspection|2.50|129.00|279.00
+306|154|281|16|37|4|2026-11-20|2026-11-20|Check engine light diagnose|0.50|129.00|279.00
+307|154|281|17|38|4|2025-06-27|2025-06-27|Pre-sale detail and safety check|5.50|129.00|54.00
+308|155|282|0|43|0|2026-12-08||Radiator hose seepage|0.00|129.00|24.95
+309|155|282|21|45|4|2026-03-21|2026-03-25|Brake fluid flush DOT4|1.50|129.00|39.95
+310|156|283|17|38|4|2026-06-25|2026-06-25|Power window regulator RF|0.00|129.00|129.00
+311|156|283|23|42|1|2026-10-14||Headlight aiming and bulb set|2.00|129.00|129.00
+312|157|284|18|42|1|2026-02-09||Timing belt inspection|2.50|129.00|14.95
+313|158|285|21|43|4|2026-01-25|2026-01-26|State inspection and oil change|4.00|129.00|79.95
+314|159|0|10|41|1|2026-09-18||Alignment check after curb strike|5.50|129.00|189.00
+315|160|287|24|38|3|2025-09-20||AC recharge and leak test|0.50|129.00|129.00
+316|161|288|12|41|2|2026-06-21||Fleet van: charging system check|5.50|129.00|189.00
+317|162|289|15|43|4|2026-09-14|2026-09-17|Exhaust leak repair|2.50|129.00|189.00
+318|162|289|24|42|4|2025-04-02|2025-04-05|Exhaust leak repair|3.00|129.00|54.00
+319|162|289|0|37|0|2026-06-19||Brake pulsation diagnose and pads|0.00|129.00|0.00
+320|163|0|21|38|0|2026-03-06||Door lock actuator RR|0.00|129.00|0.00
+321|163|290|8|38|4|2026-05-06|2026-05-06|Starter intermittent no-crank|1.00|129.00|79.95
+322|163|290|1|40|4|2026-07-20|2026-07-22|O2 sensor bank 1 replacement|0.00|129.00|39.95
+323|164|291|0|44|0|2025-05-10||Wiper motor replacement|0.00|129.00|54.00
+324|165|0|16|44|1|2026-04-10||Customer request: tire rotation quote|4.00|129.00|14.95
+325|165|292|11|38|3|2026-05-19||Serpentine belt and tensioner|2.00|129.00|14.95
+326|165|292|24|41|4|2026-11-07|2026-11-12|Pre-sale detail and safety check|2.50|129.00|0.00
+327|166|293|20|40|4|2025-08-05|2025-08-05|Wheel bearing rumble LF|5.50|129.00|14.95
+328|167|0|3|42|1|2026-05-02||Coolant flush and thermostat|2.00|129.00|24.95
+329|167|294|0|45|0|2026-07-23||State inspection and oil change|0.00|129.00|279.00
+330|168|295|21|40|4|2026-05-09|2026-05-12|Alignment check after curb strike|0.00|129.00|79.95
+331|168|295|26|38|2|2026-08-01||Cabin and engine air filters|0.50|129.00|0.00
+332|169|296|17|38|4|2026-10-04|2026-10-09|Waiting special-order water pump|0.50|129.00|189.00
+333|169|296|9|38|1|2026-12-11||Customer request: tire rotation quote|2.00|129.00|39.95
+334|169|296|22|44|1|2025-05-24||Exhaust leak repair|1.50|129.00|0.00
+335|170|297|0|37|0|2026-11-22||Oil change and multi-point inspection|0.00|129.00|0.00
+336|170|0|16|44|4|2026-10-15|2026-10-20|Differential fluid service|3.00|129.00|129.00
+337|171|0|22|37|4|2026-07-22|2026-07-24|Cabin and engine air filters|2.50|129.00|54.00
+338|171|298|24|44|1|2026-02-27||EVAP purge solenoid code|0.50|129.00|0.00
+339|171|298|5|38|4|2025-10-25|2025-10-27|Check engine light diagnose|1.00|129.00|189.00
+340|172|299|2|37|1|2026-12-18||Transmission fluid service|5.50|129.00|24.95
+341|173|300|21|38|1|2026-10-22||Pre-sale detail and safety check|2.00|129.00|189.00
+342|173|300|0|44|0|2025-09-11||Serpentine belt and tensioner|0.00|129.00|0.00
+343|174|0|6|40|4|2026-11-05|2026-11-07|Power window regulator RF|2.50|129.00|54.00
+344|175|302|0|45|0|2026-02-14||Wheel bearing rumble LF|0.00|129.00|54.00
+345|175|302|21|45|3|2026-06-07||Customer request: tire rotation quote|3.00|129.00|189.00
+346|176|303|5|40|3|2026-10-07||Fleet van: charging system check|1.50|129.00|279.00
+347|177|305|0|42|0|2026-10-25||Suspension clunk over bumps|0.00|129.00|0.00
+348|177|305|20|37|1|2025-12-27||Pre-sale detail and safety check|1.00|129.00|39.95
+349|177|305|16|45|3|2026-08-16||Headlight aiming and bulb set|1.50|129.00|39.95
+350|178|306|19|38|1|2026-09-08||Pre-sale detail and safety check|0.50|129.00|129.00
+351|178|306|0|37|0|2025-03-02||Oil change and multi-point inspection|0.00|129.00|0.00
+352|179|307|14|45|2|2025-07-28||Fuel pump pressure test|4.00|129.00|0.00
+353|179|307|19|37|1|2026-04-25||Suspension clunk over bumps|0.50|129.00|279.00
+354|179|307|26|41|1|2026-09-25||State inspection and oil change|5.50|129.00|129.00
+355|180|308|7|38|1|2026-10-27||Suspension clunk over bumps|4.00|129.00|14.95
+356|180|308|0|44|0|2026-10-23||Tire rotation and balance|0.00|129.00|0.00
+357|180|308|7|44|3|2026-04-05||Alignment check after curb strike|4.00|129.00|39.95
+358|181|309|26|43|1|2025-03-04||Exhaust leak repair|2.00|129.00|54.00
+359|181|309|6|40|4|2026-12-12|2026-12-17|Differential fluid service|1.00|129.00|279.00
+360|181|309|0|41|0|2026-12-21||Check engine light diagnose|0.00|129.00|0.00
+361|182|311|24|42|1|2026-05-06||Brake fluid flush DOT4|2.00|129.00|54.00
+362|182|310|18|42|3|2026-01-10||Check engine light diagnose|0.00|129.00|14.95
+363|183|312|16|41|2|2026-04-21||Cabin and engine air filters|1.00|129.00|24.95
+364|183|312|6|42|4|2026-04-16|2026-04-19|Check engine light diagnose|2.50|129.00|0.00
+365|183|312|19|37|4|2026-02-25|2026-02-26|Power window regulator RF|1.00|129.00|54.00
+366|184|313|6|39|4|2025-09-18|2025-09-19|AC recharge and leak test|2.00|129.00|79.95
+367|184|313|7|45|1|2026-01-18||Oil change and multi-point inspection|3.00|129.00|279.00
+368|185|314|17|38|4|2026-10-28|2026-10-28|Brake fluid flush DOT4|2.00|129.00|0.00
+369|186|0|3|44|1|2026-01-02||Pre-purchase inspection|4.00|129.00|129.00
+370|187|316|13|45|4|2026-02-24|2026-02-26|Brake pulsation diagnose and pads|1.00|129.00|54.00
+371|188|318|4|42|1|2026-04-22||Fuel pump pressure test|2.00|129.00|279.00
+372|188|317|0|39|0|2025-10-04||Transmission fluid service|0.00|129.00|189.00
+373|188|318|16|43|4|2026-06-13|2026-06-13|AC recharge and leak test|2.00|129.00|54.00
+374|189|319|0|40|0|2026-02-28||Wiper motor replacement|0.00|129.00|0.00
+375|189|320|8|43|0|2026-07-25||Power window regulator RF|0.00|129.00|79.95
+376|190|321|7|37|1|2026-05-03||Rust perforation estimate|1.00|129.00|79.95
+377|190|322|2|38|1|2026-07-25||Customer request: tire rotation quote|5.50|129.00|24.95
+378|190|322|24|44|4|2026-03-20|2026-03-25|State inspection and oil change|0.50|129.00|79.95
+379|191|323|7|44|1|2026-12-23||Brake pulsation diagnose and pads|1.00|129.00|129.00
+380|192|325|15|38|1|2026-04-05||Brake fluid flush DOT4|4.00|129.00|14.95
+381|192|325|7|43|1|2026-10-09||Fleet van: charging system check|1.00|129.00|39.95
+382|192|325|21|43|2|2026-09-27||Brake fluid flush DOT4|0.50|129.00|129.00
+383|193|326|17|44|1|2026-07-08||Alignment check after curb strike|2.00|129.00|14.95
+384|193|326|21|40|3|2026-01-18||EVAP purge solenoid code|2.00|129.00|189.00
+385|194|327|4|45|3|2026-10-22||Cabin and engine air filters|0.50|129.00|79.95
+386|194|327|0|39|0|2026-11-20||Pre-sale detail and safety check|0.00|129.00|0.00
+387|195|328|26|42|4|2026-08-26|2026-08-26|Pre-purchase inspection|2.50|129.00|24.95
+388|195|328|20|43|3|2025-06-18||Exhaust leak repair|0.00|129.00|279.00
+389|195|328|25|42|4|2026-09-13|2026-09-17|Fuel pump pressure test|1.00|129.00|79.95
+390|196|329|6|40|1|2026-03-21||Check engine light diagnose|2.00|129.00|54.00
+391|196|329|12|45|1|2026-04-24||Differential fluid service|4.00|129.00|39.95
+392|196|329|15|45|3|2026-08-04||Coolant flush and thermostat|5.50|129.00|39.95
+393|197|330|0|42|0|2026-11-09||Pre-sale detail and safety check|0.00|129.00|189.00
+394|198|331|2|43|4|2026-10-25|2026-10-26|Radiator hose seepage|0.50|129.00|279.00
+395|198|331|1|40|4|2026-01-18|2026-01-22|Rust perforation estimate|4.00|129.00|279.00
+396|199|332|25|40|4|2026-02-03|2026-02-06|Waiting special-order water pump|0.00|129.00|39.95
+397|199|332|1|43|1|2026-05-16||Rust perforation estimate|5.50|129.00|279.00
+398|199|332|20|38|1|2026-12-03||Differential fluid service|1.00|129.00|279.00
+399|200|333|11|44|1|2026-08-08||Check engine light diagnose|2.00|129.00|24.95
+400|200|333|2|37|4|2025-02-06|2025-02-07|Cabin and engine air filters|0.50|129.00|279.00
+401|201|335|22|37|2|2026-09-12||Spark plugs and coils|2.50|129.00|279.00
+402|201|0|24|41|2|2026-08-24||Alignment check after curb strike|5.50|129.00|129.00
+403|202|336|8|40|3|2026-01-09||Power window regulator RF|4.00|129.00|279.00
+404|202|0|18|37|1|2026-01-12||Tire rotation and balance|5.50|129.00|279.00
+405|202|336|21|39|3|2025-06-12||Fuel pump pressure test|1.00|129.00|279.00
+406|203|0|14|38|1|2026-08-14||Starter intermittent no-crank|5.50|129.00|189.00
+407|204|339|25|44|1|2026-10-27||Wheel bearing rumble LF|0.00|129.00|189.00
+408|204|339|13|41|2|2026-10-11||Waiting special-order water pump|5.50|129.00|0.00
+409|205|340|16|38|1|2026-06-11||Timing belt inspection|0.50|129.00|14.95
+410|205|340|20|44|2|2026-02-05||Check engine light diagnose|4.00|129.00|129.00
+411|206|342|4|41|4|2026-11-06|2026-11-11|Oil change and multi-point inspection|2.50|129.00|14.95
+412|206|342|17|40|1|2026-08-10||AC recharge and leak test|5.50|129.00|14.95
+413|206|342|3|45|0|2025-02-10||Fleet van: charging system check|0.00|129.00|0.00
+414|207|343|0|39|0|2026-04-09||Rust perforation estimate|0.00|129.00|39.95
+415|208|344|19|40|1|2025-09-19||Headlight aiming and bulb set|0.00|129.00|189.00
+416|209|345|4|45|1|2026-05-04||Door lock actuator RR|3.00|129.00|0.00
+417|209|345|10|45|4|2026-09-13|2026-09-17|Battery test and replacement|1.50|129.00|79.95
+418|210|0|6|45|3|2026-10-10||State inspection and oil change|5.50|129.00|129.00
+419|210|0|19|39|4|2026-03-17|2026-03-18|Timing belt inspection|0.00|129.00|279.00
+420|210|346|16|45|4|2025-03-16|2025-03-16|Waiting special-order water pump|1.00|129.00|14.95
+421|211|347|0|43|0|2026-11-28||Timing belt inspection|0.00|129.00|189.00
+422|211|347|1|44|3|2026-07-13||Battery test and replacement|0.50|129.00|14.95
+423|212|0|6|45|1|2026-04-01||Pre-purchase inspection|2.00|129.00|279.00
+424|213|350|12|38|4|2026-01-13|2026-01-13|Tire rotation and balance|5.50|129.00|14.95
+425|213|350|19|40|1|2026-06-28||Cabin and engine air filters|2.00|129.00|54.00
+426|214|351|10|44|4|2026-07-23|2026-07-27|Door lock actuator RR|0.00|129.00|24.95
+427|215|352|17|45|3|2026-10-19||Alignment check after curb strike|2.00|129.00|79.95
+428|215|352|5|41|4|2025-08-06|2025-08-08|Fleet van: charging system check|1.00|129.00|24.95
+429|215|352|0|45|0|2026-12-21||Serpentine belt and tensioner|0.00|129.00|0.00
+430|216|353|22|41|4|2025-11-17|2025-11-20|Customer request: tire rotation quote|0.50|129.00|79.95
+431|216|0|20|39|4|2026-11-15|2026-11-16|Exhaust leak repair|1.50|129.00|39.95
+432|217|0|20|39|4|2025-07-04|2025-07-08|Oil change and multi-point inspection|1.00|129.00|0.00
+433|217|354|3|44|3|2026-06-21||Door lock actuator RR|1.00|129.00|129.00
+434|217|354|10|38|3|2026-05-16||Rust perforation estimate|2.00|129.00|24.95
+435|218|355|24|45|4|2026-10-13|2026-10-17|Cabin and engine air filters|1.50|129.00|24.95
+436|218|355|0|40|0|2026-06-17||Timing belt inspection|0.00|129.00|279.00
+437|219|0|0|42|0|2025-07-16||Pre-sale detail and safety check|0.00|129.00|279.00
+438|220|357|14|39|1|2026-07-21||Tire rotation and balance|2.00|129.00|24.95
+439|220|357|0|42|0|2026-03-17||Radiator hose seepage|0.00|129.00|54.00
+440|220|357|5|43|4|2026-02-19|2026-02-21|Oil change and multi-point inspection|0.00|129.00|14.95
+441|221|358|22|40|1|2026-12-08||Wheel bearing rumble LF|2.50|129.00|24.95
+442|221|358|18|41|3|2026-09-20||AC recharge and leak test|2.50|129.00|54.00
+443|222|359|25|42|2|2026-10-18||Radiator hose seepage|0.00|129.00|0.00
+444|222|360|19|37|4|2026-08-10|2026-08-15|Serpentine belt and tensioner|0.50|129.00|54.00
+445|223|0|9|39|3|2026-09-02||Brake fluid flush DOT4|2.50|129.00|79.95
+446|223|0|10|44|4|2026-08-15|2026-08-15|Differential fluid service|3.00|129.00|189.00
+447|224|363|24|37|3|2026-09-16||Brake fluid flush DOT4|0.50|129.00|39.95
+448|224|363|12|43|2|2026-07-22||EVAP purge solenoid code|0.00|129.00|279.00
+449|225|364|18|37|1|2025-04-25||Headlight aiming and bulb set|1.50|129.00|14.95
+450|225|364|2|39|4|2026-06-23|2026-06-27|AC recharge and leak test|5.50|129.00|0.00
+451|226|365|23|44|1|2026-03-12||Check engine light diagnose|1.50|129.00|79.95
+452|226|365|10|39|2|2026-03-09||Oil change and multi-point inspection|0.00|129.00|0.00
+453|227|367|23|38|2|2026-02-24||Wiper motor replacement|0.50|129.00|189.00
+454|228|369|0|38|0|2026-09-09||Wheel bearing rumble LF|0.00|129.00|189.00
+455|228|369|0|45|0|2025-01-25||Differential fluid service|0.00|129.00|24.95
+456|229|370|19|43|3|2026-10-13||Door lock actuator RR|2.00|129.00|79.95
+457|229|371|7|37|2|2026-04-13||Suspension clunk over bumps|2.00|129.00|0.00
+458|229|370|1|39|1|2025-05-09||Customer request: tire rotation quote|0.00|129.00|0.00
+459|230|372|2|40|1|2026-11-16||Coolant flush and thermostat|2.50|129.00|279.00
+460|231|373|14|41|3|2026-03-09||Check engine light diagnose|5.50|129.00|279.00
+461|231|373|5|44|3|2026-04-12||Differential fluid service|1.00|129.00|129.00
+462|231|0|0|42|0|2025-01-24||Wiper motor replacement|0.00|129.00|279.00
+463|232|375|17|45|4|2026-01-06|2026-01-11|Wheel bearing rumble LF|1.50|129.00|129.00
+464|233|376|7|43|4|2026-10-24|2026-10-25|State inspection and oil change|4.00|129.00|39.95
+465|233|376|16|41|1|2026-07-03||Pre-purchase inspection|2.50|129.00|14.95
+466|233|376|21|40|0|2026-12-28||State inspection and oil change|0.00|129.00|54.00
+467|234|377|4|38|1|2026-02-07||Oil change and multi-point inspection|3.00|129.00|14.95
+468|235|0|19|41|4|2025-05-19|2025-05-23|Customer request: tire rotation quote|2.00|129.00|279.00
+469|236|379|25|38|4|2026-08-08|2026-08-08|Suspension clunk over bumps|1.00|129.00|39.95
+470|236|379|8|44|4|2025-04-20|2025-04-21|Differential fluid service|1.00|129.00|24.95
+471|237|380|18|40|2|2026-06-02||O2 sensor bank 1 replacement|0.00|129.00|39.95
+472|237|380|19|43|4|2026-02-27|2026-02-28|Rust perforation estimate|0.50|129.00|14.95
+473|238|381|2|37|3|2026-07-08||Brake pulsation diagnose and pads|3.00|129.00|189.00
+474|238|0|1|39|1|2026-10-04||Battery test and replacement|2.50|129.00|129.00
+475|239|382|2|44|3|2026-06-25||Coolant flush and thermostat|4.00|129.00|24.95
+476|240|383|11|42|4|2026-05-23|2026-05-27|Rust perforation estimate|0.50|129.00|279.00
+477|241|384|14|41|4|2026-07-08|2026-07-09|Wiper motor replacement|4.00|129.00|279.00
+478|241|384|0|38|0|2026-10-17||Starter intermittent no-crank|0.00|129.00|0.00
+479|242|385|21|45|1|2026-04-15||AC recharge and leak test|1.00|129.00|54.00
+480|242|0|0|37|0|2026-09-06||Power window regulator RF|0.00|129.00|24.95
+481|243|386|11|42|1|2026-06-18||Alternator noise diagnose|1.50|129.00|0.00
+482|244|387|1|45|3|2026-03-10||Wiper motor replacement|2.50|129.00|0.00
+483|244|387|16|43|4|2026-09-13|2026-09-14|Wheel bearing rumble LF|1.50|129.00|189.00
+484|244|387|2|44|2|2026-05-26||Timing belt inspection|1.00|129.00|79.95
+485|245|388|20|42|3|2026-09-09||State inspection and oil change|1.50|129.00|79.95
+486|245|388|0|45|0|2025-06-20||EVAP purge solenoid code|0.00|129.00|0.00
+487|245|388|16|45|4|2026-04-07|2026-04-08|Serpentine belt and tensioner|2.50|129.00|79.95
+488|246|389|0|45|0|2026-07-07||State inspection and oil change|0.00|129.00|0.00
+489|247|390|11|41|2|2026-08-14||Door lock actuator RR|2.50|129.00|79.95
+490|247|390|3|38|2|2026-07-22||Transmission fluid service|2.00|129.00|14.95
+491|247|390|27|44|2|2026-10-20||O2 sensor bank 1 replacement|2.00|129.00|0.00
+492|248|391|26|45|3|2026-05-28||Timing belt inspection|2.00|129.00|279.00
+493|248|391|14|37|4|2026-07-21|2026-07-26|Serpentine belt and tensioner|2.00|129.00|39.95
+494|248|391|1|39|2|2026-10-17||Exhaust leak repair|1.50|129.00|0.00
+495|249|392|12|40|1|2026-05-14||Oil change and multi-point inspection|0.00|129.00|14.95
+496|250|394|19|37|4|2026-10-18|2026-10-23|Alignment check after curb strike|3.00|129.00|24.95
+497|250|393|4|44|1|2026-09-02||O2 sensor bank 1 replacement|5.50|129.00|54.00
+498|251|395|8|42|3|2026-03-02||Alternator noise diagnose|5.50|129.00|129.00
+499|251|395|22|42|4|2026-11-22|2026-11-23|Wiper motor replacement|1.50|129.00|39.95
+500|251|0|8|39|4|2026-01-09|2026-01-12|Pre-sale detail and safety check|0.50|129.00|279.00
+501|252|396|0|45|0|2026-03-26||Cabin and engine air filters|0.00|129.00|14.95
+502|252|396|20|45|4|2026-01-14|2026-01-14|Fleet van: charging system check|0.00|129.00|129.00
+503|253|397|0|41|0|2026-05-15||Alternator noise diagnose|0.00|129.00|279.00
+504|254|398|25|44|3|2026-08-26||Oil change and multi-point inspection|1.00|129.00|129.00
+505|254|398|1|39|3|2026-08-27||Cabin and engine air filters|2.00|129.00|129.00
+506|255|399|26|41|4|2026-10-04|2026-10-09|Headlight aiming and bulb set|1.00|129.00|79.95
+507|255|399|6|40|3|2026-10-04||Suspension clunk over bumps|0.50|129.00|129.00
+508|255|399|22|42|1|2026-06-27||Suspension clunk over bumps|4.00|129.00|189.00
+509|256|401|21|41|1|2026-10-01||State inspection and oil change|5.50|129.00|24.95
+510|256|401|22|45|4|2026-11-17|2026-11-22|Door lock actuator RR|0.50|129.00|39.95
+511|256|401|24|43|2|2026-06-06||Tire rotation and balance|3.00|129.00|0.00
+512|257|402|23|44|4|2026-01-14|2026-01-15|Pre-sale detail and safety check|1.50|129.00|0.00
+513|258|403|15|37|1|2025-03-09||Serpentine belt and tensioner|5.50|129.00|0.00
+514|259|404|18|39|4|2026-06-21|2026-06-24|Battery test and replacement|0.50|129.00|79.95
+515|259|404|13|41|1|2026-09-21||Radiator hose seepage|5.50|129.00|0.00
+516|259|404|0|41|0|2026-10-28||Serpentine belt and tensioner|0.00|129.00|54.00
+517|260|405|3|42|2|2026-03-16||Brake pulsation diagnose and pads|2.00|129.00|279.00
+518|260|405|20|38|1|2025-03-09||Waiting special-order water pump|2.00|129.00|54.00
+519|260|405|13|39|2|2026-11-15||Serpentine belt and tensioner|0.50|129.00|0.00
+520|261|406|6|40|4|2026-04-26|2026-04-28|Rust perforation estimate|0.00|129.00|79.95
+521|262|407|0|43|0|2026-11-19||Pre-purchase inspection|0.00|129.00|54.00
+522|262|0|25|45|2|2026-12-05||Wiper motor replacement|2.50|129.00|0.00
+523|263|410|0|41|0|2026-12-08||Exhaust leak repair|0.00|129.00|0.00
+524|264|411|9|44|1|2026-01-13||EVAP purge solenoid code|2.50|129.00|39.95
+525|265|0|23|37|1|2026-01-07||Timing belt inspection|0.00|129.00|189.00
+526|265|0|15|45|3|2026-11-14||Tire rotation and balance|3.00|129.00|14.95
+527|265|412|12|39|1|2025-11-25||Brake pulsation diagnose and pads|0.00|129.00|39.95
+528|266|413|3|44|0|2026-02-08||Fuel pump pressure test|0.00|129.00|39.95
+529|267|0|21|43|3|2025-02-12||Battery test and replacement|0.50|129.00|189.00
+530|268|0|16|38|2|2026-09-18||Differential fluid service|2.50|129.00|0.00
+531|269|418|12|45|4|2026-03-13|2026-03-16|Oil change and multi-point inspection|0.00|129.00|39.95
+532|269|417|27|37|2|2025-09-07||Fuel pump pressure test|4.00|129.00|39.95
+533|270|419|14|39|1|2026-05-20||Customer request: tire rotation quote|2.00|129.00|189.00
+534|270|419|25|41|3|2026-07-23||Brake fluid flush DOT4|5.50|129.00|129.00
+535|271|420|22|45|1|2026-11-16||Timing belt inspection|0.00|129.00|189.00
+536|271|420|18|39|1|2026-05-25||Fleet van: charging system check|0.00|129.00|79.95
+537|272|0|2|43|0|2026-06-01||Suspension clunk over bumps|0.00|129.00|24.95
+538|273|422|8|39|4|2026-09-16|2026-09-17|Transmission fluid service|3.00|129.00|189.00
+539|274|423|0|42|0|2026-08-26||Check engine light diagnose|0.00|129.00|14.95
+540|275|424|27|42|4|2026-01-14|2026-01-18|Tire rotation and balance|5.50|129.00|0.00
+541|276|425|26|39|3|2026-07-11||Pre-sale detail and safety check|2.00|129.00|24.95
+542|277|426|5|44|2|2026-10-06||Tire rotation and balance|0.00|129.00|0.00
+543|277|426|19|37|2|2026-02-26||Radiator hose seepage|1.50|129.00|54.00
+544|278|427|12|41|1|2026-04-25||Door lock actuator RR|4.00|129.00|0.00
+545|279|429|5|38|4|2026-04-13|2026-04-13|Wiper motor replacement|2.50|129.00|24.95
+546|279|429|25|44|0|2026-04-07||Check engine light diagnose|0.00|129.00|0.00
+547|279|429|10|38|1|2026-03-24||Headlight aiming and bulb set|2.00|129.00|0.00
+548|280|430|21|38|4|2025-08-28|2025-08-28|Headlight aiming and bulb set|1.50|129.00|54.00
+549|281|432|23|43|1|2026-04-18||Fleet van: charging system check|0.50|129.00|14.95
+550|282|433|7|39|3|2026-03-28||State inspection and oil change|2.00|129.00|79.95
+551|282|433|7|44|1|2025-03-17||Fleet van: charging system check|2.50|129.00|24.95
+552|283|0|3|45|2|2026-01-03||Door lock actuator RR|1.00|129.00|189.00
+553|283|0|12|38|0|2026-07-28||Serpentine belt and tensioner|0.00|129.00|24.95
+554|284|0|18|41|4|2025-05-19|2025-05-19|Tire rotation and balance|3.00|129.00|0.00
+555|284|437|22|38|4|2026-08-13|2026-08-18|Cabin and engine air filters|0.50|129.00|0.00
+556|284|437|12|41|4|2026-12-11|2026-12-14|Oil change and multi-point inspection|5.50|129.00|189.00
+557|285|438|18|43|4|2025-06-21|2025-06-25|Fleet van: charging system check|2.00|129.00|14.95
+558|285|438|7|44|4|2026-07-26|2026-07-28|Coolant flush and thermostat|1.00|129.00|24.95
+559|286|0|14|40|4|2026-03-21|2026-03-26|Spark plugs and coils|0.50|129.00|279.00
+560|287|440|13|38|3|2025-12-07||Alternator noise diagnose|1.00|129.00|0.00
+561|287|441|0|38|0|2026-08-11||Radiator hose seepage|0.00|129.00|0.00
+562|287|440|3|41|3|2025-12-17||Oil change and multi-point inspection|1.00|129.00|189.00
+563|288|442|27|44|1|2026-12-13||Differential fluid service|0.50|129.00|0.00
+564|288|0|0|44|0|2026-10-28||Suspension clunk over bumps|0.00|129.00|39.95
+565|289|444|5|37|3|2026-10-16||EVAP purge solenoid code|1.50|129.00|129.00
+566|290|445|22|38|4|2026-06-07|2026-06-09|Rust perforation estimate|0.50|129.00|279.00
+567|290|445|10|41|2|2026-01-25||Spark plugs and coils|1.50|129.00|0.00
+568|290|445|11|37|3|2026-02-16||Rust perforation estimate|2.00|129.00|39.95
+569|291|446|5|43|4|2025-10-23|2025-10-24|EVAP purge solenoid code|5.50|129.00|24.95
+570|291|0|9|38|4|2026-03-06|2026-03-11|Alternator noise diagnose|2.00|129.00|0.00
+571|291|446|8|37|4|2025-05-18|2025-05-23|Oil change and multi-point inspection|3.00|129.00|279.00
+572|292|447|5|38|1|2026-08-04||Suspension clunk over bumps|2.50|129.00|39.95
+573|292|447|15|44|4|2026-04-18|2026-04-19|Tire rotation and balance|0.00|129.00|129.00
+574|293|448|4|43|3|2026-02-21||Wiper motor replacement|0.50|129.00|0.00
+575|293|448|15|44|1|2026-04-24||Pre-sale detail and safety check|0.50|129.00|24.95
+576|293|448|8|39|4|2026-07-19|2026-07-22|Fuel pump pressure test|4.00|129.00|279.00
+577|294|450|13|43|3|2025-07-08||Wiper motor replacement|1.50|129.00|79.95
+578|294|450|18|37|1|2025-08-02||Fleet van: charging system check|1.00|129.00|129.00
+579|295|451|1|39|1|2026-11-17||O2 sensor bank 1 replacement|3.00|129.00|39.95
+580|295|451|0|42|0|2026-04-22||Coolant flush and thermostat|0.00|129.00|0.00
+581|295|451|0|37|0|2025-04-27||Timing belt inspection|0.00|129.00|79.95
+582|296|453|3|39|4|2026-09-27|2026-09-28|Headlight aiming and bulb set|2.50|129.00|14.95
+583|296|452|14|42|4|2026-11-13|2026-11-14|Power window regulator RF|4.00|129.00|24.95
+584|297|454|20|43|1|2026-06-25||Coolant flush and thermostat|1.00|129.00|189.00
+585|298|455|26|42|4|2026-02-18|2026-02-21|Door lock actuator RR|2.00|129.00|0.00
+586|299|456|25|41|2|2026-05-05||Pre-sale detail and safety check|3.00|129.00|0.00
+587|299|456|4|41|3|2026-07-02||Differential fluid service|3.00|129.00|79.95
+588|299|456|8|41|4|2026-12-15|2026-12-16|Cabin and engine air filters|1.00|129.00|14.95
+589|300|457|19|44|4|2026-02-28|2026-02-28|Waiting special-order water pump|1.00|129.00|279.00
+590|300|457|27|39|2|2026-05-08||Fuel pump pressure test|2.00|129.00|189.00
+591|301|458|17|40|0|2026-10-23||Tire rotation and balance|0.00|129.00|14.95
+592|301|458|0|38|0|2026-12-22||Tire rotation and balance|0.00|129.00|24.95
+593|301|458|23|37|1|2026-02-26||Oil change and multi-point inspection|0.00|129.00|54.00
+594|302|459|10|38|4|2026-03-16|2026-03-17|Check engine light diagnose|0.50|129.00|54.00
+595|303|460|24|37|2|2026-08-11||Waiting special-order water pump|1.00|129.00|14.95
+596|304|0|14|42|3|2025-03-13||AC recharge and leak test|1.00|129.00|24.95
+597|304|0|17|40|1|2026-04-24||Brake pulsation diagnose and pads|2.00|129.00|0.00
+598|304|461|27|42|4|2026-03-14|2026-03-15|Brake pulsation diagnose and pads|1.50|129.00|189.00
+599|305|462|26|41|2|2026-09-15||Spark plugs and coils|3.00|129.00|0.00
+600|305|462|14|41|4|2026-02-04|2026-02-07|Exhaust leak repair|0.50|129.00|24.95
+601|306|463|26|41|1|2025-10-22||Differential fluid service|1.00|129.00|79.95
+602|306|463|12|41|2|2026-08-18||Starter intermittent no-crank|3.00|129.00|79.95
+603|307|464|26|37|4|2026-07-18|2026-07-18|Transmission fluid service|3.00|129.00|0.00
+604|307|464|0|45|0|2026-04-16||EVAP purge solenoid code|0.00|129.00|0.00
+605|308|465|3|43|4|2026-10-08|2026-10-11|AC recharge and leak test|4.00|129.00|0.00
+606|308|465|13|45|4|2026-09-08|2026-09-10|Cabin and engine air filters|5.50|129.00|39.95
+607|308|465|11|45|1|2026-03-08||Pre-purchase inspection|2.50|129.00|79.95
+608|309|466|26|39|2|2026-06-26||Differential fluid service|0.00|129.00|14.95
+609|309|466|2|38|1|2026-12-25||Starter intermittent no-crank|1.50|129.00|0.00
+610|310|467|8|38|3|2026-11-20||Brake pulsation diagnose and pads|4.00|129.00|14.95
+611|310|0|0|41|0|2026-12-12||Spark plugs and coils|0.00|129.00|54.00
+612|310|467|11|43|1|2026-10-13||Wiper motor replacement|1.00|129.00|129.00
+613|311|468|0|37|0|2026-01-11||Fuel pump pressure test|0.00|129.00|0.00
+614|311|0|11|45|3|2025-08-16||Wheel bearing rumble LF|4.00|129.00|129.00
+615|312|470|16|40|3|2025-11-21||Wheel bearing rumble LF|4.00|129.00|129.00
+616|312|469|12|38|4|2026-05-20|2026-05-21|Customer request: tire rotation quote|3.00|129.00|0.00
+617|313|471|15|41|4|2026-09-18|2026-09-21|Oil change and multi-point inspection|3.00|129.00|129.00
+618|313|0|13|39|1|2026-10-01||Waiting special-order water pump|0.50|129.00|54.00
+619|313|471|9|42|1|2026-02-16||State inspection and oil change|2.50|129.00|39.95
+620|314|472|3|40|2|2026-01-11||EVAP purge solenoid code|4.00|129.00|0.00
+621|315|473|2|45|1|2026-06-06||State inspection and oil change|0.50|129.00|54.00
+622|316|474|15|37|4|2026-11-03|2026-11-04|Alignment check after curb strike|2.50|129.00|39.95
+623|316|474|16|42|1|2025-08-20||Suspension clunk over bumps|0.00|129.00|0.00
+624|317|0|3|45|1|2026-01-18||Pre-purchase inspection|4.00|129.00|0.00
+625|318|476|12|40|1|2026-05-14||Cabin and engine air filters|0.00|129.00|129.00
+626|318|476|0|37|0|2026-12-04||EVAP purge solenoid code|0.00|129.00|0.00
+627|318|476|0|45|0|2025-12-04||Waiting special-order water pump|0.00|129.00|0.00
+628|319|477|22|44|4|2025-04-05|2025-04-10|Alignment check after curb strike|5.50|129.00|14.95
+629|320|0|7|39|4|2026-07-20|2026-07-21|Pre-sale detail and safety check|0.50|129.00|189.00
+630|320|479|8|45|1|2026-11-22||Waiting special-order water pump|5.50|129.00|39.95
+631|320|479|24|42|1|2025-12-22||Oil change and multi-point inspection|0.00|129.00|279.00
+632|321|481|20|42|1|2026-06-22||AC recharge and leak test|0.00|129.00|189.00
+633|321|481|18|40|2|2025-02-13||Check engine light diagnose|2.00|129.00|0.00
+634|322|482|12|40|2|2026-07-19||Exhaust leak repair|2.00|129.00|129.00
+635|323|483|16|44|4|2026-12-09|2026-12-14|Alternator noise diagnose|4.00|129.00|39.95
+636|323|483|27|44|0|2026-12-10||Battery test and replacement|0.00|129.00|0.00
+637|323|483|8|39|1|2026-10-07||Customer request: tire rotation quote|0.50|129.00|279.00
+638|324|484|12|42|3|2026-11-27||Fuel pump pressure test|5.50|129.00|24.95
+639|324|0|4|41|1|2026-06-09||Tire rotation and balance|3.00|129.00|279.00
+640|325|485|0|40|0|2026-12-12||State inspection and oil change|0.00|129.00|79.95
+641|325|485|21|44|1|2026-04-01||Fleet van: charging system check|4.00|129.00|189.00
+642|325|485|0|39|0|2026-01-16||Exhaust leak repair|0.00|129.00|279.00
+643|326|0|18|39|0|2026-04-13||State inspection and oil change|0.00|129.00|0.00
+644|327|487|0|43|0|2026-10-23||Brake fluid flush DOT4|0.00|129.00|54.00
+645|327|487|4|43|1|2026-01-27||Alignment check after curb strike|2.00|129.00|14.95
+646|327|487|11|37|3|2026-09-07||Alternator noise diagnose|0.50|129.00|24.95
+647|328|488|5|45|4|2026-12-19|2026-12-19|Transmission fluid service|0.00|129.00|54.00
+648|328|488|22|44|3|2026-04-09||Battery test and replacement|2.00|129.00|0.00
+649|328|488|21|38|3|2026-11-04||Transmission fluid service|0.00|129.00|79.95
+650|329|489|10|39|2|2026-02-22||Pre-sale detail and safety check|2.00|129.00|129.00
+651|330|490|24|39|2|2026-05-20||State inspection and oil change|0.50|129.00|279.00
+652|330|490|9|41|1|2026-06-01||Transmission fluid service|2.00|129.00|54.00
+653|330|490|16|42|0|2026-10-25||Battery test and replacement|0.00|129.00|189.00
+654|331|491|13|40|3|2026-10-03||Fuel pump pressure test|1.50|129.00|129.00
+655|331|492|10|37|2|2025-11-21||EVAP purge solenoid code|2.50|129.00|54.00
+656|332|493|27|40|4|2026-01-26|2026-01-26|Pre-sale detail and safety check|5.50|129.00|39.95
+657|333|494|9|38|4|2026-12-11|2026-12-12|Spark plugs and coils|2.00|129.00|189.00
+658|333|494|24|40|4|2026-05-25|2026-05-28|Fleet van: charging system check|1.00|129.00|39.95
+659|334|495|6|39|4|2026-10-28|2026-10-28|Wheel bearing rumble LF|1.50|129.00|14.95
+660|334|0|15|41|4|2026-02-05|2026-02-09|Serpentine belt and tensioner|2.50|129.00|39.95
+661|335|497|21|45|1|2026-10-21||Starter intermittent no-crank|2.00|129.00|14.95
+662|335|496|7|44|4|2026-06-08|2026-06-11|AC recharge and leak test|3.00|129.00|79.95
+663|336|0|0|41|0|2026-09-07||EVAP purge solenoid code|0.00|129.00|0.00
+664|336|498|22|39|0|2025-11-18||Transmission fluid service|0.00|129.00|79.95
+665|337|499|25|39|4|2025-06-22|2025-06-27|Battery test and replacement|0.50|129.00|129.00
+666|337|499|5|44|4|2026-10-28|2026-10-28|Serpentine belt and tensioner|0.50|129.00|24.95
+667|338|500|19|44|1|2026-07-26||Brake fluid flush DOT4|0.50|129.00|189.00
+668|339|501|18|40|4|2026-06-11|2026-06-14|Headlight aiming and bulb set|3.00|129.00|79.95
+669|340|502|16|42|1|2026-10-01||Waiting special-order water pump|4.00|129.00|279.00
+670|340|502|17|40|4|2026-09-11|2026-09-14|Suspension clunk over bumps|2.00|129.00|39.95
+671|340|502|9|38|4|2025-08-16|2025-08-18|Serpentine belt and tensioner|1.50|129.00|39.95
+672|341|0|0|45|0|2025-04-08||Radiator hose seepage|0.00|129.00|39.95
+673|341|503|24|42|1|2026-06-01||Check engine light diagnose|0.50|129.00|54.00
+674|342|504|10|45|3|2026-08-27||Fleet van: charging system check|2.50|129.00|39.95
+675|342|0|24|39|2|2025-05-20||Cabin and engine air filters|3.00|129.00|54.00
+676|343|505|3|45|1|2026-10-16||Timing belt inspection|1.50|129.00|24.95
+677|344|506|0|38|0|2026-07-04||Door lock actuator RR|0.00|129.00|0.00
+678|345|507|19|37|4|2026-01-01|2026-01-01|Wheel bearing rumble LF|3.00|129.00|39.95
+679|345|507|24|44|3|2026-07-12||State inspection and oil change|4.00|129.00|54.00
+680|346|509|0|39|0|2026-08-03||Pre-purchase inspection|0.00|129.00|39.95
+681|346|0|27|43|4|2025-09-05|2025-09-07|Radiator hose seepage|5.50|129.00|14.95
+682|346|509|26|39|4|2025-02-06|2025-02-11|Radiator hose seepage|0.50|129.00|14.95
+683|347|510|13|44|2|2025-10-21||Fleet van: charging system check|1.50|129.00|129.00
+684|348|511|18|37|1|2026-10-16||Differential fluid service|0.50|129.00|39.95
+685|348|511|7|38|2|2026-03-10||Headlight aiming and bulb set|0.00|129.00|279.00
+686|349|512|0|41|0|2026-06-01||Coolant flush and thermostat|0.00|129.00|0.00
+687|350|0|22|43|3|2025-09-20||Tire rotation and balance|2.00|129.00|79.95
+688|350|513|0|37|0|2026-01-20||Wiper motor replacement|0.00|129.00|24.95
+689|351|514|18|37|1|2026-02-20||Differential fluid service|4.00|129.00|14.95
+690|351|514|4|37|2|2026-05-01||EVAP purge solenoid code|1.50|129.00|279.00
+691|351|514|4|42|4|2026-01-26|2026-01-28|Waiting special-order water pump|1.00|129.00|189.00
+692|352|515|13|43|4|2026-10-19|2026-10-23|Waiting special-order water pump|4.00|129.00|279.00
+693|352|0|1|42|2|2026-01-13||Door lock actuator RR|5.50|129.00|0.00
+694|352|515|12|43|3|2026-02-11||Pre-purchase inspection|2.00|129.00|189.00
+695|353|516|21|37|4|2026-05-25|2026-05-28|Exhaust leak repair|2.50|129.00|24.95
+696|353|516|17|39|4|2026-12-02|2026-12-04|Battery test and replacement|0.50|129.00|24.95
+697|354|0|17|42|1|2026-05-26||AC recharge and leak test|4.00|129.00|24.95
+698|354|518|0|39|0|2026-11-04||Brake pulsation diagnose and pads|0.00|129.00|189.00
+699|355|519|24|44|3|2026-08-03||Oil change and multi-point inspection|1.00|129.00|24.95
+700|355|519|11|39|4|2026-12-26|2026-12-28|Wheel bearing rumble LF|4.00|129.00|279.00
+701|355|519|0|42|0|2026-03-12||Waiting special-order water pump|0.00|129.00|0.00
+702|356|520|0|40|0|2026-02-18||Door lock actuator RR|0.00|129.00|54.00
+703|356|0|10|39|1|2026-04-24||Pre-sale detail and safety check|3.00|129.00|0.00
+704|356|520|20|40|2|2026-09-03||Suspension clunk over bumps|1.00|129.00|0.00
+705|357|521|2|41|1|2026-08-19||Timing belt inspection|1.50|129.00|279.00
+706|357|521|8|38|1|2026-02-21||AC recharge and leak test|2.00|129.00|189.00
+707|357|521|7|42|1|2026-12-13||Transmission fluid service|1.50|129.00|189.00
+708|358|522|2|42|1|2026-04-20||Serpentine belt and tensioner|0.50|129.00|24.95
+709|358|0|18|45|1|2026-07-23||Fuel pump pressure test|1.50|129.00|24.95
+710|358|522|1|37|4|2026-11-06|2026-11-11|Wheel bearing rumble LF|2.00|129.00|279.00
+711|359|523|12|39|2|2026-05-13||AC recharge and leak test|0.50|129.00|0.00
+712|360|524|17|44|4|2026-12-19|2026-12-22|Battery test and replacement|0.00|129.00|39.95
+713|360|0|17|39|2|2026-09-08||AC recharge and leak test|2.00|129.00|14.95
+714|361|525|11|37|1|2026-02-20||Cabin and engine air filters|2.00|129.00|14.95
+715|361|526|1|40|4|2026-07-12|2026-07-14|Starter intermittent no-crank|2.50|129.00|39.95
+716|362|527|20|41|1|2026-10-14||Wiper motor replacement|5.50|129.00|189.00
+717|363|528|6|44|3|2026-07-12||Customer request: tire rotation quote|0.50|129.00|24.95
+718|363|528|3|41|1|2026-05-15||Pre-sale detail and safety check|0.50|129.00|279.00
+719|364|529|0|37|0|2026-07-06||Differential fluid service|0.00|129.00|0.00
+720|365|530|12|38|1|2026-08-16||Check engine light diagnose|2.00|129.00|54.00
+721|366|531|3|39|4|2026-04-09|2026-04-12|O2 sensor bank 1 replacement|1.50|129.00|0.00
+722|366|531|0|43|0|2025-10-13||State inspection and oil change|0.00|129.00|24.95
+723|366|531|25|38|4|2026-04-05|2026-04-08|Radiator hose seepage|2.00|129.00|14.95
+724|367|532|5|42|1|2025-10-18||Power window regulator RF|3.00|129.00|189.00
+725|367|532|0|41|0|2026-10-13||Pre-sale detail and safety check|0.00|129.00|54.00
+726|368|533|9|42|3|2025-12-28||Starter intermittent no-crank|4.00|129.00|54.00
+727|369|534|17|41|4|2026-04-09|2026-04-11|Timing belt inspection|2.00|129.00|24.95
+728|370|535|11|41|1|2026-03-02||Transmission fluid service|1.00|129.00|129.00
+729|371|536|10|38|1|2026-06-05||Battery test and replacement|4.00|129.00|79.95
+730|371|536|19|45|1|2026-06-08||Differential fluid service|4.00|129.00|54.00
+731|371|536|17|37|1|2026-06-04||Alignment check after curb strike|2.00|129.00|189.00
+732|372|537|0|37|0|2026-03-09||EVAP purge solenoid code|0.00|129.00|0.00
+733|372|537|5|41|1|2026-12-13||Timing belt inspection|5.50|129.00|79.95
+734|373|538|25|41|1|2026-07-18||Timing belt inspection|1.50|129.00|14.95
+735|373|538|25|38|1|2026-02-14||Transmission fluid service|0.50|129.00|54.00
+736|374|539|17|37|3|2026-11-08||Spark plugs and coils|2.50|129.00|14.95
+737|375|541|5|41|1|2026-07-11||Battery test and replacement|4.00|129.00|14.95
+738|375|540|6|37|1|2026-11-08||Brake fluid flush DOT4|1.50|129.00|129.00
+739|376|0|0|39|0|2026-04-25||Radiator hose seepage|0.00|129.00|0.00
+740|377|543|22|43|1|2026-12-04||Door lock actuator RR|4.00|129.00|79.95
+741|377|543|27|39|1|2026-11-16||Tire rotation and balance|4.00|129.00|24.95
+742|377|543|0|40|0|2026-10-24||Brake pulsation diagnose and pads|0.00|129.00|0.00
+743|378|544|27|41|1|2026-09-26||Door lock actuator RR|2.00|129.00|79.95
+744|379|0|0|42|0|2026-10-05||Pre-purchase inspection|0.00|129.00|0.00
+745|379|545|2|43|4|2026-01-17|2026-01-20|Starter intermittent no-crank|0.00|129.00|189.00
+746|379|546|21|41|4|2026-01-03|2026-01-06|Battery test and replacement|3.00|129.00|79.95
+747|380|547|1|45|1|2025-06-12||Serpentine belt and tensioner|1.50|129.00|79.95
+748|380|547|23|43|1|2026-12-05||O2 sensor bank 1 replacement|2.50|129.00|54.00
+749|380|547|16|40|3|2026-01-12||Headlight aiming and bulb set|5.50|129.00|39.95
+750|381|548|21|38|1|2026-12-03||Serpentine belt and tensioner|2.50|129.00|24.95
+751|382|549|12|39|0|2026-06-24||Pre-sale detail and safety check|0.00|129.00|0.00
+752|383|550|16|45|1|2026-05-06||Timing belt inspection|3.00|129.00|39.95
+753|383|550|14|45|1|2026-04-07||Serpentine belt and tensioner|2.50|129.00|14.95
+754|383|550|0|45|0|2026-09-17||Alignment check after curb strike|0.00|129.00|24.95
+755|384|551|21|44|3|2026-07-06||Alternator noise diagnose|5.50|129.00|79.95
+756|384|551|21|44|3|2026-06-18||Waiting special-order water pump|5.50|129.00|79.95
+757|385|552|10|42|1|2026-06-04||AC recharge and leak test|0.50|129.00|24.95
+758|385|552|0|39|0|2026-06-24||State inspection and oil change|0.00|129.00|0.00
+759|385|552|13|45|4|2026-08-24|2026-08-28|Serpentine belt and tensioner|0.00|129.00|0.00
+760|386|0|14|40|4|2026-01-13|2026-01-13|Spark plugs and coils|1.00|129.00|54.00
+761|386|554|23|43|4|2026-12-23|2026-12-28|State inspection and oil change|0.50|129.00|279.00
+762|387|555|12|41|2|2026-03-14||Pre-purchase inspection|0.00|129.00|0.00
+763|387|0|22|38|1|2026-10-15||Alignment check after curb strike|1.50|129.00|24.95
+764|388|556|10|44|4|2026-05-11|2026-05-14|Power window regulator RF|5.50|129.00|279.00
+765|389|557|1|40|1|2026-08-10||Tire rotation and balance|4.00|129.00|39.95
+766|389|557|18|45|2|2026-04-12||Fuel pump pressure test|2.50|129.00|39.95
+767|389|0|27|44|4|2026-02-25|2026-02-26|Pre-sale detail and safety check|1.00|129.00|24.95
+768|390|558|2|45|1|2026-02-03||Pre-sale detail and safety check|4.00|129.00|14.95
+769|390|558|7|40|4|2026-10-04|2026-10-07|Alternator noise diagnose|0.00|129.00|39.95
+770|391|559|15|41|1|2026-09-06||Spark plugs and coils|3.00|129.00|189.00
+771|391|559|27|44|2|2026-02-16||Brake fluid flush DOT4|1.00|129.00|0.00
+772|392|560|11|37|1|2026-04-27||Exhaust leak repair|2.00|129.00|14.95
+773|392|560|21|40|2|2026-01-18||Oil change and multi-point inspection|1.00|129.00|0.00
+774|392|560|10|39|3|2026-09-09||Oil change and multi-point inspection|2.00|129.00|24.95
+775|393|561|5|39|1|2026-04-07||Suspension clunk over bumps|0.50|129.00|39.95
+776|393|561|12|44|4|2026-08-25|2026-08-28|Rust perforation estimate|1.00|129.00|129.00
+777|393|561|17|37|3|2025-04-24||Coolant flush and thermostat|2.50|129.00|79.95
+778|394|563|26|38|4|2026-01-01|2026-01-04|Customer request: tire rotation quote|4.00|129.00|54.00
+779|395|0|0|45|0|2026-02-18||Starter intermittent no-crank|0.00|129.00|0.00
+780|395|564|14|42|1|2026-11-28||EVAP purge solenoid code|2.50|129.00|14.95
+781|395|564|13|42|0|2026-07-18||Differential fluid service|0.00|129.00|0.00
+782|396|565|17|40|1|2026-11-18||Timing belt inspection|4.00|129.00|129.00
+783|396|565|20|40|1|2026-07-01||Wheel bearing rumble LF|1.00|129.00|129.00
+784|397|566|26|45|4|2026-09-04|2026-09-05|Battery test and replacement|0.50|129.00|279.00
+785|398|567|18|44|1|2026-04-20||Cabin and engine air filters|0.50|129.00|279.00
+786|398|567|16|39|3|2026-11-25||Alignment check after curb strike|1.00|129.00|129.00
+787|398|0|0|43|0|2026-05-24||EVAP purge solenoid code|0.00|129.00|0.00
+788|399|568|11|38|1|2025-02-13||Wiper motor replacement|1.50|129.00|24.95
+789|399|568|6|37|1|2026-09-18||Brake fluid flush DOT4|4.00|129.00|279.00
+790|399|568|8|37|1|2026-11-24||O2 sensor bank 1 replacement|3.00|129.00|14.95
+791|400|569|11|43|1|2026-04-23||Radiator hose seepage|3.00|129.00|39.95
+792|401|570|23|38|2|2026-04-16||Starter intermittent no-crank|0.50|129.00|0.00
+793|402|571|17|45|2|2025-11-23||O2 sensor bank 1 replacement|1.00|129.00|79.95
+794|402|571|20|37|4|2026-02-08|2026-02-08|Brake pulsation diagnose and pads|0.50|129.00|54.00
+795|403|572|1|37|1|2026-04-17||EVAP purge solenoid code|2.00|129.00|39.95
+796|403|572|25|41|4|2026-12-26|2026-12-28|Battery test and replacement|1.50|129.00|24.95
+797|404|573|10|39|4|2026-01-05|2026-01-05|Pre-sale detail and safety check|4.00|129.00|24.95
+798|405|575|23|45|2|2026-08-04||Battery test and replacement|4.00|129.00|24.95
+799|405|575|3|40|1|2026-03-09||Rust perforation estimate|1.50|129.00|0.00
+800|405|575|27|40|4|2025-08-25|2025-08-25|Rust perforation estimate|0.00|129.00|79.95
+801|406|0|21|42|2|2026-04-13||Power window regulator RF|1.50|129.00|279.00
+802|406|576|15|44|1|2026-01-19||Door lock actuator RR|1.50|129.00|0.00
+803|406|576|11|40|4|2026-05-24|2026-05-25|EVAP purge solenoid code|4.00|129.00|79.95
+804|407|577|6|37|2|2026-08-22||Brake fluid flush DOT4|0.00|129.00|0.00
+805|407|0|0|42|0|2026-10-26||Radiator hose seepage|0.00|129.00|79.95
+806|408|578|27|43|1|2026-10-11||Wheel bearing rumble LF|2.50|129.00|39.95
+807|408|578|6|38|1|2026-01-25||EVAP purge solenoid code|0.00|129.00|39.95
+808|408|0|25|43|4|2026-12-02|2026-12-07|Check engine light diagnose|3.00|129.00|24.95
+809|409|579|18|44|1|2025-03-06||Serpentine belt and tensioner|1.50|129.00|79.95
+810|409|579|17|43|1|2026-07-19||Waiting special-order water pump|1.50|129.00|14.95
+811|410|0|19|38|4|2026-10-11|2026-10-15|Wheel bearing rumble LF|0.00|129.00|79.95
+812|410|580|25|44|3|2026-04-03||Starter intermittent no-crank|3.00|129.00|79.95
+813|410|580|26|38|2|2026-12-25||Differential fluid service|1.00|129.00|0.00
+814|411|582|14|44|4|2026-10-02|2026-10-04|Pre-sale detail and safety check|4.00|129.00|279.00
+815|411|582|0|44|0|2026-01-20||Timing belt inspection|0.00|129.00|0.00
+816|411|582|25|43|4|2026-05-07|2026-05-08|Wiper motor replacement|3.00|129.00|54.00
+817|412|583|22|39|1|2026-09-28||Headlight aiming and bulb set|2.00|129.00|189.00
+818|412|584|25|37|3|2026-12-20||Cabin and engine air filters|1.00|129.00|129.00
+819|412|0|19|40|3|2026-11-19||State inspection and oil change|3.00|129.00|189.00
+820|413|0|13|44|3|2026-10-17||Alternator noise diagnose|2.50|129.00|189.00
+821|413|585|0|43|0|2026-01-08||Wiper motor replacement|0.00|129.00|279.00
+822|413|585|0|40|0|2026-11-25||Alternator noise diagnose|0.00|129.00|0.00
+823|414|586|14|43|2|2026-01-03||Check engine light diagnose|0.00|129.00|0.00
+824|414|586|0|37|0|2026-04-02||Wiper motor replacement|0.00|129.00|0.00
+825|415|587|13|39|4|2026-12-27|2026-12-28|Timing belt inspection|2.00|129.00|79.95
+826|415|587|18|38|4|2026-09-11|2026-09-14|Rust perforation estimate|1.00|129.00|189.00
+827|415|587|23|44|1|2025-10-10||Brake fluid flush DOT4|0.50|129.00|189.00
+828|416|588|19|44|1|2026-07-17||Pre-sale detail and safety check|1.50|129.00|54.00
+829|416|588|9|45|1|2026-05-02||Exhaust leak repair|1.00|129.00|0.00
+830|416|588|16|37|2|2026-10-01||Check engine light diagnose|5.50|129.00|0.00
+831|417|589|24|42|1|2026-02-15||Check engine light diagnose|1.00|129.00|0.00
+832|417|589|25|38|1|2025-02-05||Pre-sale detail and safety check|1.00|129.00|39.95
+833|417|589|25|43|4|2026-12-22|2026-12-24|EVAP purge solenoid code|1.00|129.00|39.95
+834|418|590|0|43|0|2026-11-27||Oil change and multi-point inspection|0.00|129.00|24.95
+835|419|591|0|45|0|2026-11-25||Brake fluid flush DOT4|0.00|129.00|0.00
+836|420|593|11|45|1|2026-07-16||Differential fluid service|1.50|129.00|24.95
+837|421|594|19|42|1|2026-04-23||Battery test and replacement|2.50|129.00|14.95
+838|421|595|9|38|1|2026-07-07||Brake fluid flush DOT4|1.50|129.00|79.95
+839|421|0|4|40|4|2026-07-28|2026-07-28|Exhaust leak repair|1.50|129.00|14.95
+840|422|596|2|45|2|2026-03-20||Brake fluid flush DOT4|1.00|129.00|0.00
+841|423|597|7|40|4|2026-03-24|2026-03-26|AC recharge and leak test|4.00|129.00|79.95
+842|423|597|7|41|1|2025-06-19||Pre-sale detail and safety check|3.00|129.00|79.95
+843|423|597|5|40|3|2026-02-10||Check engine light diagnose|0.00|129.00|39.95
+844|424|598|0|37|0|2026-08-25||AC recharge and leak test|0.00|129.00|0.00
+845|424|598|12|39|1|2026-01-24||Cabin and engine air filters|0.00|129.00|129.00
+846|425|0|20|41|4|2026-10-26|2026-10-28|Transmission fluid service|2.00|129.00|0.00
+847|425|599|2|40|4|2026-11-26|2026-11-28|Headlight aiming and bulb set|0.00|129.00|129.00
+848|426|600|19|45|0|2026-07-19||Spark plugs and coils|0.00|129.00|0.00
+849|427|602|21|44|1|2026-06-20||EVAP purge solenoid code|3.00|129.00|279.00
+850|428|603|12|40|4|2026-09-28|2026-09-28|Starter intermittent no-crank|3.00|129.00|54.00
+851|429|604|15|45|3|2026-12-15||Oil change and multi-point inspection|5.50|129.00|129.00
+852|429|604|1|38|3|2025-06-07||Coolant flush and thermostat|0.50|129.00|0.00
+853|429|604|7|42|4|2026-07-17|2026-07-17|Wiper motor replacement|3.00|129.00|39.95
+854|430|605|18|37|4|2026-09-08|2026-09-08|Spark plugs and coils|2.50|129.00|39.95
+855|431|606|20|40|0|2025-01-18||Headlight aiming and bulb set|0.00|129.00|0.00
+856|431|0|18|42|1|2026-12-19||Brake fluid flush DOT4|2.00|129.00|129.00
+857|432|0|21|45|4|2025-05-01|2025-05-02|Brake pulsation diagnose and pads|0.50|129.00|14.95
+858|432|607|18|42|4|2026-12-23|2026-12-23|Exhaust leak repair|5.50|129.00|79.95
+859|433|609|23|44|1|2026-06-10||Rust perforation estimate|0.00|129.00|54.00
+860|434|611|0|39|0|2026-05-22||Starter intermittent no-crank|0.00|129.00|0.00
+861|435|612|4|44|3|2026-11-18||Waiting special-order water pump|4.00|129.00|129.00
+862|435|612|24|44|0|2026-03-17||Wheel bearing rumble LF|0.00|129.00|189.00
+863|436|614|20|41|2|2026-08-09||Headlight aiming and bulb set|1.00|129.00|0.00
+864|437|615|11|41|2|2026-01-17||Alignment check after curb strike|1.00|129.00|0.00
+865|438|0|17|42|1|2026-08-19||Alternator noise diagnose|3.00|129.00|79.95
+866|438|618|10|39|4|2026-06-03|2026-06-08|State inspection and oil change|0.00|129.00|129.00
+867|438|0|8|44|1|2025-05-25||O2 sensor bank 1 replacement|2.00|129.00|39.95
+868|439|619|17|42|4|2026-12-05|2026-12-10|EVAP purge solenoid code|0.00|129.00|39.95
+869|440|620|24|45|3|2026-05-18||Fleet van: charging system check|2.50|129.00|24.95
+870|440|620|12|45|1|2026-03-05||Wiper motor replacement|2.50|129.00|129.00
+871|440|620|18|44|2|2026-03-22||Brake pulsation diagnose and pads|0.50|129.00|0.00
+872|441|621|16|40|2|2026-10-28||Battery test and replacement|0.50|129.00|0.00
+873|441|622|3|44|4|2026-08-11|2026-08-13|Customer request: tire rotation quote|0.50|129.00|24.95
+874|442|623|1|37|4|2026-11-12|2026-11-15|Brake fluid flush DOT4|0.50|129.00|189.00
+875|442|623|0|45|0|2026-12-24||Check engine light diagnose|0.00|129.00|0.00
+876|442|623|13|45|2|2026-02-13||Pre-sale detail and safety check|2.50|129.00|189.00
+877|443|624|10|43|4|2025-07-13|2025-07-18|Customer request: tire rotation quote|0.50|129.00|0.00
+878|443|624|7|40|1|2026-11-22||Pre-sale detail and safety check|1.00|129.00|79.95
+879|444|625|15|42|3|2026-09-18||Timing belt inspection|2.00|129.00|189.00
+880|444|625|0|40|0|2026-06-04||State inspection and oil change|0.00|129.00|54.00
+881|444|0|18|39|3|2025-02-19||Suspension clunk over bumps|1.50|129.00|79.95
+882|445|0|13|38|1|2026-01-17||State inspection and oil change|0.50|129.00|39.95
+883|446|627|23|37|4|2026-08-11|2026-08-11|Tire rotation and balance|0.00|129.00|279.00
+884|447|628|0|39|0|2026-12-23||EVAP purge solenoid code|0.00|129.00|0.00
+885|448|629|8|37|4|2026-09-27|2026-09-28|Door lock actuator RR|2.00|129.00|54.00
+886|449|0|6|45|4|2026-01-27|2026-01-28|Wheel bearing rumble LF|2.50|129.00|189.00
+887|449|630|3|43|1|2026-05-02||Pre-purchase inspection|5.50|129.00|189.00
+888|449|630|0|44|0|2026-03-22||Starter intermittent no-crank|0.00|129.00|279.00
+889|450|631|20|40|4|2026-05-15|2026-05-17|Transmission fluid service|5.50|129.00|0.00
+890|450|631|23|44|4|2026-06-06|2026-06-10|Exhaust leak repair|1.00|129.00|14.95
+891|450|631|10|43|4|2026-03-19|2026-03-24|Customer request: tire rotation quote|4.00|129.00|279.00
+892|451|0|18|45|4|2025-07-20|2025-07-20|Starter intermittent no-crank|4.00|129.00|24.95
+893|451|632|4|37|1|2026-05-25||Transmission fluid service|4.00|129.00|129.00
+894|452|0|20|42|3|2026-08-04||Wiper motor replacement|3.00|129.00|14.95
+895|452|633|7|44|3|2026-11-10||Tire rotation and balance|2.50|129.00|79.95
+896|452|633|0|43|0|2026-07-11||Starter intermittent no-crank|0.00|129.00|129.00
+897|453|634|23|45|4|2026-07-17|2026-07-22|AC recharge and leak test|4.00|129.00|24.95
+898|453|634|27|42|1|2026-01-21||Oil change and multi-point inspection|5.50|129.00|14.95
+899|454|635|24|41|4|2026-04-27|2026-04-28|Rust perforation estimate|2.50|129.00|189.00
+900|455|637|4|37|4|2026-07-17|2026-07-22|Suspension clunk over bumps|3.00|129.00|189.00
+901|455|637|21|42|3|2026-11-08||Differential fluid service|2.00|129.00|189.00
+902|456|0|6|43|1|2026-02-22||Waiting special-order water pump|2.50|129.00|129.00
+903|456|638|15|41|1|2025-10-01||Waiting special-order water pump|3.00|129.00|129.00
+904|456|638|3|40|4|2026-11-27|2026-11-28|Fuel pump pressure test|1.00|129.00|39.95
+905|457|0|7|44|4|2026-02-05|2026-02-07|Headlight aiming and bulb set|5.50|129.00|129.00
+906|457|639|0|40|0|2026-06-03||Oil change and multi-point inspection|0.00|129.00|0.00
+907|457|0|16|38|1|2026-11-14||Brake fluid flush DOT4|3.00|129.00|14.95
+908|458|640|16|44|3|2026-01-27||Spark plugs and coils|4.00|129.00|79.95
+909|459|642|15|42|4|2026-06-25|2026-06-27|Waiting special-order water pump|0.00|129.00|24.95
+910|460|0|0|45|0|2026-04-03||Tire rotation and balance|0.00|129.00|0.00
+911|460|643|15|37|1|2026-02-02||Suspension clunk over bumps|3.00|129.00|0.00
+912|461|644|0|38|0|2026-02-12||Tire rotation and balance|0.00|129.00|129.00
+913|461|644|2|45|1|2026-10-23||Spark plugs and coils|2.50|129.00|189.00
+914|462|645|26|42|2|2026-03-11||Tire rotation and balance|0.50|129.00|129.00
+915|463|646|22|42|4|2026-08-13|2026-08-13|Rust perforation estimate|5.50|129.00|14.95
+916|463|0|12|37|4|2026-08-03|2026-08-08|Suspension clunk over bumps|0.00|129.00|54.00
+917|463|646|18|40|4|2026-07-19|2026-07-20|Differential fluid service|5.50|129.00|0.00
+918|464|647|2|38|2|2025-11-10||Radiator hose seepage|0.00|129.00|279.00
+919|464|647|0|40|0|2026-10-11||Pre-purchase inspection|0.00|129.00|0.00
+920|464|0|0|38|0|2026-07-27||Alignment check after curb strike|0.00|129.00|79.95
+921|465|648|7|38|2|2026-09-11||Brake fluid flush DOT4|4.00|129.00|0.00
+922|465|648|0|43|0|2026-07-07||Pre-sale detail and safety check|0.00|129.00|0.00
+923|465|648|15|40|1|2026-08-11||Pre-purchase inspection|4.00|129.00|14.95
+924|466|650|5|43|3|2026-11-06||Battery test and replacement|1.50|129.00|79.95
+925|467|651|15|41|4|2026-08-07|2026-08-08|Transmission fluid service|1.00|129.00|24.95
+926|467|651|3|41|1|2026-08-26||Alignment check after curb strike|2.00|129.00|129.00
+927|468|653|4|37|4|2025-10-05|2025-10-09|Wheel bearing rumble LF|5.50|129.00|129.00
+928|468|653|7|43|4|2026-11-21|2026-11-24|Timing belt inspection|0.50|129.00|39.95
+929|468|653|0|44|0|2026-12-09||Headlight aiming and bulb set|0.00|129.00|0.00
+930|469|654|16|37|4|2025-03-07|2025-03-08|Fleet van: charging system check|2.00|129.00|54.00
+931|469|654|0|45|0|2026-01-15||Wheel bearing rumble LF|0.00|129.00|0.00
+932|470|655|10|41|0|2026-10-12||Wiper motor replacement|0.00|129.00|0.00
+933|470|655|0|39|0|2026-03-22||Oil change and multi-point inspection|0.00|129.00|24.95
+934|471|656|13|39|4|2026-11-18|2026-11-23|Alternator noise diagnose|3.00|129.00|14.95
+935|472|0|12|38|1|2026-09-23||Starter intermittent no-crank|5.50|129.00|279.00
+936|472|0|14|43|4|2026-01-14|2026-01-14|Suspension clunk over bumps|0.00|129.00|79.95
+937|473|0|19|42|4|2026-02-19|2026-02-20|Battery test and replacement|0.50|129.00|189.00
+938|474|660|11|43|1|2026-02-20||Serpentine belt and tensioner|4.00|129.00|79.95
+939|475|661|11|43|2|2026-03-21||Tire rotation and balance|0.50|129.00|79.95
+940|475|0|1|43|4|2026-03-08|2026-03-11|Transmission fluid service|0.50|129.00|189.00
+941|475|661|11|43|4|2026-04-08|2026-04-13|Headlight aiming and bulb set|2.50|129.00|54.00
+942|476|662|0|39|0|2026-04-16||Tire rotation and balance|0.00|129.00|0.00
+943|476|662|24|41|3|2026-04-26||Fuel pump pressure test|1.50|129.00|79.95
+944|476|662|26|43|1|2026-08-02||Fleet van: charging system check|0.50|129.00|189.00
+945|477|663|25|45|2|2026-09-12||Brake fluid flush DOT4|1.50|129.00|0.00
+946|477|663|26|38|1|2026-08-07||Cabin and engine air filters|2.00|129.00|54.00
+947|478|664|1|43|2|2026-10-19||Waiting special-order water pump|2.50|129.00|129.00
+948|479|665|0|39|0|2026-10-24||EVAP purge solenoid code|0.00|129.00|24.95
+949|480|666|0|42|0|2026-02-10||Door lock actuator RR|0.00|129.00|0.00
+950|480|666|17|37|4|2026-01-27|2026-01-27|EVAP purge solenoid code|3.00|129.00|14.95
+951|480|666|0|39|0|2026-04-28||Suspension clunk over bumps|0.00|129.00|0.00
+952|481|667|21|37|1|2026-11-10||Alternator noise diagnose|5.50|129.00|39.95
+953|482|668|23|37|4|2026-04-27|2026-04-28|Headlight aiming and bulb set|2.50|129.00|79.95
+954|482|0|12|37|4|2025-07-25|2025-07-26|Coolant flush and thermostat|1.50|129.00|189.00
+955|482|668|23|44|1|2026-12-19||Transmission fluid service|1.00|129.00|39.95
+956|483|669|5|41|0|2026-06-16||Differential fluid service|0.00|129.00|129.00
+957|484|670|26|45|1|2026-12-24||Customer request: tire rotation quote|5.50|129.00|24.95
+958|485|672|1|38|3|2025-11-09||Waiting special-order water pump|0.50|129.00|129.00
+959|485|672|19|41|1|2026-10-27||EVAP purge solenoid code|0.00|129.00|129.00
+960|486|0|12|39|1|2026-08-11||Transmission fluid service|2.00|129.00|24.95
+961|486|673|0|42|0|2026-08-16||Rust perforation estimate|0.00|129.00|0.00
+962|486|0|20|38|4|2026-08-20|2026-08-20|Tire rotation and balance|1.00|129.00|24.95
+963|487|674|22|43|4|2026-10-05|2026-10-10|Alternator noise diagnose|5.50|129.00|129.00
+964|487|0|2|42|4|2026-06-13|2026-06-15|Brake pulsation diagnose and pads|0.00|129.00|129.00
+965|487|674|22|38|2|2026-11-05||Oil change and multi-point inspection|2.50|129.00|14.95
+966|488|676|8|37|2|2026-04-01||State inspection and oil change|3.00|129.00|189.00
+967|488|676|12|39|1|2026-11-26||Brake fluid flush DOT4|3.00|129.00|39.95
+968|489|677|4|40|2|2026-05-28||Spark plugs and coils|4.00|129.00|0.00
+969|489|0|5|43|1|2026-01-27||Fuel pump pressure test|0.00|129.00|24.95
+970|490|678|0|44|0|2026-12-19||Battery test and replacement|0.00|129.00|0.00
+971|490|678|17|42|3|2026-02-16||O2 sensor bank 1 replacement|0.50|129.00|79.95
+972|490|678|13|37|2|2026-10-16||State inspection and oil change|0.00|129.00|54.00
+973|491|679|0|40|0|2026-01-16||EVAP purge solenoid code|0.00|129.00|0.00
+974|491|679|23|38|1|2026-04-17||Starter intermittent no-crank|0.50|129.00|54.00
+975|492|680|3|40|1|2026-09-14||Oil change and multi-point inspection|1.00|129.00|0.00
+976|492|680|7|42|1|2025-07-15||Spark plugs and coils|5.50|129.00|79.95
+977|492|680|11|40|1|2025-11-02||Wiper motor replacement|5.50|129.00|79.95
+978|493|0|0|45|0|2026-12-01||Power window regulator RF|0.00|129.00|39.95
+979|494|683|23|44|1|2025-09-12||O2 sensor bank 1 replacement|1.00|129.00|39.95
+980|494|682|9|42|3|2026-12-25||Waiting special-order water pump|1.00|129.00|129.00
+981|494|0|15|43|4|2025-03-18|2025-03-20|Rust perforation estimate|5.50|129.00|279.00
+982|495|684|26|45|1|2025-01-23||Alignment check after curb strike|2.00|129.00|39.95
+983|496|685|23|38|1|2026-12-12||AC recharge and leak test|2.50|129.00|189.00
+984|496|685|21|45|1|2025-02-16||State inspection and oil change|1.50|129.00|129.00
+985|496|0|21|40|1|2026-08-25||O2 sensor bank 1 replacement|0.00|129.00|14.95
+986|497|686|12|41|1|2026-06-12||Fuel pump pressure test|1.00|129.00|14.95
+987|497|686|11|38|2|2026-01-21||Rust perforation estimate|4.00|129.00|279.00
+988|497|0|21|45|2|2026-01-06||Pre-sale detail and safety check|5.50|129.00|14.95
+989|498|687|21|44|3|2026-01-23||Timing belt inspection|2.00|129.00|189.00
+990|498|687|16|37|2|2026-02-27||Door lock actuator RR|1.00|129.00|0.00
+991|499|688|26|39|1|2026-11-23||EVAP purge solenoid code|5.50|129.00|0.00
+992|500|689|16|45|4|2026-02-27|2026-02-27|Wiper motor replacement|2.00|129.00|39.95
+993|500|689|3|40|4|2026-05-28|2026-05-28|Oil change and multi-point inspection|1.00|129.00|79.95
+994|501|690|15|41|1|2026-01-07||O2 sensor bank 1 replacement|2.00|129.00|129.00
+995|501|690|16|41|3|2026-04-03||Starter intermittent no-crank|5.50|129.00|54.00
+996|502|691|18|41|4|2025-11-16|2025-11-20|Fuel pump pressure test|2.50|129.00|54.00
+997|502|691|16|38|4|2026-09-23|2026-09-27|Pre-sale detail and safety check|1.00|129.00|54.00
+998|503|692|12|41|1|2025-06-22||Fuel pump pressure test|1.50|129.00|54.00
+999|503|692|8|38|1|2026-10-21||Spark plugs and coils|1.00|129.00|129.00
+1000|504|693|13|38|1|2026-08-22||Battery test and replacement|1.50|129.00|279.00
+1001|505|694|20|42|1|2026-01-09||Battery test and replacement|2.00|129.00|279.00
+1002|505|694|17|45|1|2026-10-27||Radiator hose seepage|1.00|129.00|189.00
+1003|505|0|24|42|1|2026-09-21||Wheel bearing rumble LF|2.00|129.00|39.95
+1004|506|696|2|43|4|2026-11-28|2026-11-28|Waiting special-order water pump|3.00|129.00|24.95
+1005|507|0|1|42|4|2026-06-05|2026-06-05|Door lock actuator RR|3.00|129.00|24.95
+1006|507|697|16|39|4|2025-05-27|2025-05-28|Alternator noise diagnose|1.00|129.00|279.00
+1007|508|698|18|37|1|2026-11-02||Battery test and replacement|5.50|129.00|14.95
+1008|509|699|26|42|2|2025-03-02||Fleet van: charging system check|3.00|129.00|79.95
+1009|509|699|0|39|0|2026-09-20||Coolant flush and thermostat|0.00|129.00|0.00
+1010|509|699|15|39|4|2026-09-16|2026-09-19|Differential fluid service|2.50|129.00|39.95
+1011|510|700|19|37|4|2025-12-10|2025-12-15|Check engine light diagnose|2.00|129.00|279.00
+1012|510|700|27|41|2|2026-04-25||Brake fluid flush DOT4|1.00|129.00|39.95
+1013|510|700|12|37|0|2026-12-27||Tire rotation and balance|0.00|129.00|14.95
+1014|511|701|0|38|0|2026-09-16||Fleet van: charging system check|0.00|129.00|79.95
+1015|512|702|25|44|0|2026-10-27||Pre-sale detail and safety check|0.00|129.00|0.00
+1016|512|702|14|40|4|2026-06-08|2026-06-11|Coolant flush and thermostat|0.00|129.00|39.95
+1017|513|703|8|39|1|2026-05-07||Timing belt inspection|0.00|129.00|14.95
+1018|513|703|5|44|4|2026-09-06|2026-09-07|Oil change and multi-point inspection|5.50|129.00|189.00
+1019|513|703|7|42|1|2026-12-16||Tire rotation and balance|1.00|129.00|79.95
+1020|514|704|14|37|1|2026-01-01||Fuel pump pressure test|0.50|129.00|79.95
+1021|515|705|24|40|3|2026-07-02||Headlight aiming and bulb set|4.00|129.00|24.95
+1022|515|705|22|39|1|2026-03-19||Pre-sale detail and safety check|4.00|129.00|279.00
+1023|516|706|10|39|4|2026-07-18|2026-07-19|Timing belt inspection|0.50|129.00|129.00
+1024|516|706|9|45|3|2025-07-22||Waiting special-order water pump|2.00|129.00|129.00
+1025|517|707|8|43|4|2026-10-03|2026-10-05|Door lock actuator RR|2.50|129.00|0.00
+1026|517|707|23|44|4|2026-11-12|2026-11-15|Headlight aiming and bulb set|1.00|129.00|79.95
+1027|517|707|11|44|4|2026-05-16|2026-05-19|Alternator noise diagnose|4.00|129.00|39.95
+1028|518|708|19|45|4|2026-03-14|2026-03-16|Brake fluid flush DOT4|1.00|129.00|39.95
+1029|518|708|1|45|1|2026-10-11||Alignment check after curb strike|4.00|129.00|189.00
+1030|518|708|1|44|1|2026-11-06||Tire rotation and balance|5.50|129.00|279.00
+1031|519|0|9|37|4|2025-12-15|2025-12-17|Pre-purchase inspection|4.00|129.00|14.95
+1032|519|709|8|39|4|2026-03-25|2026-03-28|Tire rotation and balance|2.50|129.00|39.95
+1033|519|709|19|45|4|2026-08-03|2026-08-07|Customer request: tire rotation quote|1.00|129.00|54.00
+1034|520|710|18|44|1|2026-03-15||Door lock actuator RR|2.00|129.00|0.00
+1035|521|0|26|38|2|2025-06-24||Waiting special-order water pump|1.00|129.00|0.00
+1036|521|711|19|45|2|2026-02-21||Exhaust leak repair|1.00|129.00|24.95
+1037|522|712|13|43|4|2026-10-18|2026-10-23|Exhaust leak repair|2.50|129.00|39.95
+1038|523|713|7|45|2|2026-01-08||Headlight aiming and bulb set|0.50|129.00|0.00
+1039|523|713|1|37|4|2026-05-15|2026-05-15|Spark plugs and coils|5.50|129.00|24.95
+1040|523|713|17|40|1|2026-07-22||Door lock actuator RR|0.00|129.00|279.00
+1041|524|0|20|42|4|2026-07-23|2026-07-25|Brake fluid flush DOT4|2.50|129.00|79.95
+1042|524|0|10|38|4|2025-02-19|2025-02-21|Tire rotation and balance|1.00|129.00|54.00
+1043|524|714|21|38|4|2026-05-18|2026-05-22|Wheel bearing rumble LF|1.00|129.00|39.95
+1044|525|715|7|40|1|2026-06-01||Spark plugs and coils|1.50|129.00|14.95
+1045|525|0|8|45|1|2026-05-05||Alignment check after curb strike|3.00|129.00|129.00
+1046|526|716|4|44|4|2026-08-19|2026-08-23|Pre-purchase inspection|0.50|129.00|79.95
+1047|526|716|2|43|2|2026-03-05||Alignment check after curb strike|5.50|129.00|14.95
+1048|527|718|0|42|0|2026-05-09||Wheel bearing rumble LF|0.00|129.00|24.95
+1049|527|718|3|37|1|2026-06-19||Wiper motor replacement|1.50|129.00|79.95
+1050|528|719|10|37|2|2026-04-02||Rust perforation estimate|1.50|129.00|129.00
+1051|528|719|20|43|4|2026-04-12|2026-04-15|Suspension clunk over bumps|0.50|129.00|129.00
+1052|529|720|0|39|0|2026-09-21||Power window regulator RF|0.00|129.00|0.00
+1053|530|0|1|41|2|2026-12-02||AC recharge and leak test|0.00|129.00|129.00
+1054|530|0|11|41|1|2026-06-05||Fuel pump pressure test|0.00|129.00|39.95
+1055|531|723|6|37|4|2026-10-17|2026-10-21|Spark plugs and coils|1.00|129.00|39.95
+1056|531|724|8|44|3|2026-07-28||Oil change and multi-point inspection|4.00|129.00|0.00
+1057|532|725|6|45|1|2026-09-07||Rust perforation estimate|3.00|129.00|129.00
+1058|532|725|11|41|4|2026-06-08|2026-06-13|Pre-purchase inspection|0.50|129.00|79.95
+1059|532|726|14|44|4|2026-04-05|2026-04-08|Check engine light diagnose|0.50|129.00|0.00
+1060|533|0|20|44|3|2026-10-08||Headlight aiming and bulb set|4.00|129.00|189.00
+1061|534|728|16|43|2|2026-01-04||Cabin and engine air filters|0.50|129.00|129.00
+1062|534|728|6|39|3|2025-06-28||Spark plugs and coils|1.00|129.00|24.95
+1063|534|728|14|39|4|2026-07-04|2026-07-07|Power window regulator RF|5.50|129.00|189.00
+1064|535|729|15|44|4|2026-05-07|2026-05-08|Check engine light diagnose|2.00|129.00|14.95
+1065|535|729|13|37|2|2026-08-21||Serpentine belt and tensioner|0.00|129.00|129.00
+1066|536|730|25|44|2|2026-06-16||EVAP purge solenoid code|0.50|129.00|189.00
+1067|536|730|0|45|0|2026-05-05||Alternator noise diagnose|0.00|129.00|0.00
+1068|536|730|10|45|1|2026-08-24||Door lock actuator RR|2.00|129.00|189.00
+1069|537|731|12|45|2|2026-12-24||Timing belt inspection|0.50|129.00|0.00
+1070|537|731|23|38|4|2026-01-26|2026-01-28|Transmission fluid service|1.00|129.00|279.00
+1071|537|0|0|40|0|2026-07-23||Alignment check after curb strike|0.00|129.00|0.00
+1072|538|732|8|42|2|2025-12-10||State inspection and oil change|1.00|129.00|39.95
+1073|538|732|17|38|1|2026-06-05||Wiper motor replacement|0.00|129.00|0.00
+1074|539|733|14|44|1|2026-04-20||Fleet van: charging system check|2.50|129.00|24.95
+1075|540|734|18|41|3|2026-11-13||Alignment check after curb strike|4.00|129.00|54.00
+1076|541|735|20|38|1|2025-08-28||Alternator noise diagnose|2.00|129.00|0.00
+1077|541|735|0|45|0|2025-08-23||Waiting special-order water pump|0.00|129.00|0.00
+1078|541|735|17|39|4|2026-03-17|2026-03-21|Wheel bearing rumble LF|0.50|129.00|39.95
+1079|542|736|8|38|1|2026-12-25||O2 sensor bank 1 replacement|4.00|129.00|0.00
+1080|542|736|13|43|4|2026-03-14|2026-03-18|Power window regulator RF|2.00|129.00|279.00
+1081|542|736|3|43|4|2026-12-27|2026-12-28|Tire rotation and balance|5.50|129.00|14.95
+1082|543|737|27|42|1|2026-09-13||Fleet van: charging system check|2.00|129.00|189.00
+1083|544|739|24|40|2|2026-02-21||Tire rotation and balance|2.00|129.00|0.00
+1084|545|740|5|38|4|2026-11-26|2026-11-28|Door lock actuator RR|2.00|129.00|0.00
+1085|545|740|19|43|4|2025-08-09|2025-08-11|EVAP purge solenoid code|5.50|129.00|189.00
+1086|545|740|26|37|4|2026-02-15|2026-02-17|Suspension clunk over bumps|4.00|129.00|79.95
+1087|546|741|7|42|1|2026-04-04||Power window regulator RF|0.00|129.00|54.00
+1088|547|742|2|45|4|2026-04-09|2026-04-09|Brake pulsation diagnose and pads|2.50|129.00|0.00
+1089|547|742|22|39|1|2025-06-13||Serpentine belt and tensioner|5.50|129.00|129.00
+1090|548|743|12|40|2|2026-04-24||Timing belt inspection|1.00|129.00|0.00
+1091|548|744|9|40|4|2026-08-08|2026-08-12|Alternator noise diagnose|1.00|129.00|0.00
+1092|549|0|16|37|0|2026-03-26||Brake pulsation diagnose and pads|0.00|129.00|54.00
+1093|550|746|17|43|1|2026-04-24||Pre-sale detail and safety check|5.50|129.00|39.95
+1094|550|746|15|38|4|2026-11-15|2026-11-16|Door lock actuator RR|0.00|129.00|0.00
+1095|550|746|1|41|4|2026-01-14|2026-01-15|Customer request: tire rotation quote|1.50|129.00|39.95
+1096|551|748|27|37|2|2026-03-14||Suspension clunk over bumps|1.00|129.00|24.95
+1097|551|748|11|45|4|2026-10-05|2026-10-09|Fuel pump pressure test|3.00|129.00|129.00
+1098|552|749|3|40|4|2026-01-11|2026-01-15|Check engine light diagnose|2.00|129.00|24.95
+1099|552|749|12|45|4|2026-09-16|2026-09-21|Power window regulator RF|3.00|129.00|39.95
+1100|552|749|15|39|4|2026-03-20|2026-03-21|Alignment check after curb strike|0.00|129.00|0.00
+1101|553|750|7|45|1|2026-05-15||Fuel pump pressure test|3.00|129.00|14.95
+1102|553|750|14|37|1|2026-08-28||Alternator noise diagnose|0.50|129.00|279.00
+1103|554|751|0|39|0|2026-04-02||Wheel bearing rumble LF|0.00|129.00|39.95
+1104|554|751|15|43|4|2026-04-10|2026-04-14|Serpentine belt and tensioner|2.50|129.00|129.00
+1105|554|0|20|37|2|2026-05-27||Suspension clunk over bumps|1.50|129.00|189.00
+1106|555|0|26|38|1|2026-05-19||Power window regulator RF|0.00|129.00|279.00
+1107|555|752|7|40|4|2026-12-02|2026-12-02|Brake fluid flush DOT4|1.00|129.00|39.95
+1108|555|0|11|38|1|2026-09-02||Alignment check after curb strike|5.50|129.00|129.00
+1109|556|754|0|37|0|2026-06-24||Spark plugs and coils|0.00|129.00|0.00
+1110|556|754|12|39|3|2025-10-09||Alignment check after curb strike|5.50|129.00|39.95
+1111|557|0|19|44|1|2026-07-05||Battery test and replacement|4.00|129.00|14.95
+1112|557|755|0|42|0|2026-09-27||Fleet van: charging system check|0.00|129.00|129.00
+1113|558|756|12|43|1|2026-05-21||Coolant flush and thermostat|1.00|129.00|279.00
+1114|559|757|11|44|2|2026-09-02||Transmission fluid service|2.50|129.00|279.00
+1115|559|0|18|41|4|2026-04-08|2026-04-08|Pre-purchase inspection|2.50|129.00|79.95
+1116|559|757|9|38|4|2026-09-14|2026-09-18|Alternator noise diagnose|1.00|129.00|189.00
+1117|560|758|4|43|1|2026-08-03||Spark plugs and coils|4.00|129.00|129.00
+1118|560|758|20|37|3|2026-11-01||Battery test and replacement|2.00|129.00|189.00
+1119|560|758|14|41|4|2026-10-02|2026-10-03|Check engine light diagnose|4.00|129.00|129.00
+1120|561|759|22|40|3|2026-09-15||Timing belt inspection|5.50|129.00|54.00
+1121|561|759|23|40|1|2026-01-13||Customer request: tire rotation quote|0.50|129.00|79.95
+1122|561|759|4|44|2|2026-11-28||Headlight aiming and bulb set|5.50|129.00|0.00
+1123|562|0|0|42|0|2026-08-13||Brake pulsation diagnose and pads|0.00|129.00|279.00
+1124|562|0|1|37|1|2026-05-24||Wiper motor replacement|2.00|129.00|79.95
+1125|562|760|12|37|1|2026-10-22||Coolant flush and thermostat|5.50|129.00|14.95
+1126|563|761|18|42|3|2026-08-23||Waiting special-order water pump|2.00|129.00|129.00
+1127|563|761|0|42|0|2026-12-11||Wheel bearing rumble LF|0.00|129.00|24.95
+1128|564|762|25|43|1|2026-11-01||Waiting special-order water pump|1.00|129.00|79.95
+1129|565|763|8|45|0|2026-08-28||Suspension clunk over bumps|0.00|129.00|0.00
+1130|566|765|18|44|2|2026-01-16||Fuel pump pressure test|0.50|129.00|0.00
+1131|566|765|14|37|4|2026-11-09|2026-11-11|Exhaust leak repair|2.00|129.00|39.95
+1132|566|764|25|41|1|2026-09-24||Tire rotation and balance|3.00|129.00|0.00
+1133|567|766|10|43|4|2026-03-26|2026-03-26|Rust perforation estimate|1.50|129.00|79.95
+1134|567|766|23|40|4|2025-11-01|2025-11-04|Starter intermittent no-crank|5.50|129.00|54.00
+1135|568|767|19|43|1|2026-01-19||Oil change and multi-point inspection|3.00|129.00|129.00
+1136|569|768|12|42|4|2026-10-24|2026-10-25|Brake pulsation diagnose and pads|4.00|129.00|24.95
+1137|569|0|4|42|2|2026-03-22||Starter intermittent no-crank|4.00|129.00|129.00
+1138|569|768|4|41|1|2026-06-23||Pre-purchase inspection|0.50|129.00|54.00
+1139|570|0|0|39|0|2026-07-08||Coolant flush and thermostat|0.00|129.00|129.00
+1140|571|771|25|39|4|2026-03-11|2026-03-16|Cabin and engine air filters|4.00|129.00|79.95
+1141|571|771|13|45|3|2026-10-19||Starter intermittent no-crank|5.50|129.00|79.95
+1142|572|772|1|45|4|2026-10-28|2026-10-28|Oil change and multi-point inspection|5.50|129.00|39.95
+1143|572|772|17|42|1|2026-10-14||Suspension clunk over bumps|3.00|129.00|39.95
+1144|572|772|9|39|2|2026-01-22||Spark plugs and coils|0.00|129.00|24.95
+1145|573|774|0|41|0|2026-04-03||Tire rotation and balance|0.00|129.00|0.00
+1146|573|774|23|41|1|2025-07-16||Tire rotation and balance|2.00|129.00|0.00
+1147|574|775|22|43|3|2026-05-11||Suspension clunk over bumps|3.00|129.00|189.00
+1148|574|775|0|37|0|2026-07-25||Wheel bearing rumble LF|0.00|129.00|0.00
+1149|575|776|24|37|4|2026-05-28|2026-05-28|State inspection and oil change|3.00|129.00|54.00
+1150|575|776|4|42|4|2026-06-23|2026-06-23|Rust perforation estimate|1.00|129.00|39.95
+1151|576|777|9|44|2|2025-08-13||Wiper motor replacement|4.00|129.00|0.00
+1152|576|777|25|38|4|2026-10-07|2026-10-11|Battery test and replacement|2.50|129.00|14.95
+1153|576|777|1|41|4|2026-11-08|2026-11-10|Starter intermittent no-crank|0.00|129.00|0.00
+1154|577|778|11|39|4|2026-12-17|2026-12-19|Serpentine belt and tensioner|2.00|129.00|14.95
+1155|577|778|7|37|1|2025-09-07||Wheel bearing rumble LF|0.00|129.00|14.95
+1156|578|779|2|37|1|2026-04-07||Suspension clunk over bumps|0.50|129.00|54.00
+1157|578|779|6|38|3|2026-03-23||O2 sensor bank 1 replacement|2.00|129.00|14.95
+1158|578|779|8|45|1|2025-06-18||Suspension clunk over bumps|2.50|129.00|79.95
+1159|579|0|26|43|1|2026-02-16||Timing belt inspection|5.50|129.00|14.95
+1160|579|781|0|41|0|2026-02-13||Serpentine belt and tensioner|0.00|129.00|129.00
+1161|580|782|15|43|3|2026-06-04||Brake pulsation diagnose and pads|2.00|129.00|279.00
+1162|580|782|14|37|2|2026-02-02||Wiper motor replacement|0.50|129.00|0.00
+1163|581|783|1|37|1|2026-02-11||Tire rotation and balance|0.00|129.00|279.00
+1164|582|784|0|39|0|2025-01-09||Headlight aiming and bulb set|0.00|129.00|24.95
+1165|582|784|24|41|4|2025-09-10|2025-09-10|Differential fluid service|0.50|129.00|54.00
+1166|582|0|0|44|0|2026-02-18||Battery test and replacement|0.00|129.00|79.95
+1167|583|785|5|39|2|2026-03-18||Radiator hose seepage|0.50|129.00|39.95
+1168|583|0|26|41|1|2026-08-06||Spark plugs and coils|1.00|129.00|14.95
+1169|584|786|18|37|4|2025-01-02|2025-01-06|Timing belt inspection|3.00|129.00|0.00
+1170|584|786|8|42|1|2025-07-19||Tire rotation and balance|0.00|129.00|129.00
+1171|585|787|25|37|4|2026-12-07|2026-12-09|State inspection and oil change|0.50|129.00|14.95
+1172|585|787|11|43|4|2026-04-04|2026-04-04|Waiting special-order water pump|1.50|129.00|279.00
+1173|586|0|8|38|3|2026-11-03||Brake fluid flush DOT4|3.00|129.00|129.00
+1174|587|789|1|43|1|2026-10-28||Door lock actuator RR|5.50|129.00|0.00
+1175|587|789|0|40|0|2026-01-03||Tire rotation and balance|0.00|129.00|0.00
+1176|587|789|0|40|0|2026-09-21||Door lock actuator RR|0.00|129.00|0.00
+1177|588|790|0|45|0|2025-11-28||Waiting special-order water pump|0.00|129.00|79.95
+1178|589|791|0|40|0|2026-07-01||EVAP purge solenoid code|0.00|129.00|0.00
+1179|589|792|26|42|2|2026-10-11||Pre-purchase inspection|3.00|129.00|129.00
+1180|590|793|11|40|0|2025-09-04||Starter intermittent no-crank|0.00|129.00|0.00
+1181|591|794|21|44|4|2026-08-22|2026-08-26|Rust perforation estimate|0.50|129.00|0.00
+1182|591|795|0|38|0|2025-06-13||Transmission fluid service|0.00|129.00|0.00
+1183|591|795|0|37|0|2026-10-05||Alignment check after curb strike|0.00|129.00|79.95
+1184|592|796|20|43|2|2026-05-03||Fleet van: charging system check|4.00|129.00|0.00
+1185|592|796|0|38|0|2026-01-15||Battery test and replacement|0.00|129.00|14.95
+1186|592|796|22|42|1|2026-03-24||Headlight aiming and bulb set|1.50|129.00|14.95
+1187|593|797|4|43|2|2026-06-05||Oil change and multi-point inspection|0.00|129.00|14.95
+1188|594|798|6|45|4|2026-07-13|2026-07-17|Rust perforation estimate|5.50|129.00|0.00
+1189|595|799|16|39|1|2026-08-23||Brake pulsation diagnose and pads|0.00|129.00|24.95
+1190|595|799|0|38|0|2025-06-17||Waiting special-order water pump|0.00|129.00|14.95
+1191|595|799|22|44|2|2026-04-24||Exhaust leak repair|5.50|129.00|0.00
+1192|596|800|26|40|4|2026-03-02|2026-03-02|Check engine light diagnose|3.00|129.00|54.00
+1193|596|800|22|44|3|2026-09-09||Wheel bearing rumble LF|5.50|129.00|54.00
+1194|597|0|12|43|4|2026-10-13|2026-10-16|Customer request: tire rotation quote|5.50|129.00|129.00
+1195|597|801|24|45|2|2025-02-02||Pre-purchase inspection|1.50|129.00|0.00
+1196|597|801|16|45|4|2026-04-15|2026-04-16|O2 sensor bank 1 replacement|5.50|129.00|39.95
+1197|598|802|2|45|3|2026-04-03||Customer request: tire rotation quote|1.50|129.00|189.00
+1198|598|802|16|44|4|2026-01-14|2026-01-17|Pre-purchase inspection|0.50|129.00|54.00
+1199|598|802|18|44|1|2026-12-28||Tire rotation and balance|2.00|129.00|0.00
+1200|599|803|24|42|4|2026-04-11|2026-04-12|Waiting special-order water pump|1.00|129.00|129.00
+1201|600|804|17|43|1|2026-04-27||Spark plugs and coils|5.50|129.00|54.00
+1202|601|0|25|37|1|2026-07-19||Pre-purchase inspection|0.50|129.00|0.00
+1203|601|806|0|42|0|2026-12-24||Pre-purchase inspection|0.00|129.00|0.00
+1204|602|807|0|37|0|2026-02-08||Customer request: tire rotation quote|0.00|129.00|54.00
+1205|602|808|24|45|4|2026-02-11|2026-02-16|Brake pulsation diagnose and pads|5.50|129.00|189.00
+1206|602|808|9|45|4|2025-03-03|2025-03-07|AC recharge and leak test|5.50|129.00|54.00
+1207|603|809|24|38|3|2026-10-28||Brake fluid flush DOT4|1.00|129.00|14.95
+1208|603|809|14|45|4|2026-12-25|2026-12-25|Brake fluid flush DOT4|4.00|129.00|0.00
+1209|604|0|20|39|1|2026-04-15||Check engine light diagnose|0.50|129.00|189.00
+1210|605|811|13|43|4|2026-08-26|2026-08-26|Rust perforation estimate|3.00|129.00|279.00
+1211|605|0|7|45|3|2026-09-21||Door lock actuator RR|1.50|129.00|24.95
+1212|606|812|4|45|1|2026-06-10||Timing belt inspection|3.00|129.00|24.95
+1213|606|812|0|43|0|2026-12-17||Headlight aiming and bulb set|0.00|129.00|39.95
+1214|607|813|0|44|0|2026-04-11||Transmission fluid service|0.00|129.00|0.00
+1215|607|813|23|40|2|2026-09-02||Rust perforation estimate|1.00|129.00|129.00
+1216|607|813|16|37|4|2025-09-07|2025-09-10|Wiper motor replacement|2.50|129.00|189.00
+1217|608|0|0|42|0|2025-09-19||Timing belt inspection|0.00|129.00|39.95
+1218|608|814|15|38|3|2026-10-14||Cabin and engine air filters|2.00|129.00|54.00
+1219|609|815|0|41|0|2025-05-15||Suspension clunk over bumps|0.00|129.00|189.00
+1220|610|817|26|42|4|2026-07-07|2026-07-07|O2 sensor bank 1 replacement|0.50|129.00|54.00
+1221|610|0|17|42|2|2026-04-01||Waiting special-order water pump|2.00|129.00|14.95
+1222|610|816|24|43|1|2026-10-18||Customer request: tire rotation quote|0.50|129.00|0.00
+1223|611|818|10|43|4|2026-12-09|2026-12-13|Check engine light diagnose|0.00|129.00|0.00
+1224|612|820|20|44|3|2026-03-10||Cabin and engine air filters|4.00|129.00|79.95
+1225|613|821|0|45|0|2026-05-15||Oil change and multi-point inspection|0.00|129.00|54.00
+1226|613|821|0|39|0|2025-04-21||Tire rotation and balance|0.00|129.00|0.00
+1227|614|822|23|43|3|2026-03-12||Check engine light diagnose|4.00|129.00|189.00
+1228|614|822|15|40|2|2026-10-28||Battery test and replacement|3.00|129.00|14.95
+1229|614|822|9|38|4|2026-09-12|2026-09-15|Radiator hose seepage|2.50|129.00|79.95
+1230|615|823|8|39|2|2026-08-09||O2 sensor bank 1 replacement|1.00|129.00|0.00
+1231|615|823|16|44|3|2026-12-16||AC recharge and leak test|4.00|129.00|279.00
+1232|615|0|20|45|4|2026-06-01|2026-06-04|Customer request: tire rotation quote|4.00|129.00|129.00
+1233|616|825|12|44|4|2026-01-05|2026-01-05|Radiator hose seepage|4.00|129.00|39.95
+1234|616|824|1|41|4|2026-07-02|2026-07-06|State inspection and oil change|2.50|129.00|39.95
+1235|617|0|0|40|0|2026-07-18||Door lock actuator RR|0.00|129.00|0.00
+1236|618|827|0|39|0|2026-08-13||Pre-purchase inspection|0.00|129.00|279.00
+1237|618|827|0|43|0|2026-11-09||AC recharge and leak test|0.00|129.00|0.00
+1238|619|828|22|37|1|2026-09-12||Tire rotation and balance|0.50|129.00|54.00
+1239|619|828|27|40|4|2026-03-15|2026-03-19|Coolant flush and thermostat|5.50|129.00|189.00
+1240|619|828|0|45|0|2026-03-27||Door lock actuator RR|0.00|129.00|0.00
+1241|620|829|25|38|1|2026-03-16||Brake pulsation diagnose and pads|0.50|129.00|279.00
+1242|621|831|10|43|2|2026-04-02||Differential fluid service|0.00|129.00|0.00
+1243|622|833|18|38|1|2026-02-14||Customer request: tire rotation quote|1.50|129.00|189.00
+1244|623|834|3|45|1|2026-09-11||Tire rotation and balance|2.00|129.00|39.95
+1245|623|834|12|45|4|2026-10-20|2026-10-25|Pre-purchase inspection|3.00|129.00|279.00
+1246|623|834|6|41|3|2026-09-01||Oil change and multi-point inspection|1.00|129.00|0.00
+1247|624|835|16|45|3|2026-02-19||Oil change and multi-point inspection|4.00|129.00|39.95
+1248|624|835|17|38|4|2026-02-13|2026-02-17|Fuel pump pressure test|2.00|129.00|54.00
+1249|624|0|1|37|2|2026-06-13||Headlight aiming and bulb set|5.50|129.00|14.95
+1250|625|836|24|41|3|2026-06-03||Starter intermittent no-crank|5.50|129.00|39.95
+1251|625|836|4|41|1|2026-07-18||Alignment check after curb strike|1.50|129.00|14.95
+1252|626|838|21|45|1|2026-11-24||Timing belt inspection|2.50|129.00|39.95
+1253|626|838|25|40|1|2026-10-06||Rust perforation estimate|1.00|129.00|279.00
+1254|627|839|9|42|2|2026-07-04||Rust perforation estimate|0.50|129.00|14.95
+1255|627|839|6|38|1|2026-01-18||Transmission fluid service|2.50|129.00|79.95
+1256|627|839|7|45|3|2026-03-07||Radiator hose seepage|1.00|129.00|39.95
+1257|628|840|11|43|0|2026-02-03||Pre-sale detail and safety check|0.00|129.00|0.00
+1258|629|841|0|43|0|2026-07-26||Battery test and replacement|0.00|129.00|0.00
+1259|629|841|20|45|1|2025-02-02||Coolant flush and thermostat|2.00|129.00|24.95
+1260|629|841|3|41|1|2026-10-22||Transmission fluid service|2.50|129.00|189.00
+1261|630|842|13|38|4|2025-03-03|2025-03-04|Timing belt inspection|4.00|129.00|279.00
+1262|630|842|0|42|0|2026-04-19||AC recharge and leak test|0.00|129.00|0.00
+1263|630|842|2|39|1|2026-12-28||AC recharge and leak test|0.50|129.00|0.00
+1264|631|843|15|40|1|2025-06-13||Wiper motor replacement|0.00|129.00|0.00
+1265|632|844|16|41|3|2026-07-10||Brake fluid flush DOT4|4.00|129.00|79.95
+1266|633|845|7|40|3|2026-05-23||Headlight aiming and bulb set|0.00|129.00|279.00
+1267|633|845|18|41|4|2026-03-01|2026-03-04|Alignment check after curb strike|1.50|129.00|79.95
+1268|634|846|22|42|4|2026-03-25|2026-03-28|Brake fluid flush DOT4|2.00|129.00|24.95
+1269|634|846|6|45|4|2026-10-14|2026-10-17|Starter intermittent no-crank|1.00|129.00|279.00
+1270|634|846|23|43|4|2026-09-03|2026-09-06|Wheel bearing rumble LF|1.50|129.00|279.00
+1271|635|847|12|45|4|2026-10-11|2026-10-14|Battery test and replacement|4.00|129.00|279.00
+1272|635|847|11|42|3|2026-11-23||Oil change and multi-point inspection|1.00|129.00|129.00
+1273|635|847|10|43|1|2026-12-03||Serpentine belt and tensioner|2.50|129.00|24.95
+1274|636|848|0|37|0|2026-02-11||Customer request: tire rotation quote|0.00|129.00|79.95
+1275|636|0|9|38|2|2026-09-11||Rust perforation estimate|0.50|129.00|24.95
+1276|636|848|8|44|2|2026-04-21||Rust perforation estimate|4.00|129.00|54.00
+1277|637|849|23|45|1|2025-09-11||Door lock actuator RR|5.50|129.00|39.95
+1278|637|849|27|45|1|2026-03-05||Wheel bearing rumble LF|0.00|129.00|0.00
+1279|637|0|0|37|0|2026-08-21||Check engine light diagnose|0.00|129.00|0.00
+1280|638|850|7|39|3|2026-09-02||Pre-purchase inspection|3.00|129.00|54.00
+1281|639|851|4|37|4|2026-09-16|2026-09-17|Starter intermittent no-crank|3.00|129.00|39.95
+1282|639|851|0|40|0|2026-09-16||Customer request: tire rotation quote|0.00|129.00|79.95
+1283|639|851|23|39|3|2026-08-11||Waiting special-order water pump|1.00|129.00|24.95
+1284|640|0|22|37|1|2026-11-28||Waiting special-order water pump|2.50|129.00|0.00
+1285|640|852|4|43|1|2026-05-18||Exhaust leak repair|1.50|129.00|0.00
+1286|640|852|0|38|0|2026-08-03||Exhaust leak repair|0.00|129.00|0.00
+1287|641|0|9|45|3|2026-11-17||Rust perforation estimate|1.50|129.00|54.00
+1288|642|854|12|44|1|2025-12-22||State inspection and oil change|2.50|129.00|24.95
+1289|642|854|1|43|4|2026-12-14|2026-12-15|Pre-purchase inspection|0.00|129.00|54.00
+1290|643|855|9|38|4|2025-12-09|2025-12-09|Customer request: tire rotation quote|5.50|129.00|129.00
+1291|643|855|19|37|3|2026-04-09||Waiting special-order water pump|0.00|129.00|189.00
+1292|644|856|24|45|2|2026-10-14||Power window regulator RF|2.00|129.00|0.00
+1293|644|0|13|43|2|2025-03-27||Alternator noise diagnose|2.50|129.00|0.00
+1294|645|857|15|38|1|2026-01-01||Check engine light diagnose|0.50|129.00|24.95
+1295|645|857|4|39|1|2025-12-04||Wheel bearing rumble LF|0.00|129.00|24.95
+1296|646|858|0|45|0|2026-05-13||Wheel bearing rumble LF|0.00|129.00|0.00
+1297|647|860|5|39|1|2026-02-05||Pre-purchase inspection|5.50|129.00|79.95
+1298|648|862|10|39|1|2026-09-14||Suspension clunk over bumps|0.50|129.00|39.95
+1299|649|863|0|37|0|2026-11-04||Timing belt inspection|0.00|129.00|0.00
+1300|649|863|1|40|4|2026-05-08|2026-05-10|Radiator hose seepage|5.50|129.00|14.95
+1301|649|863|16|43|4|2025-09-21|2025-09-23|Timing belt inspection|1.50|129.00|79.95
+1302|650|864|11|40|4|2026-02-17|2026-02-21|Fuel pump pressure test|2.00|129.00|189.00
+1303|650|864|10|38|1|2025-05-24||Waiting special-order water pump|2.00|129.00|14.95
+1304|650|864|0|45|0|2026-10-16||Power window regulator RF|0.00|129.00|0.00
+1305|651|865|25|37|0|2025-03-01||Suspension clunk over bumps|0.00|129.00|129.00
+1306|651|0|16|43|4|2026-03-07|2026-03-09|Wiper motor replacement|5.50|129.00|14.95
+1307|652|866|22|45|3|2026-09-05||Battery test and replacement|3.00|129.00|24.95
+1308|652|866|23|43|4|2026-02-20|2026-02-22|Power window regulator RF|0.00|129.00|24.95
+1309|653|867|15|38|4|2026-02-08|2026-02-13|Headlight aiming and bulb set|0.00|129.00|14.95
+1310|653|0|23|45|4|2026-01-17|2026-01-21|Cabin and engine air filters|3.00|129.00|0.00
+1311|654|868|2|44|4|2026-02-04|2026-02-04|Brake pulsation diagnose and pads|2.50|129.00|54.00
+1312|654|868|17|44|4|2026-01-26|2026-01-27|EVAP purge solenoid code|1.00|129.00|39.95
+1313|654|868|1|42|4|2026-03-05|2026-03-05|State inspection and oil change|2.50|129.00|129.00
+1314|655|869|4|40|1|2026-04-26||Fuel pump pressure test|2.50|129.00|279.00
+1315|656|870|10|39|4|2026-06-04|2026-06-09|Alignment check after curb strike|1.00|129.00|54.00
+1316|656|870|22|45|1|2026-07-27||Oil change and multi-point inspection|0.00|129.00|0.00
+1317|657|872|20|41|1|2025-12-27||Suspension clunk over bumps|5.50|129.00|0.00
+1318|657|872|14|41|3|2026-11-22||Coolant flush and thermostat|1.00|129.00|14.95
+1319|657|872|4|37|1|2026-09-24||Headlight aiming and bulb set|4.00|129.00|129.00
+1320|658|873|15|42|2|2026-08-18||Serpentine belt and tensioner|0.50|129.00|279.00
+1321|659|876|14|39|2|2026-01-12||Timing belt inspection|2.00|129.00|54.00
+1322|659|875|7|40|2|2026-01-03||Pre-sale detail and safety check|1.50|129.00|189.00
+1323|660|0|18|37|1|2026-05-22||Cabin and engine air filters|1.00|129.00|79.95
+1324|660|877|20|42|1|2026-08-20||Wiper motor replacement|5.50|129.00|129.00
+1325|661|879|21|38|4|2026-01-20|2026-01-22|Brake fluid flush DOT4|0.50|129.00|0.00
+1326|662|881|1|42|3|2026-06-17||Fleet van: charging system check|1.00|129.00|129.00
+1327|662|881|6|40|4|2026-08-19|2026-08-19|Customer request: tire rotation quote|1.00|129.00|279.00
+1328|662|881|12|45|3|2025-06-23||Oil change and multi-point inspection|0.50|129.00|189.00
+1329|663|883|23|43|4|2026-10-03|2026-10-03|EVAP purge solenoid code|5.50|129.00|0.00
+1330|663|882|24|40|4|2026-07-18|2026-07-23|Check engine light diagnose|5.50|129.00|279.00
+1331|663|0|20|39|4|2025-10-26|2025-10-28|Suspension clunk over bumps|4.00|129.00|79.95
+1332|664|884|22|44|1|2026-03-28||Check engine light diagnose|4.00|129.00|79.95
+1333|664|884|0|45|0|2026-11-03||State inspection and oil change|0.00|129.00|0.00
+1334|665|0|3|42|1|2026-06-11||Alignment check after curb strike|3.00|129.00|189.00
+1335|665|885|19|44|0|2026-01-19||Tire rotation and balance|0.00|129.00|0.00
+1336|665|885|4|44|1|2025-04-05||Exhaust leak repair|0.50|129.00|279.00
+1337|666|0|17|43|4|2026-11-22|2026-11-25|Suspension clunk over bumps|5.50|129.00|39.95
+1338|666|886|0|43|0|2026-11-05||Pre-purchase inspection|0.00|129.00|0.00
+1339|667|887|19|45|4|2026-01-20|2026-01-20|Cabin and engine air filters|0.00|129.00|79.95
+1340|668|888|21|43|4|2026-04-19|2026-04-21|Brake fluid flush DOT4|1.00|129.00|54.00
+1341|668|888|20|42|1|2026-06-05||Headlight aiming and bulb set|0.00|129.00|189.00
+1342|668|888|6|41|4|2025-04-27|2025-04-28|Coolant flush and thermostat|2.50|129.00|39.95
+1343|669|890|18|40|1|2025-06-16||Starter intermittent no-crank|1.50|129.00|24.95
+1344|669|890|19|42|4|2025-04-25|2025-04-26|Headlight aiming and bulb set|2.00|129.00|79.95
+1345|670|891|3|40|4|2026-03-27|2026-03-28|Oil change and multi-point inspection|1.50|129.00|279.00
+1346|670|891|24|37|3|2026-01-12||Brake fluid flush DOT4|5.50|129.00|279.00
+1347|670|891|0|45|0|2026-08-04||Coolant flush and thermostat|0.00|129.00|189.00
+1348|671|892|26|39|3|2026-09-15||Battery test and replacement|1.00|129.00|189.00
+1349|671|892|0|45|0|2026-11-06||Check engine light diagnose|0.00|129.00|0.00
+1350|672|893|4|38|1|2025-04-28||Pre-purchase inspection|5.50|129.00|39.95
+1351|672|893|27|40|4|2026-02-23|2026-02-26|Wiper motor replacement|1.50|129.00|39.95
+1352|672|893|16|41|4|2026-06-07|2026-06-11|Timing belt inspection|5.50|129.00|0.00
+1353|673|894|19|42|2|2026-03-01||Exhaust leak repair|1.00|129.00|0.00
+1354|673|894|14|44|3|2026-02-11||Door lock actuator RR|1.50|129.00|0.00
+1355|674|895|0|37|0|2026-12-23||Tire rotation and balance|0.00|129.00|129.00
+1356|674|895|0|42|0|2026-08-18||Transmission fluid service|0.00|129.00|39.95
+1357|675|896|4|45|3|2026-03-01||Fleet van: charging system check|0.00|129.00|0.00
+1358|675|896|20|41|1|2026-06-06||Pre-sale detail and safety check|0.00|129.00|129.00
+1359|676|0|13|41|4|2026-08-08|2026-08-10|State inspection and oil change|2.00|129.00|279.00
+1360|676|897|7|42|4|2026-03-19|2026-03-21|Check engine light diagnose|1.50|129.00|14.95
+1361|677|899|12|42|2|2026-01-28||Wiper motor replacement|0.50|129.00|189.00
+1362|677|899|7|39|1|2026-01-09||EVAP purge solenoid code|1.50|129.00|39.95
+1363|677|899|18|38|1|2026-08-13||Alternator noise diagnose|2.50|129.00|79.95
+1364|678|900|21|43|4|2026-05-01|2026-05-05|Brake fluid flush DOT4|0.00|129.00|39.95
+1365|678|900|13|45|4|2025-07-04|2025-07-07|Starter intermittent no-crank|3.00|129.00|129.00
+1366|678|900|23|44|4|2026-03-02|2026-03-02|EVAP purge solenoid code|4.00|129.00|39.95
+1367|679|901|23|42|2|2026-12-17||Serpentine belt and tensioner|5.50|129.00|54.00
+1368|680|902|3|42|2|2026-08-04||Fleet van: charging system check|0.50|129.00|24.95
+1369|680|903|27|37|1|2025-03-04||Alignment check after curb strike|2.50|129.00|39.95
+1370|680|903|23|45|1|2026-06-02||Transmission fluid service|1.50|129.00|24.95
+1371|681|904|0|38|0|2026-06-26||O2 sensor bank 1 replacement|0.00|129.00|54.00
+1372|681|904|4|39|4|2025-06-07|2025-06-09|Headlight aiming and bulb set|5.50|129.00|24.95
+1373|682|905|13|44|1|2026-05-24||Starter intermittent no-crank|4.00|129.00|54.00
+1374|682|905|21|42|2|2026-10-08||Radiator hose seepage|1.00|129.00|0.00
+1375|683|0|0|45|0|2026-10-16||Power window regulator RF|0.00|129.00|189.00
+1376|683|906|0|44|0|2026-12-10||Serpentine belt and tensioner|0.00|129.00|0.00
+1377|683|906|11|45|4|2026-05-03|2026-05-06|Wiper motor replacement|3.00|129.00|279.00
+1378|684|907|0|42|0|2026-05-03||EVAP purge solenoid code|0.00|129.00|0.00
+1379|685|908|25|44|4|2026-09-15|2026-09-18|Pre-sale detail and safety check|0.00|129.00|14.95
+1380|685|0|14|44|4|2026-08-13|2026-08-18|Pre-sale detail and safety check|0.00|129.00|279.00
+1381|686|909|1|43|1|2026-09-17||Transmission fluid service|3.00|129.00|39.95
+1382|686|909|5|45|1|2026-04-22||Pre-sale detail and safety check|0.00|129.00|129.00
+1383|687|911|0|42|0|2026-12-18||AC recharge and leak test|0.00|129.00|24.95
+1384|687|911|0|42|0|2026-07-11||Customer request: tire rotation quote|0.00|129.00|0.00
+1385|687|911|0|43|0|2026-04-10||Tire rotation and balance|0.00|129.00|0.00
+1386|688|912|4|45|2|2026-07-19||Customer request: tire rotation quote|2.50|129.00|14.95
+1387|689|0|21|45|1|2025-11-22||Coolant flush and thermostat|4.00|129.00|14.95
+1388|689|913|9|45|4|2026-02-15|2026-02-16|Tire rotation and balance|1.00|129.00|54.00
+1389|689|913|27|45|4|2026-11-01|2026-11-03|Differential fluid service|0.50|129.00|0.00
+1390|690|914|23|39|2|2026-10-01||Check engine light diagnose|5.50|129.00|0.00
+1391|690|914|16|41|2|2026-11-01||Check engine light diagnose|3.00|129.00|0.00
+1392|691|915|4|40|4|2026-07-20|2026-07-23|O2 sensor bank 1 replacement|2.00|129.00|39.95
+1393|692|916|0|37|0|2026-05-17||Fleet van: charging system check|0.00|129.00|0.00
+1394|693|917|3|39|4|2025-08-03|2025-08-06|Customer request: tire rotation quote|2.50|129.00|14.95
+1395|694|918|0|38|0|2026-05-08||Brake fluid flush DOT4|0.00|129.00|0.00
+1396|695|919|18|39|4|2026-09-11|2026-09-14|Brake fluid flush DOT4|4.00|129.00|14.95
+1397|695|919|17|40|1|2026-06-07||Wheel bearing rumble LF|0.00|129.00|54.00
+1398|695|919|26|40|4|2026-08-06|2026-08-06|Differential fluid service|3.00|129.00|54.00
+1399|696|921|9|39|1|2026-06-28||Check engine light diagnose|1.00|129.00|39.95
+1400|696|921|20|37|1|2026-09-27||Rust perforation estimate|4.00|129.00|0.00
+1401|697|922|23|40|4|2026-03-08|2026-03-11|Fuel pump pressure test|2.00|129.00|129.00
+1402|697|922|1|43|2|2026-08-13||Customer request: tire rotation quote|5.50|129.00|0.00
+1403|697|922|26|39|0|2025-05-08||Alternator noise diagnose|0.00|129.00|0.00
+1404|698|0|22|37|2|2026-02-05||O2 sensor bank 1 replacement|4.00|129.00|24.95
+1405|699|924|5|40|4|2026-09-14|2026-09-16|Alternator noise diagnose|3.00|129.00|279.00
+1406|699|924|26|42|1|2026-12-26||Timing belt inspection|2.00|129.00|39.95
+1407|700|925|18|40|4|2026-04-02|2026-04-04|Battery test and replacement|0.50|129.00|79.95
+1408|700|925|8|43|4|2026-12-23|2026-12-28|Alternator noise diagnose|0.50|129.00|39.95
+1409|700|925|15|38|4|2026-09-13|2026-09-13|Wheel bearing rumble LF|3.00|129.00|14.95
+1410|701|0|11|40|1|2026-08-07||Exhaust leak repair|5.50|129.00|54.00
+1411|702|927|17|38|3|2026-12-20||Fleet van: charging system check|1.50|129.00|189.00
+1412|703|928|13|41|3|2026-01-16||Check engine light diagnose|5.50|129.00|189.00
+1413|704|929|0|40|0|2026-06-08||Pre-purchase inspection|0.00|129.00|0.00
+1414|704|929|5|37|0|2026-08-08||Waiting special-order water pump|0.00|129.00|0.00
+1415|705|930|27|40|4|2026-05-12|2026-05-14|Alignment check after curb strike|2.00|129.00|14.95
+1416|705|930|25|43|2|2026-11-18||Starter intermittent no-crank|5.50|129.00|54.00
+1417|706|0|27|37|4|2026-10-03|2026-10-04|Alignment check after curb strike|4.00|129.00|14.95
+1418|706|931|19|39|4|2026-09-03|2026-09-06|Wiper motor replacement|2.50|129.00|79.95
+1419|707|932|5|45|2|2026-09-16||O2 sensor bank 1 replacement|5.50|129.00|0.00
+1420|707|932|0|44|0|2026-01-19||Radiator hose seepage|0.00|129.00|129.00
+1421|708|933|8|41|1|2026-12-01||Check engine light diagnose|3.00|129.00|39.95
+1422|709|934|0|37|0|2026-05-19||Wheel bearing rumble LF|0.00|129.00|14.95
+1423|709|0|9|38|4|2026-12-14|2026-12-14|Exhaust leak repair|1.50|129.00|129.00
+1424|710|935|12|37|1|2026-11-11||Brake fluid flush DOT4|1.50|129.00|279.00
+1425|710|935|18|44|3|2026-04-06||Pre-purchase inspection|4.00|129.00|129.00
+1426|710|935|9|40|1|2026-10-15||Wheel bearing rumble LF|4.00|129.00|24.95
+1427|711|936|0|44|0|2026-11-10||Brake fluid flush DOT4|0.00|129.00|129.00
+1428|711|936|18|45|4|2026-04-04|2026-04-07|O2 sensor bank 1 replacement|1.50|129.00|14.95
+1429|711|936|6|40|1|2026-12-04||Radiator hose seepage|5.50|129.00|279.00
+1430|712|937|2|37|1|2026-07-01||Check engine light diagnose|5.50|129.00|189.00
+1431|713|938|0|40|0|2026-04-04||Exhaust leak repair|0.00|129.00|0.00
+1432|714|939|22|43|3|2026-02-27||Customer request: tire rotation quote|1.00|129.00|54.00
+1433|714|939|0|37|0|2026-11-12||Brake pulsation diagnose and pads|0.00|129.00|129.00
+1434|715|940|0|42|0|2026-12-13||Pre-sale detail and safety check|0.00|129.00|39.95
+1435|715|940|19|40|4|2025-09-18|2025-09-22|Fleet van: charging system check|5.50|129.00|39.95
+1436|716|941|1|44|4|2026-06-11|2026-06-14|Fuel pump pressure test|5.50|129.00|54.00
+1437|716|941|5|43|0|2026-11-13||Brake pulsation diagnose and pads|0.00|129.00|0.00
+1438|717|942|11|40|3|2026-09-24||Exhaust leak repair|2.00|129.00|39.95
+1439|717|942|4|45|1|2026-11-02||Exhaust leak repair|3.00|129.00|129.00
+1440|718|943|2|41|1|2026-02-22||Pre-purchase inspection|1.50|129.00|24.95
+1441|719|945|7|41|2|2026-10-18||AC recharge and leak test|2.00|129.00|0.00
+1442|720|946|13|37|4|2026-10-01|2026-10-05|O2 sensor bank 1 replacement|2.00|129.00|0.00
+1443|720|946|1|41|4|2026-05-22|2026-05-22|Customer request: tire rotation quote|0.50|129.00|279.00
+1444|721|948|3|38|4|2026-01-14|2026-01-14|Pre-sale detail and safety check|4.00|129.00|189.00
+1445|721|947|13|45|3|2025-07-16||Suspension clunk over bumps|5.50|129.00|129.00
+1446|721|0|16|37|4|2026-08-27|2026-08-28|Check engine light diagnose|1.00|129.00|54.00
+1447|722|949|20|42|4|2026-05-28|2026-05-28|Rust perforation estimate|1.00|129.00|24.95
+1448|722|950|5|40|1|2026-02-13||Battery test and replacement|2.00|129.00|24.95
+1449|723|951|2|38|1|2025-02-13||O2 sensor bank 1 replacement|0.50|129.00|0.00
+1450|723|951|0|45|0|2026-03-21||Rust perforation estimate|0.00|129.00|0.00
+1451|723|0|8|43|1|2026-11-12||Wiper motor replacement|2.00|129.00|24.95
+1452|724|952|8|40|3|2025-10-24||Alignment check after curb strike|0.50|129.00|129.00
+1453|724|952|0|38|0|2026-04-13||Wiper motor replacement|0.00|129.00|0.00
+1454|725|0|14|41|1|2026-05-16||Pre-purchase inspection|5.50|129.00|129.00
+1455|726|954|15|44|2|2026-08-19||Coolant flush and thermostat|4.00|129.00|79.95
+1456|726|954|14|42|2|2026-06-23||O2 sensor bank 1 replacement|1.50|129.00|0.00
+1457|726|954|11|37|4|2026-12-24|2026-12-25|Exhaust leak repair|3.00|129.00|279.00
+1458|727|955|25|45|4|2026-06-19|2026-06-20|Headlight aiming and bulb set|1.50|129.00|279.00
+1459|727|956|22|38|1|2026-06-05||Tire rotation and balance|0.00|129.00|14.95
+1460|728|957|0|39|0|2026-09-21||Wheel bearing rumble LF|0.00|129.00|129.00
+1461|728|957|10|42|1|2026-05-03||Headlight aiming and bulb set|1.00|129.00|39.95
+1462|729|958|18|37|2|2026-08-16||Brake pulsation diagnose and pads|0.50|129.00|54.00
+1463|730|959|12|41|2|2026-10-17||Brake fluid flush DOT4|4.00|129.00|129.00
+1464|731|960|0|37|0|2026-01-04||Exhaust leak repair|0.00|129.00|0.00
+1465|731|960|0|38|0|2026-05-10||Starter intermittent no-crank|0.00|129.00|39.95
+1466|732|961|9|43|4|2026-09-11|2026-09-13|Brake fluid flush DOT4|1.50|129.00|14.95
+1467|732|961|14|38|4|2026-08-25|2026-08-26|Starter intermittent no-crank|0.00|129.00|189.00
+1468|733|962|21|38|3|2026-10-09||Customer request: tire rotation quote|0.00|129.00|54.00
+1469|734|963|13|39|4|2026-09-23|2026-09-24|Cabin and engine air filters|5.50|129.00|39.95
+1470|734|963|11|40|1|2026-11-25||Cabin and engine air filters|0.00|129.00|0.00
+1471|735|0|23|37|0|2026-04-26||AC recharge and leak test|0.00|129.00|24.95
+1472|736|965|13|39|2|2026-09-09||Brake pulsation diagnose and pads|0.00|129.00|189.00
+1473|737|966|12|38|2|2026-04-01||Coolant flush and thermostat|5.50|129.00|0.00
+1474|737|966|20|37|1|2026-10-08||Alternator noise diagnose|5.50|129.00|0.00
+1475|737|966|8|39|2|2026-09-16||Suspension clunk over bumps|1.00|129.00|189.00
+1476|738|967|4|40|1|2025-05-11||Check engine light diagnose|0.50|129.00|79.95
+1477|738|967|0|42|0|2026-02-05||Brake pulsation diagnose and pads|0.00|129.00|14.95
+1478|739|968|27|41|4|2025-04-01|2025-04-02|Brake fluid flush DOT4|2.50|129.00|14.95
+1479|739|968|22|38|1|2026-07-04||Differential fluid service|0.50|129.00|54.00
+1480|740|969|10|43|1|2026-05-14||Wiper motor replacement|2.50|129.00|54.00
+1481|741|970|4|41|2|2026-01-17||Serpentine belt and tensioner|3.00|129.00|0.00
+1482|742|971|25|37|1|2025-04-06||Power window regulator RF|0.50|129.00|79.95
+1483|742|971|17|38|1|2026-03-21||Coolant flush and thermostat|2.50|129.00|39.95
+1484|743|0|17|42|4|2026-02-18|2026-02-21|Starter intermittent no-crank|0.00|129.00|54.00
+1485|744|973|12|44|1|2026-04-09||Customer request: tire rotation quote|2.50|129.00|24.95
+1486|744|973|4|42|3|2026-03-13||Transmission fluid service|3.00|129.00|79.95
+1487|745|0|9|45|1|2025-05-23||Wheel bearing rumble LF|0.00|129.00|39.95
+1488|745|974|25|43|1|2026-07-08||Tire rotation and balance|2.50|129.00|129.00
+1489|746|975|4|37|1|2026-05-18||Waiting special-order water pump|2.50|129.00|189.00
+1490|747|976|23|37|4|2026-07-26|2026-07-28|Brake fluid flush DOT4|3.00|129.00|39.95
+1491|747|976|0|39|0|2026-12-05||Differential fluid service|0.00|129.00|0.00
+1492|748|977|15|43|4|2026-03-12|2026-03-15|Tire rotation and balance|5.50|129.00|189.00
+1493|748|977|23|38|1|2026-10-27||Check engine light diagnose|0.00|129.00|79.95
+1494|749|979|11|39|4|2026-08-06|2026-08-10|Power window regulator RF|4.00|129.00|0.00
+1495|749|978|11|45|2|2026-12-09||Power window regulator RF|0.00|129.00|0.00
+1496|750|980|13|38|4|2026-06-01|2026-06-03|AC recharge and leak test|1.50|129.00|279.00
+1497|751|981|9|40|4|2026-07-09|2026-07-14|Suspension clunk over bumps|3.00|129.00|24.95
+1498|751|981|2|42|1|2026-08-12||O2 sensor bank 1 replacement|5.50|129.00|14.95
+1499|751|981|0|43|0|2025-12-18||Tire rotation and balance|0.00|129.00|0.00
+1500|752|982|18|42|3|2026-05-02||Oil change and multi-point inspection|5.50|129.00|14.95
+1501|752|982|20|38|3|2026-11-13||Transmission fluid service|2.50|129.00|189.00
+1502|753|983|5|42|3|2025-04-17||Serpentine belt and tensioner|1.50|129.00|14.95
+1503|753|983|24|40|1|2026-01-11||Door lock actuator RR|2.50|129.00|54.00
+1504|753|983|0|43|0|2025-01-16||Brake pulsation diagnose and pads|0.00|129.00|0.00
+1505|754|0|4|42|1|2026-11-18||Alternator noise diagnose|4.00|129.00|189.00
+1506|755|986|17|42|4|2026-08-20|2026-08-24|Customer request: tire rotation quote|5.50|129.00|24.95
+1507|755|986|18|42|2|2026-02-06||Wheel bearing rumble LF|5.50|129.00|0.00
+1508|755|986|25|42|2|2026-07-13||Transmission fluid service|0.50|129.00|129.00
+1509|756|987|17|40|4|2026-08-24|2026-08-28|Power window regulator RF|0.50|129.00|0.00
+1510|756|987|0|37|0|2026-11-24||Spark plugs and coils|0.00|129.00|0.00
+1511|756|987|1|45|1|2025-03-10||Fuel pump pressure test|0.00|129.00|39.95
+1512|757|988|23|37|4|2026-10-25|2026-10-25|Check engine light diagnose|1.50|129.00|129.00
+1513|757|988|1|40|1|2026-07-10||Power window regulator RF|3.00|129.00|129.00
+1514|757|0|2|40|1|2026-11-22||Battery test and replacement|2.50|129.00|129.00
+1515|758|991|14|39|4|2025-03-20|2025-03-20|Radiator hose seepage|2.00|129.00|54.00
+1516|759|0|1|43|4|2025-11-06|2025-11-07|AC recharge and leak test|1.50|129.00|79.95
+1517|759|0|8|42|1|2026-05-22||Cabin and engine air filters|3.00|129.00|54.00
+1518|759|0|7|39|2|2026-01-08||Check engine light diagnose|1.00|129.00|39.95
+1519|760|993|26|44|4|2026-05-14|2026-05-19|Serpentine belt and tensioner|2.00|129.00|129.00
+1520|760|993|0|37|0|2026-07-11||State inspection and oil change|0.00|129.00|24.95
+1521|761|994|4|42|3|2026-01-17||Headlight aiming and bulb set|1.50|129.00|54.00
+1522|762|995|3|37|1|2026-04-17||EVAP purge solenoid code|5.50|129.00|39.95
+1523|762|995|8|39|3|2026-10-25||Check engine light diagnose|1.50|129.00|79.95
+1524|762|995|15|44|1|2026-04-01||Radiator hose seepage|1.50|129.00|279.00
+1525|763|996|10|45|1|2026-01-05||Timing belt inspection|1.00|129.00|129.00
+1526|763|996|27|45|4|2026-02-18|2026-02-20|Fuel pump pressure test|0.00|129.00|79.95
+1527|764|0|6|38|2|2026-11-18||Brake fluid flush DOT4|2.50|129.00|79.95
+1528|764|0|22|41|2|2026-02-15||AC recharge and leak test|2.50|129.00|0.00
+1529|764|998|9|38|2|2026-08-17||Starter intermittent no-crank|0.00|129.00|0.00
+1530|765|999|20|41|4|2025-12-08|2025-12-09|Cabin and engine air filters|4.00|129.00|279.00
+1531|765|999|10|38|2|2026-04-17||Wiper motor replacement|1.00|129.00|0.00
+1532|765|999|0|40|0|2026-10-09||Oil change and multi-point inspection|0.00|129.00|39.95
+1533|766|1000|6|38|4|2026-12-19|2026-12-20|Pre-purchase inspection|1.00|129.00|24.95
+1534|766|1000|11|40|4|2026-02-19|2026-02-20|Serpentine belt and tensioner|1.50|129.00|279.00
+1535|767|1001|18|45|1|2026-10-10||O2 sensor bank 1 replacement|1.00|129.00|24.95
+1536|767|1001|14|37|4|2025-06-22|2025-06-24|Radiator hose seepage|0.50|129.00|24.95
+1537|767|1001|11|38|2|2026-02-06||Spark plugs and coils|1.50|129.00|0.00
+1538|768|1002|0|41|0|2026-11-18||Serpentine belt and tensioner|0.00|129.00|0.00
+1539|768|1002|8|39|4|2026-04-19|2026-04-22|Radiator hose seepage|5.50|129.00|79.95
+1540|768|1002|20|37|4|2026-02-11|2026-02-11|Oil change and multi-point inspection|0.00|129.00|14.95
+1541|769|1003|7|37|1|2025-04-04||Customer request: tire rotation quote|0.50|129.00|39.95
+1542|769|1004|6|39|1|2026-08-11||State inspection and oil change|1.50|129.00|39.95
+1543|769|1004|5|45|1|2026-09-22||Coolant flush and thermostat|5.50|129.00|54.00
+1544|770|1005|6|40|4|2026-02-25|2026-02-26|Alternator noise diagnose|1.50|129.00|279.00
+1545|770|1005|6|41|4|2025-08-17|2025-08-20|Brake pulsation diagnose and pads|2.50|129.00|279.00
+1546|771|1007|2|42|1|2026-03-02||Suspension clunk over bumps|3.00|129.00|14.95
+1547|771|1007|17|43|0|2026-11-10||Power window regulator RF|0.00|129.00|129.00
+1548|771|1007|23|37|3|2026-08-15||Check engine light diagnose|1.50|129.00|279.00
+1549|772|1008|15|37|3|2026-12-11||Brake pulsation diagnose and pads|2.00|129.00|24.95
+1550|773|1009|12|41|1|2026-10-20||Radiator hose seepage|1.50|129.00|189.00
+1551|773|1009|11|44|4|2026-03-04|2026-03-08|Door lock actuator RR|3.00|129.00|79.95
+1552|774|1010|23|41|4|2026-02-01|2026-02-03|Battery test and replacement|0.50|129.00|24.95
+1553|774|0|7|38|4|2026-07-04|2026-07-04|Check engine light diagnose|0.00|129.00|54.00
+1554|775|1011|14|37|3|2026-06-17||State inspection and oil change|1.00|129.00|279.00
+1555|776|0|10|37|1|2025-07-15||Waiting special-order water pump|2.50|129.00|129.00
+1556|777|1014|10|39|4|2026-12-03|2026-12-06|Coolant flush and thermostat|0.50|129.00|129.00
+1557|778|0|3|42|1|2026-10-10||Coolant flush and thermostat|1.50|129.00|79.95
+1558|778|1015|13|40|4|2026-09-23|2026-09-23|Differential fluid service|0.50|129.00|279.00
+1559|779|0|17|41|1|2026-11-10||Differential fluid service|2.00|129.00|24.95
+1560|780|1017|4|40|4|2026-03-25|2026-03-28|Brake fluid flush DOT4|4.00|129.00|39.95
+1561|780|1017|16|44|4|2026-05-27|2026-05-28|Brake fluid flush DOT4|1.00|129.00|24.95
+1562|780|1017|0|42|0|2026-10-20||Cabin and engine air filters|0.00|129.00|0.00
+1563|781|1018|20|44|1|2026-08-13||Power window regulator RF|1.50|129.00|79.95
+1564|782|1021|13|42|1|2026-06-18||Headlight aiming and bulb set|2.50|129.00|279.00
+1565|782|1020|9|43|3|2026-09-26||Transmission fluid service|2.50|129.00|79.95
+1566|783|0|1|37|1|2026-09-13||Door lock actuator RR|0.00|129.00|129.00
+1567|783|1022|25|45|3|2025-03-28||Customer request: tire rotation quote|0.00|129.00|279.00
+1568|783|1022|9|41|4|2026-11-05|2026-11-09|Starter intermittent no-crank|1.50|129.00|129.00
+1569|784|1023|19|41|4|2026-08-06|2026-08-08|Alternator noise diagnose|1.00|129.00|79.95
+1570|784|1023|12|39|0|2025-12-05||Battery test and replacement|0.00|129.00|0.00
+1571|784|0|16|41|1|2026-12-02||Brake fluid flush DOT4|1.50|129.00|189.00
+1572|785|1024|0|44|0|2026-04-25||Wiper motor replacement|0.00|129.00|39.95
+1573|785|1024|11|44|4|2026-03-22|2026-03-23|Exhaust leak repair|5.50|129.00|54.00
+1574|786|1025|1|39|2|2026-03-10||Battery test and replacement|0.50|129.00|24.95
+1575|786|1025|12|38|1|2026-01-07||Check engine light diagnose|5.50|129.00|129.00
+1576|787|0|0|44|0|2026-02-17||Cabin and engine air filters|0.00|129.00|0.00
+1577|787|1026|6|44|4|2026-07-07|2026-07-09|Radiator hose seepage|3.00|129.00|39.95
+1578|787|1026|9|42|1|2026-10-02||Wheel bearing rumble LF|0.50|129.00|79.95
+1579|788|1027|11|38|1|2026-08-05||Fuel pump pressure test|2.00|129.00|0.00
+1580|788|0|13|40|1|2026-01-16||Exhaust leak repair|2.00|129.00|189.00
+1581|789|1028|2|42|1|2025-11-19||Brake fluid flush DOT4|0.00|129.00|54.00
+1582|790|1029|7|44|1|2026-03-21||Oil change and multi-point inspection|3.00|129.00|14.95
+1583|790|1029|0|40|0|2026-01-23||Tire rotation and balance|0.00|129.00|189.00
+1584|790|0|0|44|0|2026-11-05||EVAP purge solenoid code|0.00|129.00|0.00
+1585|791|1030|14|38|4|2026-04-02|2026-04-03|Fuel pump pressure test|1.00|129.00|54.00
+1586|791|1030|17|37|1|2026-04-17||Pre-sale detail and safety check|4.00|129.00|39.95
+1587|791|1030|0|38|0|2026-01-01||State inspection and oil change|0.00|129.00|0.00
+1588|792|1031|20|37|4|2026-01-04|2026-01-06|Spark plugs and coils|3.00|129.00|129.00
+1589|792|1032|21|45|1|2026-01-08||Serpentine belt and tensioner|1.50|129.00|0.00
+1590|793|1033|7|44|1|2026-07-24||Pre-purchase inspection|2.50|129.00|279.00
+1591|793|1033|3|39|1|2026-03-06||O2 sensor bank 1 replacement|0.00|129.00|79.95
+1592|794|1034|9|37|3|2026-11-23||O2 sensor bank 1 replacement|2.00|129.00|14.95
+1593|794|1034|21|40|0|2025-03-11||Power window regulator RF|0.00|129.00|24.95
+1594|795|1035|0|37|0|2026-12-25||Transmission fluid service|0.00|129.00|189.00
+1595|795|1035|5|37|4|2026-10-07|2026-10-09|Power window regulator RF|2.00|129.00|279.00
+1596|796|1037|20|43|1|2025-01-12||EVAP purge solenoid code|1.00|129.00|54.00
+1597|797|1038|19|41|4|2026-05-22|2026-05-23|Check engine light diagnose|4.00|129.00|24.95
+1598|798|1039|25|38|2|2026-01-23||Suspension clunk over bumps|5.50|129.00|54.00
+1599|799|1040|22|38|1|2026-03-02||Fuel pump pressure test|1.00|129.00|0.00
+1600|799|1040|13|45|1|2025-09-11||Brake pulsation diagnose and pads|0.00|129.00|24.95
+1601|799|1040|0|43|0|2026-09-26||Alternator noise diagnose|0.00|129.00|0.00
+1602|800|1041|11|37|3|2026-10-04||Timing belt inspection|3.00|129.00|279.00
+1603|800|1041|1|43|3|2026-03-11||Serpentine belt and tensioner|4.00|129.00|189.00
+1604|800|1041|10|44|2|2025-04-28||Cabin and engine air filters|0.00|129.00|129.00
+1605|801|1042|23|41|4|2026-09-06|2026-09-09|Customer request: tire rotation quote|5.50|129.00|54.00
+1606|802|1043|7|41|3|2025-01-06||Alternator noise diagnose|0.00|129.00|189.00
+1607|802|1043|23|44|1|2026-07-21||Door lock actuator RR|3.00|129.00|129.00
+1608|802|1043|27|41|4|2026-06-24|2026-06-24|Brake pulsation diagnose and pads|0.50|129.00|14.95
+1609|803|1044|23|38|1|2026-04-09||EVAP purge solenoid code|1.50|129.00|279.00
+1610|804|1046|7|45|4|2026-08-17|2026-08-20|Brake pulsation diagnose and pads|3.00|129.00|14.95
+1611|804|1046|20|39|4|2026-12-01|2026-12-06|Check engine light diagnose|1.50|129.00|279.00
+1612|804|0|9|41|4|2025-07-17|2025-07-20|Wheel bearing rumble LF|0.00|129.00|24.95
+1613|805|0|9|40|4|2026-06-02|2026-06-05|State inspection and oil change|2.50|129.00|39.95
+1614|806|0|9|37|4|2026-11-07|2026-11-11|AC recharge and leak test|3.00|129.00|0.00
+1615|806|1048|16|45|1|2026-04-18||Alternator noise diagnose|1.50|129.00|54.00
+1616|806|1048|2|45|1|2026-10-01||State inspection and oil change|2.50|129.00|79.95
+1617|807|0|21|44|2|2026-10-23||Fleet van: charging system check|1.00|129.00|14.95
+1618|807|1049|9|41|1|2026-03-14||Fleet van: charging system check|0.00|129.00|39.95
+1619|807|1049|21|39|1|2026-10-16||Fuel pump pressure test|1.50|129.00|129.00
+1620|808|1050|7|43|4|2026-04-17|2026-04-22|Spark plugs and coils|0.00|129.00|39.95
+1621|808|0|17|41|1|2026-09-18||Power window regulator RF|3.00|129.00|39.95
+1622|809|1052|3|39|2|2026-03-01||Alignment check after curb strike|1.00|129.00|279.00
+1623|810|1054|10|38|4|2026-12-15|2026-12-17|Fleet van: charging system check|1.50|129.00|14.95
+1624|810|1054|0|40|0|2026-02-05||Waiting special-order water pump|0.00|129.00|79.95
+1625|811|1055|0|40|0|2026-11-06||Battery test and replacement|0.00|129.00|54.00
+1626|811|1055|9|39|1|2026-06-18||Suspension clunk over bumps|2.50|129.00|0.00
+1627|811|1055|27|40|1|2026-08-27||Starter intermittent no-crank|1.50|129.00|54.00
+1628|812|1056|23|37|1|2026-11-03||Pre-sale detail and safety check|4.00|129.00|189.00
+1629|812|0|16|42|1|2026-08-20||Headlight aiming and bulb set|4.00|129.00|129.00
+1630|812|1056|15|41|3|2026-05-07||AC recharge and leak test|5.50|129.00|39.95
+1631|813|1057|24|37|4|2025-01-07|2025-01-08|Serpentine belt and tensioner|0.00|129.00|54.00
+1632|813|1057|0|44|0|2026-12-04||Waiting special-order water pump|0.00|129.00|14.95
+1633|814|1058|4|39|2|2026-06-23||Timing belt inspection|0.00|129.00|0.00
+1634|814|1058|9|41|2|2026-04-05||O2 sensor bank 1 replacement|1.50|129.00|189.00
+1635|815|1059|0|43|0|2026-02-01||Coolant flush and thermostat|0.00|129.00|0.00
+1636|815|1059|9|44|4|2026-06-23|2026-06-24|Coolant flush and thermostat|5.50|129.00|129.00
+1637|815|1059|0|39|0|2026-08-04||Waiting special-order water pump|0.00|129.00|39.95
+1638|816|1060|24|41|4|2026-12-27|2026-12-28|Fuel pump pressure test|3.00|129.00|129.00
+1639|817|1061|9|42|3|2026-11-21||AC recharge and leak test|0.00|129.00|14.95
+1640|817|1061|4|42|1|2026-11-16||Rust perforation estimate|5.50|129.00|189.00
+1641|817|0|3|40|1|2026-08-16||Alignment check after curb strike|1.00|129.00|189.00
+1642|818|1062|5|38|4|2026-01-16|2026-01-17|Wiper motor replacement|5.50|129.00|279.00
+1643|818|1062|3|43|1|2026-08-27||AC recharge and leak test|2.00|129.00|0.00
+1644|819|1064|22|43|1|2026-02-08||Spark plugs and coils|3.00|129.00|14.95
+1645|819|1064|16|39|1|2025-08-19||AC recharge and leak test|5.50|129.00|14.95
+1646|820|1065|0|41|0|2025-04-11||Radiator hose seepage|0.00|129.00|0.00
+1647|820|1065|20|37|1|2026-06-24||Spark plugs and coils|4.00|129.00|54.00
+1648|820|1065|11|45|3|2026-07-14||Differential fluid service|5.50|129.00|279.00
+1649|821|1066|10|38|4|2026-03-19|2026-03-22|Timing belt inspection|4.00|129.00|24.95
+1650|822|1068|3|37|1|2026-10-23||Radiator hose seepage|2.50|129.00|129.00
+1651|823|0|26|40|2|2026-07-23||Starter intermittent no-crank|1.00|129.00|0.00
+1652|824|1070|0|37|0|2026-07-14||Wheel bearing rumble LF|0.00|129.00|0.00
+1653|824|1070|22|44|4|2026-11-20|2026-11-20|Wheel bearing rumble LF|1.00|129.00|54.00
+1654|825|0|0|45|0|2026-06-07||Brake fluid flush DOT4|0.00|129.00|79.95
+1655|825|1072|0|45|0|2026-02-01||Coolant flush and thermostat|0.00|129.00|279.00
+1656|825|1072|9|38|4|2026-01-06|2026-01-08|Coolant flush and thermostat|3.00|129.00|129.00
+1657|826|1073|1|39|3|2026-09-25||Coolant flush and thermostat|1.50|129.00|0.00
+1658|826|1073|6|44|3|2026-04-02||Customer request: tire rotation quote|1.50|129.00|24.95
+1659|826|0|18|38|4|2025-10-09|2025-10-09|Alignment check after curb strike|1.00|129.00|54.00
+1660|827|1074|0|38|0|2026-08-28||Door lock actuator RR|0.00|129.00|24.95
+1661|827|1074|11|38|2|2026-10-18||Transmission fluid service|3.00|129.00|0.00
+1662|827|1074|15|41|3|2026-04-03||Differential fluid service|2.00|129.00|129.00
+1663|828|1075|24|39|1|2025-01-03||O2 sensor bank 1 replacement|4.00|129.00|14.95
+1664|828|1075|2|42|1|2026-01-04||Wiper motor replacement|2.00|129.00|14.95
+1665|829|1077|18|37|1|2025-05-17||O2 sensor bank 1 replacement|0.50|129.00|39.95
+1666|830|1078|21|41|3|2026-03-26||State inspection and oil change|1.00|129.00|129.00
+1667|830|1078|0|37|0|2026-01-26||Headlight aiming and bulb set|0.00|129.00|0.00
+1668|830|1078|4|45|3|2025-02-09||Pre-sale detail and safety check|2.00|129.00|39.95
+1669|831|1079|7|39|4|2026-11-19|2026-11-22|Fuel pump pressure test|2.00|129.00|14.95
+1670|831|1079|23|42|1|2025-12-05||Waiting special-order water pump|1.00|129.00|24.95
+1671|831|1079|21|41|4|2026-04-27|2026-04-28|Differential fluid service|2.50|129.00|0.00
+1672|832|1080|0|40|0|2026-06-26||State inspection and oil change|0.00|129.00|39.95
+1673|833|1081|0|44|0|2026-07-20||Wheel bearing rumble LF|0.00|129.00|189.00
+1674|833|1081|0|38|0|2026-12-19||Transmission fluid service|0.00|129.00|279.00
+1675|834|0|25|44|4|2026-09-22|2026-09-27|Suspension clunk over bumps|3.00|129.00|39.95
+1676|834|1082|5|38|1|2026-03-19||Tire rotation and balance|5.50|129.00|189.00
+1677|835|1083|13|38|2|2026-04-17||EVAP purge solenoid code|3.00|129.00|54.00
+1678|835|1083|0|42|0|2026-11-12||Wiper motor replacement|0.00|129.00|14.95
+1679|836|1084|12|44|3|2026-03-26||Cabin and engine air filters|1.50|129.00|129.00
+1680|836|1084|6|41|1|2026-03-18||Fuel pump pressure test|0.00|129.00|39.95
+1681|836|0|15|42|1|2026-08-21||Transmission fluid service|2.50|129.00|129.00
+1682|837|1085|25|44|1|2026-07-03||Waiting special-order water pump|5.50|129.00|0.00
+1683|837|0|14|43|3|2026-08-03||Check engine light diagnose|3.00|129.00|189.00
+1684|838|1086|13|42|4|2025-06-16|2025-06-19|State inspection and oil change|4.00|129.00|279.00
+1685|839|1087|12|43|1|2026-09-10||Cabin and engine air filters|1.50|129.00|39.95
+1686|840|1088|17|39|4|2025-10-22|2025-10-23|Suspension clunk over bumps|2.00|129.00|39.95
+1687|840|1088|8|38|2|2026-01-22||Serpentine belt and tensioner|1.00|129.00|189.00
+1688|841|1089|23|40|1|2026-03-27||Alignment check after curb strike|5.50|129.00|79.95
+1689|841|1089|19|39|4|2026-09-04|2026-09-04|Headlight aiming and bulb set|0.00|129.00|39.95
+1690|842|1090|26|39|3|2026-01-01||Check engine light diagnose|1.00|129.00|79.95
+1691|842|1090|0|43|0|2026-01-01||Brake fluid flush DOT4|0.00|129.00|129.00
+1692|842|1090|25|43|1|2026-08-02||Wiper motor replacement|0.50|129.00|279.00
+1693|843|1091|25|41|1|2026-08-12||Alignment check after curb strike|1.50|129.00|279.00
+1694|843|1091|6|39|4|2026-12-13|2026-12-16|Exhaust leak repair|3.00|129.00|39.95
+1695|843|1091|0|41|0|2026-03-02||Alignment check after curb strike|0.00|129.00|54.00
+1696|844|1092|12|41|1|2026-10-10||AC recharge and leak test|0.00|129.00|54.00
+1697|844|1092|26|45|4|2026-02-23|2026-02-26|Serpentine belt and tensioner|2.50|129.00|24.95
+1698|844|1092|6|41|2|2026-05-07||Headlight aiming and bulb set|3.00|129.00|39.95
+1699|845|1093|10|39|2|2026-02-13||Coolant flush and thermostat|1.50|129.00|24.95
+1700|845|1093|1|42|4|2026-04-25|2026-04-28|Coolant flush and thermostat|2.50|129.00|279.00
+1701|845|1093|12|43|4|2026-10-04|2026-10-08|Cabin and engine air filters|5.50|129.00|279.00
+1702|846|1094|3|41|3|2026-11-21||Spark plugs and coils|4.00|129.00|14.95
+1703|846|1094|4|38|4|2026-06-19|2026-06-24|Check engine light diagnose|2.00|129.00|24.95
+1704|847|0|7|43|4|2026-01-24|2026-01-27|EVAP purge solenoid code|0.00|129.00|14.95
+1705|848|1097|6|38|1|2026-11-27||Brake fluid flush DOT4|2.00|129.00|129.00
+1706|848|1097|25|44|1|2026-09-20||Differential fluid service|1.50|129.00|39.95
+1707|849|1098|24|38|3|2026-05-06||Customer request: tire rotation quote|4.00|129.00|129.00
+1708|849|1098|4|44|3|2026-06-13||Alignment check after curb strike|2.00|129.00|0.00
+1709|849|1098|9|45|2|2026-05-13||Check engine light diagnose|1.50|129.00|0.00
+1710|850|1099|5|38|4|2026-06-09|2026-06-14|Door lock actuator RR|0.00|129.00|14.95
+1711|850|0|22|40|4|2026-12-12|2026-12-15|Headlight aiming and bulb set|1.50|129.00|279.00
+1712|851|0|5|44|4|2026-08-19|2026-08-24|Fleet van: charging system check|2.00|129.00|0.00
+1713|851|1100|25|45|4|2026-02-03|2026-02-07|O2 sensor bank 1 replacement|2.00|129.00|0.00
+1714|851|1100|11|39|3|2026-05-07||Power window regulator RF|1.00|129.00|24.95
+1715|852|1101|25|45|4|2026-01-11|2026-01-11|Radiator hose seepage|1.00|129.00|189.00
+1716|852|1101|13|45|0|2025-04-02||O2 sensor bank 1 replacement|0.00|129.00|0.00
+1717|853|1102|7|38|1|2026-02-03||Headlight aiming and bulb set|2.50|129.00|79.95
+1718|853|0|0|42|0|2026-10-13||Waiting special-order water pump|0.00|129.00|54.00
+1719|854|1104|16|40|2|2026-01-09||Starter intermittent no-crank|1.00|129.00|0.00
+1720|855|1105|3|39|4|2026-12-18|2026-12-21|EVAP purge solenoid code|2.50|129.00|279.00
+1721|856|1106|19|45|2|2026-06-23||Spark plugs and coils|0.00|129.00|0.00
+1722|857|1107|26|39|4|2026-11-04|2026-11-04|Spark plugs and coils|3.00|129.00|54.00
+1723|857|1107|20|39|4|2026-10-16|2026-10-17|Radiator hose seepage|1.00|129.00|39.95
+1724|857|1107|0|45|0|2026-10-18||Door lock actuator RR|0.00|129.00|0.00
+1725|858|1108|18|38|1|2026-06-12||Wiper motor replacement|2.50|129.00|79.95
+1726|858|0|10|43|2|2026-03-11||Coolant flush and thermostat|3.00|129.00|0.00
+1727|859|1109|13|39|4|2026-01-23|2026-01-25|Transmission fluid service|5.50|129.00|279.00
+1728|859|1109|17|37|4|2026-08-26|2026-08-28|Differential fluid service|5.50|129.00|14.95
+1729|860|1110|7|43|3|2026-09-28||Power window regulator RF|3.00|129.00|189.00
+1730|861|0|0|39|0|2026-02-15||EVAP purge solenoid code|0.00|129.00|54.00
+1731|862|1113|21|41|4|2026-08-10|2026-08-11|Headlight aiming and bulb set|1.50|129.00|14.95
+1732|862|1113|0|44|0|2026-10-02||Battery test and replacement|0.00|129.00|0.00
+1733|862|1113|15|43|3|2026-09-18||State inspection and oil change|5.50|129.00|279.00
+1734|863|1114|23|37|1|2026-04-16||Brake pulsation diagnose and pads|5.50|129.00|279.00
+1735|864|1115|23|40|4|2026-07-17|2026-07-17|Transmission fluid service|3.00|129.00|54.00
+1736|864|1116|23|37|4|2025-10-23|2025-10-26|Transmission fluid service|3.00|129.00|129.00
+1737|865|1117|1|43|4|2026-06-22|2026-06-23|Alternator noise diagnose|1.50|129.00|54.00
+1738|865|1117|16|44|1|2026-12-20||Alternator noise diagnose|2.00|129.00|39.95
+1739|865|1117|17|43|3|2026-12-12||Serpentine belt and tensioner|0.50|129.00|0.00
+1740|866|1118|27|42|1|2026-07-21||Transmission fluid service|0.50|129.00|129.00
+1741|866|1118|4|38|3|2026-07-28||Rust perforation estimate|1.50|129.00|54.00
+1742|867|1119|0|43|0|2026-03-03||Exhaust leak repair|0.00|129.00|14.95
+1743|868|1120|26|43|1|2026-05-12||Rust perforation estimate|5.50|129.00|189.00
+1744|869|1121|25|37|1|2025-09-01||Cabin and engine air filters|2.50|129.00|279.00
+1745|869|1121|25|43|4|2026-02-05|2026-02-05|State inspection and oil change|4.00|129.00|39.95
+1746|870|1122|1|38|1|2026-10-23||State inspection and oil change|0.50|129.00|129.00
+1747|870|1122|27|38|4|2026-10-08|2026-10-11|Check engine light diagnose|1.50|129.00|54.00
+1748|871|1123|18|43|3|2026-05-21||O2 sensor bank 1 replacement|0.00|129.00|79.95
+1749|871|0|15|41|4|2026-06-04|2026-06-04|AC recharge and leak test|1.50|129.00|54.00
+1750|871|1123|0|40|0|2026-09-18||State inspection and oil change|0.00|129.00|39.95
+1751|872|1124|5|42|4|2026-09-20|2026-09-23|Rust perforation estimate|1.50|129.00|0.00
+1752|873|1126|6|41|1|2026-05-15||EVAP purge solenoid code|1.00|129.00|129.00
+1753|873|1126|25|41|4|2026-10-12|2026-10-15|Differential fluid service|0.00|129.00|14.95
+1754|873|1126|0|37|0|2026-11-05||Starter intermittent no-crank|0.00|129.00|54.00
+1755|874|1127|14|40|1|2026-02-09||Wheel bearing rumble LF|1.50|129.00|279.00
+1756|874|1127|9|41|1|2026-04-25||Pre-sale detail and safety check|1.50|129.00|39.95
+1757|874|1127|18|40|2|2026-09-23||Pre-sale detail and safety check|3.00|129.00|24.95
+1758|875|1128|0|38|0|2025-09-22||AC recharge and leak test|0.00|129.00|189.00
+1759|876|1129|2|37|3|2026-03-28||Tire rotation and balance|4.00|129.00|189.00
+1760|876|1129|19|38|0|2026-03-25||Headlight aiming and bulb set|0.00|129.00|0.00
+1761|876|1130|23|42|1|2026-07-09||Waiting special-order water pump|0.50|129.00|54.00
+1762|877|1131|25|39|1|2026-02-24||O2 sensor bank 1 replacement|0.50|129.00|279.00
+1763|877|1131|0|40|0|2026-03-28||State inspection and oil change|0.00|129.00|14.95
+1764|878|1133|0|42|0|2026-10-17||Cabin and engine air filters|0.00|129.00|14.95
+1765|878|1133|26|41|4|2026-03-13|2026-03-17|Alignment check after curb strike|1.50|129.00|279.00
+1766|879|0|20|41|3|2026-06-01||Door lock actuator RR|2.00|129.00|39.95
+1767|879|1134|3|43|3|2026-07-18||Exhaust leak repair|2.50|129.00|54.00
+1768|879|1134|22|45|2|2026-10-22||Brake fluid flush DOT4|2.00|129.00|0.00
+1769|880|0|0|40|0|2026-09-26||Rust perforation estimate|0.00|129.00|0.00
+1770|880|1135|8|45|1|2026-08-18||Exhaust leak repair|4.00|129.00|24.95
+1771|881|1137|15|38|1|2026-10-28||Cabin and engine air filters|2.50|129.00|79.95
+1772|882|1138|17|44|4|2025-01-02|2025-01-07|Waiting special-order water pump|3.00|129.00|24.95
+1773|882|0|0|40|0|2026-11-25||Check engine light diagnose|0.00|129.00|279.00
+1774|883|0|6|40|2|2026-05-18||Coolant flush and thermostat|0.00|129.00|0.00
+1775|884|1140|15|38|3|2026-04-23||EVAP purge solenoid code|5.50|129.00|79.95
+1776|884|1140|3|41|3|2025-04-13||Check engine light diagnose|1.00|129.00|39.95
+1777|884|1140|17|43|4|2026-05-20|2026-05-24|Suspension clunk over bumps|3.00|129.00|39.95
+1778|885|1141|12|38|2|2026-05-25||Cabin and engine air filters|0.50|129.00|0.00
+1779|885|0|0|43|0|2026-03-17||Brake pulsation diagnose and pads|0.00|129.00|0.00
+1780|886|1142|13|42|4|2026-06-22|2026-06-23|Radiator hose seepage|5.50|129.00|279.00
+1781|886|1142|17|45|2|2026-11-19||Pre-purchase inspection|0.00|129.00|0.00
+1782|887|1144|21|41|1|2026-01-25||Battery test and replacement|5.50|129.00|39.95
+1783|887|1144|7|40|4|2026-11-25|2026-11-28|Fleet van: charging system check|2.00|129.00|24.95
+1784|888|1146|6|44|1|2026-07-05||Serpentine belt and tensioner|1.00|129.00|189.00
+1785|888|1146|14|43|4|2026-09-01|2026-09-03|AC recharge and leak test|0.00|129.00|39.95
+1786|889|1147|17|37|1|2026-04-10||Battery test and replacement|2.00|129.00|189.00
+1787|889|1147|3|39|3|2026-12-07||Fuel pump pressure test|3.00|129.00|189.00
+1788|889|1147|23|37|2|2026-10-22||EVAP purge solenoid code|1.00|129.00|279.00
+1789|890|1148|6|38|4|2026-12-28|2026-12-28|Check engine light diagnose|2.00|129.00|24.95
+1790|890|1148|9|42|3|2026-06-01||Timing belt inspection|5.50|129.00|129.00
+1791|891|1149|2|38|1|2026-01-28||Transmission fluid service|1.00|129.00|79.95
+1792|891|1149|9|44|1|2026-03-04||Spark plugs and coils|0.00|129.00|54.00
+1793|891|1149|17|37|3|2026-12-08||Rust perforation estimate|5.50|129.00|79.95
+1794|892|1150|26|42|4|2026-10-20|2026-10-24|Waiting special-order water pump|0.00|129.00|54.00
+1795|892|0|5|37|2|2026-03-12||Brake fluid flush DOT4|5.50|129.00|39.95
+1796|893|1151|20|38|1|2026-11-07||Brake pulsation diagnose and pads|2.00|129.00|129.00
+1797|893|1151|1|41|4|2026-05-16|2026-05-16|State inspection and oil change|0.00|129.00|24.95
+1798|893|1151|10|39|3|2026-03-17||Coolant flush and thermostat|1.00|129.00|0.00
+1799|894|1152|20|40|1|2026-04-03||Tire rotation and balance|1.50|129.00|54.00
+1800|894|1152|0|44|0|2026-08-07||State inspection and oil change|0.00|129.00|0.00
+1801|894|1152|23|40|1|2026-09-12||Alignment check after curb strike|0.00|129.00|24.95
+1802|895|1154|0|37|0|2026-02-18||Wheel bearing rumble LF|0.00|129.00|24.95
+1803|895|1153|15|42|4|2026-09-16|2026-09-20|State inspection and oil change|4.00|129.00|189.00
+1804|896|1155|26|45|1|2026-03-06||Cabin and engine air filters|5.50|129.00|24.95
+1805|896|1155|3|40|3|2026-08-17||Coolant flush and thermostat|1.00|129.00|24.95
+1806|896|0|16|45|2|2026-10-12||Alignment check after curb strike|0.50|129.00|24.95
+1807|897|1156|26|39|1|2026-02-22||Door lock actuator RR|4.00|129.00|279.00
+1808|898|1157|1|44|4|2025-01-09|2025-01-14|EVAP purge solenoid code|5.50|129.00|129.00
+1809|898|0|11|45|4|2026-11-22|2026-11-22|Wiper motor replacement|0.00|129.00|129.00
+1810|898|1157|19|37|0|2026-10-04||Check engine light diagnose|0.00|129.00|54.00
+1811|899|1158|5|43|1|2026-09-25||Alignment check after curb strike|2.50|129.00|39.95
+1812|899|1158|21|37|4|2026-03-23|2026-03-25|Brake pulsation diagnose and pads|0.00|129.00|189.00
+1813|899|1158|27|44|4|2026-11-10|2026-11-15|Alternator noise diagnose|2.00|129.00|14.95
+1814|900|1159|18|43|1|2026-11-12||Cabin and engine air filters|1.00|129.00|39.95
+1815|900|1159|27|39|2|2026-04-27||State inspection and oil change|1.50|129.00|0.00
+1816|900|0|0|43|0|2026-04-07||Headlight aiming and bulb set|0.00|129.00|129.00
+1817|901|1160|25|37|1|2025-06-07||Waiting special-order water pump|4.00|129.00|39.95
+1818|901|1160|3|39|4|2026-04-16|2026-04-21|Coolant flush and thermostat|5.50|129.00|14.95
+1819|901|1160|10|44|3|2026-05-22||Alignment check after curb strike|2.50|129.00|79.95
+1820|902|1162|25|42|4|2025-01-23|2025-01-26|Alternator noise diagnose|0.00|129.00|279.00
+1821|902|1161|3|40|3|2026-02-10||Timing belt inspection|3.00|129.00|189.00
+1822|903|0|0|42|0|2026-01-01||O2 sensor bank 1 replacement|0.00|129.00|0.00
+1823|903|1163|11|37|1|2026-09-16||Fleet van: charging system check|0.00|129.00|14.95
+1824|903|1163|0|37|0|2026-10-19||EVAP purge solenoid code|0.00|129.00|0.00
+1825|904|0|0|40|0|2026-10-11||Customer request: tire rotation quote|0.00|129.00|39.95
+1826|905|1166|0|37|0|2026-05-03||Coolant flush and thermostat|0.00|129.00|0.00
+1827|906|1167|4|42|3|2025-09-23||Serpentine belt and tensioner|5.50|129.00|79.95
+1828|907|0|7|38|1|2026-07-27||Serpentine belt and tensioner|0.50|129.00|129.00
+1829|907|1168|5|38|4|2026-02-11|2026-02-15|Alternator noise diagnose|2.00|129.00|0.00
+1830|908|1169|0|38|0|2026-02-12||Headlight aiming and bulb set|0.00|129.00|0.00
+1831|909|1170|18|43|4|2026-08-12|2026-08-16|Power window regulator RF|1.50|129.00|14.95
+1832|909|1170|1|45|4|2026-12-03|2026-12-08|O2 sensor bank 1 replacement|5.50|129.00|14.95
+1833|910|0|5|37|1|2026-09-14||State inspection and oil change|2.00|129.00|39.95
+1834|910|1171|0|37|0|2025-07-14||Fuel pump pressure test|0.00|129.00|79.95
+1835|910|1171|0|38|0|2026-03-25||Brake fluid flush DOT4|0.00|129.00|14.95
+1836|911|0|7|38|4|2026-04-05|2026-04-05|Transmission fluid service|1.50|129.00|129.00
+1837|911|1173|4|38|3|2026-09-02||Suspension clunk over bumps|1.00|129.00|129.00
+1838|911|1173|15|45|4|2026-01-25|2026-01-26|Tire rotation and balance|1.50|129.00|39.95
+1839|912|0|0|40|0|2026-01-01||Timing belt inspection|0.00|129.00|0.00
+1840|912|1174|24|44|1|2026-01-15||Wiper motor replacement|4.00|129.00|24.95
+1841|913|1175|15|43|1|2026-11-23||Radiator hose seepage|1.50|129.00|129.00
+1842|913|1175|9|37|2|2026-05-01||Pre-purchase inspection|2.50|129.00|14.95
+1843|913|1175|9|42|3|2026-09-21||Alternator noise diagnose|4.00|129.00|24.95
+1844|914|1176|2|41|1|2026-05-05||Brake pulsation diagnose and pads|4.00|129.00|0.00
+1845|914|1176|4|45|4|2026-03-11|2026-03-12|Differential fluid service|2.50|129.00|0.00
+1846|915|1177|23|43|4|2026-06-14|2026-06-19|Timing belt inspection|1.50|129.00|14.95
+1847|915|1177|14|42|2|2026-02-15||Differential fluid service|1.00|129.00|0.00
+1848|916|1178|19|45|1|2026-10-14||Oil change and multi-point inspection|0.00|129.00|79.95
+1849|916|1178|0|39|0|2025-12-20||Alternator noise diagnose|0.00|129.00|0.00
+1850|917|1179|21|45|3|2025-11-05||Coolant flush and thermostat|2.00|129.00|0.00
+1851|917|1179|27|38|4|2026-01-17|2026-01-17|Starter intermittent no-crank|0.50|129.00|279.00
+1852|918|0|0|45|0|2025-05-19||Fuel pump pressure test|0.00|129.00|129.00
+1853|918|1181|13|45|4|2026-07-02|2026-07-02|Coolant flush and thermostat|2.50|129.00|189.00
+1854|919|1182|1|42|1|2026-08-18||Brake pulsation diagnose and pads|0.00|129.00|0.00
+1855|919|1182|0|42|0|2026-09-23||Starter intermittent no-crank|0.00|129.00|0.00
+1856|920|1183|1|45|1|2026-09-22||O2 sensor bank 1 replacement|0.50|129.00|129.00
+1857|920|1183|15|44|2|2026-02-21||Cabin and engine air filters|1.50|129.00|0.00
+1858|920|1183|20|45|4|2025-01-04|2025-01-06|Oil change and multi-point inspection|5.50|129.00|24.95
+1859|921|1184|0|41|0|2026-01-23||Battery test and replacement|0.00|129.00|129.00
+1860|922|1186|10|39|1|2026-06-24||Fuel pump pressure test|1.50|129.00|79.95
+1861|922|1186|10|45|1|2026-03-13||Oil change and multi-point inspection|4.00|129.00|279.00
+1862|922|1187|9|41|1|2026-08-10||Brake fluid flush DOT4|3.00|129.00|0.00
+1863|923|1188|15|38|1|2026-01-01||Rust perforation estimate|0.50|129.00|189.00
+1864|923|1188|11|42|0|2026-04-24||Differential fluid service|0.00|129.00|0.00
+1865|923|1188|0|37|0|2026-08-02||Brake fluid flush DOT4|0.00|129.00|0.00
+1866|924|1189|22|42|1|2026-07-04||Oil change and multi-point inspection|1.50|129.00|14.95
+1867|924|1189|0|44|0|2026-01-28||Oil change and multi-point inspection|0.00|129.00|39.95
+1868|925|1190|27|45|4|2026-08-08|2026-08-11|Transmission fluid service|2.00|129.00|279.00
+1869|925|1190|12|40|4|2026-07-17|2026-07-17|Coolant flush and thermostat|3.00|129.00|279.00
+1870|926|1191|11|45|4|2026-09-16|2026-09-18|Customer request: tire rotation quote|1.00|129.00|189.00
+1871|926|1191|14|38|4|2026-05-11|2026-05-11|Timing belt inspection|0.50|129.00|24.95
+1872|927|1192|22|43|1|2026-01-01||Brake fluid flush DOT4|5.50|129.00|189.00
+1873|927|1192|14|42|1|2026-12-05||Differential fluid service|1.50|129.00|24.95
+1874|928|1193|7|40|2|2026-04-06||Oil change and multi-point inspection|1.00|129.00|0.00
+1875|929|1194|6|37|2|2026-01-07||Timing belt inspection|1.50|129.00|79.95
+1876|930|1195|17|45|4|2026-07-07|2026-07-11|Spark plugs and coils|1.50|129.00|0.00
+1877|931|1196|0|43|0|2026-01-18||Tire rotation and balance|0.00|129.00|279.00
+1878|931|1196|0|38|0|2026-09-20||Suspension clunk over bumps|0.00|129.00|0.00
+1879|931|0|20|45|1|2026-09-01||Brake pulsation diagnose and pads|2.50|129.00|279.00
+1880|932|1197|1|40|1|2026-04-15||O2 sensor bank 1 replacement|0.50|129.00|24.95
+1881|932|1197|16|38|3|2026-11-08||Exhaust leak repair|2.00|129.00|79.95
+1882|932|1197|0|44|0|2026-07-12||Serpentine belt and tensioner|0.00|129.00|0.00
+1883|933|1198|27|37|3|2025-08-01||AC recharge and leak test|2.00|129.00|39.95
+1884|933|1198|17|39|1|2026-09-14||Battery test and replacement|3.00|129.00|189.00
+1885|934|1199|23|44|1|2026-11-24||Suspension clunk over bumps|2.00|129.00|39.95
+1886|934|1199|0|42|0|2026-01-20||Suspension clunk over bumps|0.00|129.00|24.95
+1887|934|1199|15|37|3|2026-02-08||Serpentine belt and tensioner|2.50|129.00|79.95
+1888|935|1200|23|43|4|2026-10-18|2026-10-19|Waiting special-order water pump|2.00|129.00|24.95
+1889|935|1200|10|43|3|2025-09-18||Fuel pump pressure test|1.00|129.00|129.00
+1890|936|0|17|42|3|2026-07-21||EVAP purge solenoid code|3.00|129.00|39.95
+1891|936|1201|16|39|2|2026-01-12||Battery test and replacement|4.00|129.00|0.00
+1892|937|1203|16|41|4|2026-01-02|2026-01-02|EVAP purge solenoid code|0.50|129.00|14.95
+1893|938|0|15|44|4|2026-04-26|2026-04-27|Transmission fluid service|2.50|129.00|54.00
+1894|939|1206|14|43|1|2026-12-05||Door lock actuator RR|1.50|129.00|54.00
+1895|940|1207|18|45|4|2026-06-15|2026-06-17|Cabin and engine air filters|1.00|129.00|0.00
+1896|940|1207|0|41|0|2026-08-18||Brake pulsation diagnose and pads|0.00|129.00|24.95
+1897|940|1207|5|41|3|2026-11-28||Wheel bearing rumble LF|0.00|129.00|279.00
+1898|941|1209|0|44|0|2026-10-28||Coolant flush and thermostat|0.00|129.00|0.00
+1899|941|1208|12|43|1|2026-04-01||Door lock actuator RR|5.50|129.00|79.95
+1900|941|1208|10|40|4|2026-08-28|2026-08-28|Door lock actuator RR|1.50|129.00|129.00
+1901|942|1211|15|42|1|2026-10-20||Brake fluid flush DOT4|2.50|129.00|129.00
+1902|942|0|8|39|2|2026-03-19||State inspection and oil change|0.00|129.00|0.00
+1903|943|1212|6|38|3|2026-07-02||Customer request: tire rotation quote|0.00|129.00|24.95
+1904|943|1212|7|45|2|2026-02-16||Spark plugs and coils|1.50|129.00|0.00
+1905|944|1213|12|44|1|2026-06-13||Power window regulator RF|1.00|129.00|24.95
+1906|944|1213|13|43|3|2026-11-25||Timing belt inspection|0.50|129.00|129.00
+1907|945|1214|9|43|4|2026-02-05|2026-02-10|Alignment check after curb strike|0.50|129.00|279.00
+1908|945|1214|3|39|1|2026-08-22||Fleet van: charging system check|0.50|129.00|14.95
+1909|945|0|17|42|4|2026-11-08|2026-11-08|Wheel bearing rumble LF|2.50|129.00|79.95
+1910|946|1215|9|42|2|2026-12-28||Pre-purchase inspection|0.50|129.00|0.00
+1911|946|1215|3|42|4|2026-10-04|2026-10-08|Wiper motor replacement|2.00|129.00|39.95
+1912|946|1215|6|43|4|2026-07-17|2026-07-19|Radiator hose seepage|4.00|129.00|0.00
+1913|947|1216|2|43|1|2026-11-27||Wiper motor replacement|4.00|129.00|279.00
+1914|948|1217|12|43|1|2026-12-18||Alternator noise diagnose|4.00|129.00|129.00
+1915|949|1218|16|42|1|2026-12-01||Headlight aiming and bulb set|3.00|129.00|79.95
+1916|949|1218|23|40|1|2026-02-21||Door lock actuator RR|5.50|129.00|279.00
+1917|949|1218|19|45|2|2026-02-14||Brake fluid flush DOT4|0.00|129.00|54.00
+1918|950|0|5|37|3|2026-02-20||Alternator noise diagnose|0.50|129.00|279.00
+1919|951|1220|1|37|4|2026-10-27|2026-10-28|Starter intermittent no-crank|2.00|129.00|279.00
+1920|951|1220|5|41|4|2026-09-01|2026-09-01|Customer request: tire rotation quote|0.50|129.00|79.95
+1921|951|1220|19|37|1|2026-09-08||Oil change and multi-point inspection|3.00|129.00|24.95
+1922|952|1221|5|45|4|2025-03-08|2025-03-08|Brake fluid flush DOT4|2.50|129.00|0.00
+1923|953|1222|9|39|3|2026-03-06||Tire rotation and balance|1.50|129.00|79.95
+1924|953|1222|18|41|2|2026-09-02||Tire rotation and balance|1.50|129.00|129.00
+1925|954|1223|15|39|4|2026-06-10|2026-06-14|Timing belt inspection|1.50|129.00|189.00
+1926|955|1224|1|44|4|2026-09-11|2026-09-16|Wheel bearing rumble LF|0.50|129.00|14.95
+1927|955|1224|7|42|4|2026-05-09|2026-05-10|Cabin and engine air filters|1.00|129.00|24.95
+1928|955|0|20|38|4|2026-02-20|2026-02-24|State inspection and oil change|0.00|129.00|14.95
+1929|956|1226|11|41|3|2025-06-20||Timing belt inspection|0.00|129.00|54.00
+1930|956|1226|12|38|4|2026-02-11|2026-02-13|Check engine light diagnose|4.00|129.00|39.95
+1931|957|1227|22|42|4|2026-03-26|2026-03-27|Alignment check after curb strike|1.00|129.00|39.95
+1932|957|1227|3|39|4|2026-12-13|2026-12-13|Check engine light diagnose|0.00|129.00|0.00
+1933|958|1228|26|41|2|2026-07-21||Wheel bearing rumble LF|2.00|129.00|0.00
+1934|959|1229|1|37|4|2026-12-01|2026-12-05|Oil change and multi-point inspection|4.00|129.00|79.95
+1935|959|1229|5|45|4|2026-03-19|2026-03-21|O2 sensor bank 1 replacement|5.50|129.00|14.95
+1936|959|1229|6|42|4|2026-04-23|2026-04-23|Transmission fluid service|1.50|129.00|14.95
+1937|960|1230|6|44|3|2025-11-03||Waiting special-order water pump|1.50|129.00|39.95
+1938|960|1230|24|39|4|2026-07-13|2026-07-15|Radiator hose seepage|0.50|129.00|279.00
+1939|960|1230|8|37|1|2026-08-10||Brake fluid flush DOT4|1.00|129.00|0.00
+1940|961|1232|16|42|2|2026-01-25||State inspection and oil change|1.00|129.00|189.00
+1941|961|1232|23|40|1|2026-06-14||Coolant flush and thermostat|0.00|129.00|129.00
+1942|962|0|12|38|2|2026-01-17||Radiator hose seepage|5.50|129.00|39.95
+1943|963|1234|8|41|1|2026-07-13||Alignment check after curb strike|0.50|129.00|24.95
+1944|964|1235|20|40|4|2025-10-18|2025-10-20|Differential fluid service|5.50|129.00|54.00
+1945|964|1235|9|45|4|2026-01-21|2026-01-23|Wheel bearing rumble LF|1.50|129.00|24.95
+1946|964|1235|8|37|2|2026-05-23||Power window regulator RF|1.00|129.00|79.95
+1947|965|1237|24|40|1|2026-08-09||Wheel bearing rumble LF|2.00|129.00|129.00
+1948|965|1236|14|43|4|2026-11-10|2026-11-13|Alignment check after curb strike|2.00|129.00|0.00
+1949|966|1238|23|42|1|2026-12-04||Battery test and replacement|5.50|129.00|279.00
+1950|966|1238|2|44|1|2026-07-14||Oil change and multi-point inspection|3.00|129.00|54.00
+1951|966|1238|16|42|4|2025-04-26|2025-04-26|Brake fluid flush DOT4|5.50|129.00|189.00
+1952|967|1239|0|44|0|2026-02-26||Serpentine belt and tensioner|0.00|129.00|0.00
+1953|967|1239|19|38|3|2026-06-11||Spark plugs and coils|0.50|129.00|54.00
+1954|968|1240|10|42|4|2026-02-17|2026-02-21|Exhaust leak repair|0.00|129.00|14.95
+1955|968|1240|2|37|4|2026-06-10|2026-06-10|Timing belt inspection|1.50|129.00|189.00
+1956|969|1241|21|45|4|2026-07-06|2026-07-09|Door lock actuator RR|0.50|129.00|279.00
+1957|969|1241|26|40|2|2026-09-15||O2 sensor bank 1 replacement|3.00|129.00|0.00
+1958|970|1242|19|43|4|2026-08-08|2026-08-08|Oil change and multi-point inspection|2.00|129.00|189.00
+1959|970|1242|23|42|3|2026-04-13||Differential fluid service|2.00|129.00|54.00
+1960|971|0|1|38|1|2026-12-13||Timing belt inspection|0.00|129.00|24.95
+1961|971|1244|25|40|1|2026-06-13||Battery test and replacement|0.00|129.00|54.00
+1962|971|0|11|40|1|2026-03-14||Alternator noise diagnose|1.50|129.00|0.00
+1963|972|1246|23|39|1|2025-10-11||Differential fluid service|0.00|129.00|39.95
+1964|972|1246|8|39|4|2026-10-28|2026-10-28|Alignment check after curb strike|5.50|129.00|54.00
+1965|972|1246|18|45|1|2026-12-13||Suspension clunk over bumps|3.00|129.00|129.00
+1966|973|1247|20|45|4|2026-05-02|2026-05-07|Cabin and engine air filters|2.50|129.00|189.00
+1967|973|1247|4|43|3|2026-03-03||Wheel bearing rumble LF|4.00|129.00|189.00
+1968|974|1248|4|37|1|2026-03-17||Wiper motor replacement|0.00|129.00|39.95
+1969|974|1248|5|38|2|2026-12-14||Fuel pump pressure test|3.00|129.00|0.00
+1970|974|1248|14|43|2|2025-11-12||Oil change and multi-point inspection|0.50|129.00|0.00
+1971|975|0|15|37|1|2025-10-10||Check engine light diagnose|0.00|129.00|129.00
+1972|975|1249|6|39|1|2025-02-22||Check engine light diagnose|0.50|129.00|189.00
+1973|975|1249|7|43|4|2026-10-05|2026-10-06|Battery test and replacement|3.00|129.00|189.00
+1974|976|1250|9|40|0|2025-03-21||Check engine light diagnose|0.00|129.00|279.00
+1975|976|1250|12|43|1|2026-12-18||AC recharge and leak test|0.50|129.00|189.00
+1976|977|1252|22|42|3|2026-02-23||Pre-sale detail and safety check|4.00|129.00|14.95
+1977|978|1253|13|38|1|2026-09-07||Alternator noise diagnose|5.50|129.00|24.95
+1978|979|1254|0|37|0|2026-10-14||Fuel pump pressure test|0.00|129.00|0.00
+1979|979|1254|27|37|1|2026-02-17||Wiper motor replacement|3.00|129.00|189.00
+1980|980|1255|9|41|4|2026-11-15|2026-11-15|Check engine light diagnose|3.00|129.00|79.95
+1981|980|1255|18|37|4|2026-04-17|2026-04-19|Wiper motor replacement|2.50|129.00|279.00
+1982|981|1256|11|39|2|2026-05-05||State inspection and oil change|1.50|129.00|0.00
+1983|981|0|4|39|2|2026-02-04||Coolant flush and thermostat|1.50|129.00|0.00
+1984|982|1257|13|37|2|2026-04-11||Fuel pump pressure test|1.00|129.00|54.00
+1985|982|0|3|40|4|2026-11-23|2026-11-25|Power window regulator RF|0.50|129.00|79.95
+1986|982|0|16|39|4|2026-02-04|2026-02-05|Timing belt inspection|2.50|129.00|24.95
+1987|983|1259|25|39|1|2026-07-07||Timing belt inspection|3.00|129.00|39.95
+1988|983|1259|0|43|0|2026-04-13||Cabin and engine air filters|0.00|129.00|79.95
+1989|983|1259|15|42|1|2026-12-03||Differential fluid service|3.00|129.00|24.95
+1990|984|0|23|41|1|2026-04-24||AC recharge and leak test|1.50|129.00|24.95
+1991|985|0|0|45|0|2025-11-25||State inspection and oil change|0.00|129.00|0.00
+1992|985|0|17|43|0|2026-01-23||Timing belt inspection|0.00|129.00|39.95
+1993|985|0|0|42|0|2026-03-01||O2 sensor bank 1 replacement|0.00|129.00|0.00
+1994|986|1262|0|43|0|2026-07-14||Differential fluid service|0.00|129.00|0.00
+1995|987|1263|22|43|1|2026-08-27||Cabin and engine air filters|0.00|129.00|129.00
+1996|987|1263|24|40|1|2026-03-01||AC recharge and leak test|0.00|129.00|0.00
+1997|987|1263|10|45|2|2026-01-24||Battery test and replacement|1.00|129.00|0.00
+1998|988|1264|20|43|1|2025-08-18||Alignment check after curb strike|1.50|129.00|129.00
+1999|988|1264|6|45|4|2026-06-09|2026-06-14|O2 sensor bank 1 replacement|5.50|129.00|54.00
+2000|989|1265|15|42|4|2026-11-10|2026-11-12|Cabin and engine air filters|5.50|129.00|39.95
+2001|989|1265|10|44|3|2026-02-16||Alternator noise diagnose|0.00|129.00|24.95
+2002|989|0|3|42|4|2026-08-23|2026-08-27|Battery test and replacement|2.00|129.00|14.95
+2003|990|1266|3|44|2|2026-04-09||Brake fluid flush DOT4|3.00|129.00|24.95
+2004|990|1267|0|41|0|2026-04-02||Fuel pump pressure test|0.00|129.00|0.00
+2005|991|1268|8|37|4|2026-10-01|2026-10-01|Differential fluid service|2.50|129.00|0.00
+2006|991|0|26|42|2|2025-02-06||Customer request: tire rotation quote|0.00|129.00|129.00
+2007|992|1269|24|41|4|2026-07-08|2026-07-11|Wheel bearing rumble LF|0.00|129.00|24.95
+2008|992|1269|25|37|4|2026-12-27|2026-12-28|Exhaust leak repair|0.00|129.00|0.00
+2009|993|1270|10|38|3|2025-05-08||Alternator noise diagnose|1.50|129.00|24.95
+2010|993|1270|11|43|1|2026-01-09||Headlight aiming and bulb set|2.00|129.00|39.95
+2011|993|1270|24|38|4|2026-09-13|2026-09-18|Cabin and engine air filters|1.50|129.00|24.95
+2012|994|1271|14|39|4|2026-01-02|2026-01-03|Alternator noise diagnose|1.00|129.00|0.00
+2013|994|1271|0|38|0|2026-09-17||Exhaust leak repair|0.00|129.00|14.95
+2014|994|1271|6|41|1|2026-05-21||Timing belt inspection|2.00|129.00|189.00
+2015|995|1272|23|45|4|2026-05-15|2026-05-15|EVAP purge solenoid code|5.50|129.00|79.95
+2016|995|1272|22|38|1|2026-08-19||Pre-purchase inspection|2.50|129.00|189.00
+2017|996|1273|18|39|4|2026-12-13|2026-12-16|Suspension clunk over bumps|1.00|129.00|129.00
+2018|996|1273|23|45|1|2026-06-15||AC recharge and leak test|3.00|129.00|54.00
+2019|996|1273|13|41|4|2026-03-20|2026-03-20|State inspection and oil change|1.00|129.00|39.95
+2020|997|1274|1|42|3|2026-01-05||Wiper motor replacement|1.50|129.00|79.95
+2021|997|1274|13|40|4|2026-06-11|2026-06-12|Power window regulator RF|1.50|129.00|14.95
+2022|997|0|6|41|3|2026-10-19||Door lock actuator RR|1.00|129.00|24.95
+2023|998|1275|25|37|1|2026-05-10||Alternator noise diagnose|0.00|129.00|189.00
+2024|998|1275|0|37|0|2026-03-27||Rust perforation estimate|0.00|129.00|0.00
+2025|998|1275|19|41|4|2026-12-03|2026-12-05|Cabin and engine air filters|0.00|129.00|129.00
+2026|999|1276|18|42|4|2026-01-17|2026-01-17|Radiator hose seepage|2.00|129.00|279.00
+2027|1000|1277|6|37|1|2026-07-06||Suspension clunk over bumps|4.00|129.00|129.00
+2028|1000|1277|20|44|1|2025-10-24||Power window regulator RF|0.00|129.00|0.00
+2029|1001|1278|3|37|4|2026-01-02|2026-01-06|Wiper motor replacement|0.50|129.00|0.00
+2030|1001|1278|24|39|0|2026-11-27||Oil change and multi-point inspection|0.00|129.00|0.00
+2031|1002|0|0|44|0|2026-10-07||Wheel bearing rumble LF|0.00|129.00|129.00
+2032|1002|0|19|42|4|2025-04-25|2025-04-25|Brake fluid flush DOT4|0.00|129.00|279.00
+2033|1002|1279|19|38|4|2026-10-15|2026-10-16|Alternator noise diagnose|1.00|129.00|279.00
+2034|1003|1280|16|38|3|2026-10-01||Timing belt inspection|3.00|129.00|14.95
+2035|1004|1281|7|45|3|2025-10-21||Exhaust leak repair|2.00|129.00|54.00
+2036|1004|1281|13|40|4|2025-09-15|2025-09-20|Brake pulsation diagnose and pads|1.50|129.00|79.95
+2037|1004|1281|19|41|4|2026-07-18|2026-07-23|Battery test and replacement|2.00|129.00|79.95
+2038|1005|1283|11|42|4|2026-09-17|2026-09-22|Headlight aiming and bulb set|2.00|129.00|39.95
+2039|1005|1283|22|41|2|2025-09-15||Suspension clunk over bumps|3.00|129.00|0.00
+2040|1006|0|19|45|4|2026-05-04|2026-05-05|Check engine light diagnose|5.50|129.00|129.00
+2041|1006|1284|25|43|2|2026-08-03||Pre-purchase inspection|0.00|129.00|279.00
+2042|1006|1284|25|41|4|2026-10-21|2026-10-23|Rust perforation estimate|1.00|129.00|0.00
+2043|1007|1286|16|44|3|2026-08-26||Rust perforation estimate|0.50|129.00|14.95
+2044|1007|1286|15|42|4|2026-11-05|2026-11-10|Check engine light diagnose|1.00|129.00|39.95
+2045|1007|1285|17|38|4|2026-03-20|2026-03-25|Headlight aiming and bulb set|1.50|129.00|129.00
+2046|1008|1288|19|37|4|2025-01-01|2025-01-01|Starter intermittent no-crank|2.00|129.00|79.95
+2047|1008|1288|27|39|4|2026-09-06|2026-09-10|Waiting special-order water pump|5.50|129.00|0.00
+2048|1009|1289|12|43|1|2026-12-21||Tire rotation and balance|4.00|129.00|39.95
+2049|1009|1289|0|44|0|2026-01-15||Wheel bearing rumble LF|0.00|129.00|39.95
+2050|1010|1290|26|41|1|2026-06-03||Alignment check after curb strike|3.00|129.00|24.95
+2051|1011|1292|24|41|2|2026-06-12||Timing belt inspection|0.00|129.00|129.00
+2052|1011|1292|25|40|4|2026-03-05|2026-03-08|Battery test and replacement|2.50|129.00|24.95
+2053|1011|1292|12|38|1|2025-06-17||O2 sensor bank 1 replacement|4.00|129.00|189.00
+2054|1012|1293|0|42|0|2026-08-01||State inspection and oil change|0.00|129.00|0.00
+2055|1013|1294|2|44|1|2026-06-23||Timing belt inspection|2.00|129.00|189.00
+2056|1013|1294|9|41|4|2026-02-02|2026-02-02|AC recharge and leak test|4.00|129.00|279.00
+2057|1014|1295|14|44|1|2026-07-07||Cabin and engine air filters|1.50|129.00|54.00
+2058|1014|1295|13|42|1|2025-05-11||Cabin and engine air filters|3.00|129.00|54.00
+2059|1014|1295|0|41|0|2026-06-15||Suspension clunk over bumps|0.00|129.00|279.00
+2060|1015|1296|11|39|3|2026-06-01||O2 sensor bank 1 replacement|0.50|129.00|129.00
+2061|1016|1298|10|38|3|2025-01-26||Alignment check after curb strike|0.00|129.00|54.00
+2062|1016|1298|0|42|0|2026-06-14||Brake fluid flush DOT4|0.00|129.00|0.00
+2063|1016|1298|24|43|1|2026-02-19||Alternator noise diagnose|3.00|129.00|79.95
+2064|1017|0|7|37|1|2025-09-08||Coolant flush and thermostat|4.00|129.00|0.00
+2065|1017|0|2|45|2|2026-08-03||Rust perforation estimate|3.00|129.00|39.95
+2066|1017|1299|3|45|4|2026-09-27|2026-09-28|Fuel pump pressure test|0.00|129.00|129.00
+2067|1018|1300|5|41|4|2025-02-14|2025-02-16|Oil change and multi-point inspection|0.50|129.00|79.95
+2068|1018|1300|17|39|3|2026-11-11||Differential fluid service|4.00|129.00|0.00
+2069|1019|1301|18|39|4|2026-06-16|2026-06-16|Suspension clunk over bumps|3.00|129.00|39.95
+2070|1019|1301|2|38|4|2026-01-02|2026-01-03|Check engine light diagnose|1.00|129.00|129.00
+2071|1020|1302|8|44|3|2026-10-01||EVAP purge solenoid code|0.50|129.00|279.00
+2072|1020|0|23|41|3|2026-09-02||Fleet van: charging system check|2.00|129.00|39.95
+2073|1021|1303|0|40|0|2026-09-15||Battery test and replacement|0.00|129.00|0.00
+2074|1022|1305|22|37|3|2026-04-01||Rust perforation estimate|2.50|129.00|79.95
+2075|1022|1305|20|45|2|2026-04-20||Brake fluid flush DOT4|0.00|129.00|54.00
+2076|1023|1306|3|40|1|2026-12-18||Headlight aiming and bulb set|0.00|129.00|0.00
+2077|1023|1306|22|38|1|2026-09-12||Tire rotation and balance|5.50|129.00|279.00
+2078|1023|0|20|45|1|2025-03-02||Brake fluid flush DOT4|0.00|129.00|0.00
+2079|1024|1307|26|44|4|2026-01-26|2026-01-27|Coolant flush and thermostat|2.50|129.00|14.95
+2080|1024|0|18|43|1|2026-01-20||Cabin and engine air filters|5.50|129.00|39.95
+2081|1024|1307|14|37|4|2026-11-02|2026-11-03|State inspection and oil change|2.00|129.00|189.00
+2082|1025|0|26|40|1|2026-08-26||Cabin and engine air filters|1.50|129.00|24.95
+2083|1025|1309|13|42|2|2026-01-24||Timing belt inspection|1.50|129.00|14.95
+2084|1025|1310|26|41|4|2026-04-24|2026-04-28|Wiper motor replacement|3.00|129.00|189.00
+2085|1026|1311|5|44|4|2026-12-04|2026-12-05|State inspection and oil change|5.50|129.00|24.95
+2086|1027|1312|4|42|3|2026-07-11||Brake fluid flush DOT4|0.00|129.00|79.95
+2087|1027|1312|16|44|3|2026-11-22||Brake pulsation diagnose and pads|0.00|129.00|54.00
+2088|1028|1314|2|45|4|2026-04-16|2026-04-18|Headlight aiming and bulb set|0.50|129.00|14.95
+2089|1028|1313|2|37|1|2026-03-27||Alignment check after curb strike|2.50|129.00|279.00
+2090|1028|1314|7|41|4|2025-01-20|2025-01-24|Pre-sale detail and safety check|1.50|129.00|279.00
+2091|1029|1315|14|41|3|2026-03-11||Differential fluid service|2.50|129.00|129.00
+2092|1029|1315|0|37|0|2026-12-19||AC recharge and leak test|0.00|129.00|0.00
+2093|1029|1315|0|45|0|2026-06-12||Customer request: tire rotation quote|0.00|129.00|129.00
+2094|1030|1316|18|38|4|2026-07-06|2026-07-09|EVAP purge solenoid code|1.50|129.00|0.00
+2095|1031|1317|23|41|4|2026-07-12|2026-07-15|Differential fluid service|0.00|129.00|39.95
+2096|1032|1318|0|39|0|2026-03-16||Door lock actuator RR|0.00|129.00|0.00
+2097|1033|1319|8|40|4|2026-08-25|2026-08-28|Check engine light diagnose|2.00|129.00|129.00
+2098|1033|0|12|38|4|2026-10-24|2026-10-26|Transmission fluid service|5.50|129.00|14.95
+2099|1033|1319|9|45|4|2026-05-26|2026-05-28|Timing belt inspection|2.50|129.00|189.00
+2100|1034|1320|11|45|2|2026-11-11||Spark plugs and coils|5.50|129.00|0.00
+2101|1035|1321|13|44|1|2026-12-05||Brake pulsation diagnose and pads|0.50|129.00|24.95
+2102|1035|0|26|44|1|2026-02-23||Spark plugs and coils|1.00|129.00|189.00
+2103|1035|1321|14|37|3|2025-04-03||Waiting special-order water pump|1.50|129.00|79.95
+2104|1036|1322|14|37|1|2025-09-22||Cabin and engine air filters|2.50|129.00|79.95
+2105|1036|1322|0|43|0|2026-01-17||Tire rotation and balance|0.00|129.00|0.00
+2106|1036|1322|3|42|1|2025-07-10||Door lock actuator RR|5.50|129.00|39.95
+2107|1037|1323|17|40|2|2026-12-26||Brake fluid flush DOT4|2.00|129.00|24.95
+2108|1037|0|22|41|0|2026-06-09||Serpentine belt and tensioner|0.00|129.00|79.95
+2109|1038|1324|17|43|1|2026-02-15||Brake fluid flush DOT4|3.00|129.00|39.95
+2110|1038|1324|0|42|0|2026-03-12||Customer request: tire rotation quote|0.00|129.00|0.00
+2111|1038|1324|20|40|2|2026-03-16||Headlight aiming and bulb set|3.00|129.00|0.00
+2112|1039|1325|7|44|2|2026-10-25||State inspection and oil change|0.50|129.00|0.00
+2113|1039|1325|16|43|4|2026-11-01|2026-11-01|Oil change and multi-point inspection|2.00|129.00|279.00
+2114|1039|1325|21|42|4|2026-04-16|2026-04-21|Power window regulator RF|0.00|129.00|24.95
+2115|1040|1326|0|37|0|2026-01-27||AC recharge and leak test|0.00|129.00|0.00
+2116|1040|1326|14|38|4|2026-08-20|2026-08-25|Tire rotation and balance|1.50|129.00|79.95
+2117|1041|1327|23|38|1|2025-04-12||Pre-sale detail and safety check|1.50|129.00|0.00
+2118|1041|1328|20|39|1|2026-10-27||EVAP purge solenoid code|0.50|129.00|129.00
+2119|1041|1328|24|37|4|2026-10-13|2026-10-17|Suspension clunk over bumps|2.50|129.00|24.95
+2120|1042|0|0|38|0|2026-10-20||Suspension clunk over bumps|0.00|129.00|0.00
+2121|1042|1329|0|45|0|2026-05-09||Brake fluid flush DOT4|0.00|129.00|189.00
+2122|1042|1329|21|42|1|2026-08-21||EVAP purge solenoid code|0.50|129.00|14.95
+2123|1043|0|12|43|4|2026-04-28|2026-04-28|Suspension clunk over bumps|0.50|129.00|129.00
+2124|1044|1331|8|40|4|2025-04-07|2025-04-08|Coolant flush and thermostat|3.00|129.00|54.00
+2125|1044|1331|4|41|4|2026-06-16|2026-06-18|Tire rotation and balance|1.50|129.00|14.95
+2126|1044|0|0|39|0|2026-02-04||Customer request: tire rotation quote|0.00|129.00|189.00
+2127|1045|1333|27|39|4|2026-04-09|2026-04-12|Wiper motor replacement|4.00|129.00|129.00
+2128|1045|0|13|41|4|2025-10-19|2025-10-23|Spark plugs and coils|1.50|129.00|189.00
+2129|1046|1334|27|43|4|2026-01-03|2026-01-03|Spark plugs and coils|5.50|129.00|14.95
+2130|1047|0|0|43|0|2026-06-09||Fleet van: charging system check|0.00|129.00|0.00
+2131|1047|1335|20|37|2|2025-01-10||Pre-purchase inspection|4.00|129.00|14.95
+2132|1047|0|7|44|3|2026-06-04||Door lock actuator RR|5.50|129.00|14.95
+2133|1048|1336|9|43|1|2026-03-01||Spark plugs and coils|0.50|129.00|24.95
+2134|1049|1337|10|37|4|2026-12-09|2026-12-14|Serpentine belt and tensioner|1.00|129.00|129.00
+2135|1050|1338|17|38|0|2026-02-28||State inspection and oil change|0.00|129.00|0.00
+2136|1050|1338|24|39|0|2026-08-22||Pre-purchase inspection|0.00|129.00|0.00
+2137|1051|1339|13|45|0|2026-01-19||Suspension clunk over bumps|0.00|129.00|54.00
+2138|1051|1339|26|45|4|2026-08-16|2026-08-20|Fleet van: charging system check|1.50|129.00|39.95
+2139|1051|1339|19|38|4|2026-02-19|2026-02-21|Starter intermittent no-crank|5.50|129.00|0.00
+2140|1052|1341|0|44|0|2026-06-28||Brake fluid flush DOT4|0.00|129.00|129.00
+2141|1053|1342|26|44|3|2026-11-02||EVAP purge solenoid code|4.00|129.00|24.95
+2142|1054|1343|26|45|1|2026-03-14||Brake pulsation diagnose and pads|4.00|129.00|129.00
+2143|1054|1344|15|39|1|2026-12-07||Pre-sale detail and safety check|0.00|129.00|14.95
+2144|1054|1343|27|44|2|2026-06-15||Customer request: tire rotation quote|1.00|129.00|279.00
+2145|1055|1345|23|39|4|2026-07-14|2026-07-14|Tire rotation and balance|4.00|129.00|129.00
+2146|1055|1345|5|42|4|2026-12-21|2026-12-25|Customer request: tire rotation quote|4.00|129.00|189.00
+2147|1055|1345|6|43|3|2026-12-17||Alternator noise diagnose|1.00|129.00|14.95
+2148|1056|1346|7|44|3|2025-10-27||Pre-purchase inspection|5.50|129.00|39.95
+2149|1056|1346|0|37|0|2026-04-04||Differential fluid service|0.00|129.00|79.95
+2150|1057|1347|15|39|4|2026-09-14|2026-09-16|Brake fluid flush DOT4|1.00|129.00|129.00
+2151|1057|1347|10|39|1|2026-12-08||Starter intermittent no-crank|4.00|129.00|0.00
+2152|1058|1348|20|45|4|2026-09-05|2026-09-05|Coolant flush and thermostat|1.50|129.00|24.95
+2153|1058|1348|19|40|4|2025-09-20|2025-09-21|O2 sensor bank 1 replacement|0.50|129.00|189.00
+2154|1058|1348|0|41|0|2026-09-07||EVAP purge solenoid code|0.00|129.00|0.00
+2155|1059|1349|18|40|3|2026-11-25||Timing belt inspection|1.00|129.00|189.00
+2156|1060|1350|2|45|1|2025-09-18||AC recharge and leak test|2.50|129.00|129.00
+2157|1060|1350|7|39|3|2026-11-14||Serpentine belt and tensioner|1.00|129.00|24.95
+2158|1060|1350|22|39|3|2026-01-27||EVAP purge solenoid code|3.00|129.00|79.95
+2159|1061|0|10|41|4|2026-10-01|2026-10-02|O2 sensor bank 1 replacement|5.50|129.00|0.00
+2160|1061|1351|25|43|4|2026-09-23|2026-09-28|State inspection and oil change|1.00|129.00|129.00
+2161|1062|1352|3|44|3|2025-09-10||O2 sensor bank 1 replacement|0.00|129.00|129.00
+2162|1063|1353|15|45|4|2026-04-11|2026-04-16|AC recharge and leak test|2.50|129.00|0.00
+2163|1063|0|15|40|4|2026-09-18|2026-09-22|Customer request: tire rotation quote|5.50|129.00|279.00
+2164|1063|1353|7|41|4|2025-03-26|2025-03-28|Timing belt inspection|5.50|129.00|14.95
+2165|1064|1355|2|39|1|2026-01-04||Customer request: tire rotation quote|1.00|129.00|0.00
+2166|1064|1354|11|38|3|2026-05-24||Door lock actuator RR|2.00|129.00|279.00
+2167|1065|1356|13|40|2|2025-10-12||Pre-sale detail and safety check|2.00|129.00|0.00
+2168|1065|1356|22|40|4|2025-06-10|2025-06-15|State inspection and oil change|2.50|129.00|129.00
+2169|1065|1356|5|37|4|2026-11-27|2026-11-28|Pre-purchase inspection|4.00|129.00|54.00
+2170|1066|0|2|38|3|2025-11-08||Radiator hose seepage|2.00|129.00|0.00
+2171|1066|1357|5|41|3|2026-08-16||Coolant flush and thermostat|0.00|129.00|39.95
+2172|1067|1358|7|42|4|2026-03-06|2026-03-08|Battery test and replacement|0.00|129.00|279.00
+2173|1067|1358|17|41|4|2025-06-22|2025-06-23|Headlight aiming and bulb set|1.00|129.00|79.95
+2174|1067|1358|14|41|4|2026-01-28|2026-01-28|Brake pulsation diagnose and pads|0.00|129.00|189.00
+2175|1068|1359|5|40|4|2026-04-01|2026-04-04|Check engine light diagnose|2.00|129.00|54.00
+2176|1068|1359|25|38|4|2025-05-10|2025-05-15|Spark plugs and coils|0.50|129.00|189.00
+2177|1069|1360|17|43|1|2026-09-20||Cabin and engine air filters|5.50|129.00|14.95
+2178|1070|1361|26|37|3|2025-12-21||Battery test and replacement|3.00|129.00|79.95
+2179|1070|1361|0|45|0|2026-08-24||Transmission fluid service|0.00|129.00|79.95
+2180|1071|1362|3|44|1|2025-04-02||Fleet van: charging system check|5.50|129.00|39.95
+2181|1072|1363|0|37|0|2026-10-10||Pre-sale detail and safety check|0.00|129.00|0.00
+2182|1072|1363|15|41|1|2025-11-21||Power window regulator RF|2.50|129.00|189.00
+2183|1072|1363|16|43|4|2026-11-22|2026-11-22|Differential fluid service|0.50|129.00|54.00
+2184|1073|0|0|39|0|2026-08-16||Fuel pump pressure test|0.00|129.00|189.00
+2185|1073|1364|22|37|2|2026-08-02||Waiting special-order water pump|1.50|129.00|0.00
+2186|1073|1364|23|43|1|2026-04-09||Tire rotation and balance|1.50|129.00|0.00
+2187|1074|1365|11|41|3|2026-11-15||Timing belt inspection|1.00|129.00|189.00
+2188|1074|1365|24|43|1|2026-01-06||Suspension clunk over bumps|1.50|129.00|129.00
+2189|1075|1366|21|45|1|2026-07-27||Door lock actuator RR|2.50|129.00|39.95
+2190|1075|1366|3|43|2|2026-07-19||Power window regulator RF|3.00|129.00|129.00
+2191|1075|1366|7|42|1|2026-10-05||AC recharge and leak test|1.00|129.00|54.00
+2192|1076|1367|15|44|1|2025-07-07||Power window regulator RF|1.50|129.00|54.00
+2193|1076|1368|13|37|4|2026-07-18|2026-07-21|Headlight aiming and bulb set|1.50|129.00|0.00
+2194|1077|0|14|40|4|2026-06-27|2026-06-28|State inspection and oil change|4.00|129.00|24.95
+2195|1077|1369|9|42|4|2026-01-12|2026-01-17|O2 sensor bank 1 replacement|0.50|129.00|14.95
+2196|1077|1369|3|40|4|2025-01-12|2025-01-15|Power window regulator RF|4.00|129.00|129.00
+2197|1078|1370|12|37|4|2026-10-07|2026-10-10|Coolant flush and thermostat|1.50|129.00|54.00
+2198|1078|0|25|37|4|2026-05-23|2026-05-26|Check engine light diagnose|4.00|129.00|54.00
+2199|1079|1372|24|37|4|2026-05-24|2026-05-26|Power window regulator RF|1.00|129.00|189.00
+2200|1080|1373|11|41|3|2025-11-05||Serpentine belt and tensioner|1.00|129.00|14.95
+2201|1081|1374|22|43|4|2026-09-06|2026-09-08|Suspension clunk over bumps|1.50|129.00|39.95
+2202|1081|1374|27|45|1|2026-06-25||Check engine light diagnose|2.00|129.00|79.95
+2203|1082|1375|21|42|1|2026-02-24||Power window regulator RF|3.00|129.00|24.95
+2204|1082|1375|0|42|0|2025-01-18||Alignment check after curb strike|0.00|129.00|0.00
+2205|1082|0|14|45|2|2026-10-11||Starter intermittent no-crank|4.00|129.00|0.00
+2206|1083|1376|15|37|2|2026-11-20||Spark plugs and coils|1.00|129.00|0.00
+2207|1084|0|13|45|1|2026-08-02||Tire rotation and balance|1.00|129.00|79.95
+2208|1084|0|19|45|4|2026-11-03|2026-11-08|Transmission fluid service|2.00|129.00|39.95
+2209|1084|1377|8|38|4|2026-04-10|2026-04-13|Exhaust leak repair|1.00|129.00|189.00
+2210|1085|0|0|43|0|2026-12-13||Brake fluid flush DOT4|0.00|129.00|0.00
+2211|1086|1379|9|44|4|2026-12-07|2026-12-07|Customer request: tire rotation quote|1.00|129.00|54.00
+2212|1086|1379|6|40|4|2026-01-07|2026-01-08|Customer request: tire rotation quote|2.00|129.00|54.00
+2213|1087|1380|13|39|1|2026-08-22||Tire rotation and balance|2.00|129.00|0.00
+2214|1087|1380|0|37|0|2026-03-04||Brake pulsation diagnose and pads|0.00|129.00|14.95
+2215|1088|1381|15|39|3|2026-11-02||Transmission fluid service|0.00|129.00|24.95
+2216|1089|0|18|44|1|2026-11-24||Brake fluid flush DOT4|1.50|129.00|14.95
+2217|1089|0|19|43|2|2026-06-12||AC recharge and leak test|0.50|129.00|39.95
+2218|1090|1384|0|42|0|2026-04-14||Rust perforation estimate|0.00|129.00|79.95
+2219|1090|1384|0|37|0|2026-02-24||Alignment check after curb strike|0.00|129.00|54.00
+2220|1091|1385|5|40|4|2025-12-27|2025-12-28|Spark plugs and coils|1.00|129.00|279.00
+2221|1092|1386|26|42|4|2026-09-01|2026-09-03|Pre-purchase inspection|0.50|129.00|54.00
+2222|1092|1386|18|39|1|2026-05-07||Fuel pump pressure test|3.00|129.00|279.00
+2223|1093|1387|24|40|3|2026-09-08||Spark plugs and coils|0.00|129.00|54.00
+2224|1094|1388|20|39|4|2026-04-03|2026-04-08|Radiator hose seepage|2.50|129.00|79.95
+2225|1094|1388|13|37|2|2026-12-20||Oil change and multi-point inspection|2.00|129.00|279.00
+2226|1094|1388|5|40|3|2026-08-14||Power window regulator RF|5.50|129.00|79.95
+2227|1095|1389|17|37|4|2026-02-27|2026-02-28|State inspection and oil change|5.50|129.00|129.00
+2228|1095|1389|8|38|4|2026-10-01|2026-10-06|Check engine light diagnose|1.50|129.00|39.95
+2229|1096|1390|15|38|2|2026-05-27||EVAP purge solenoid code|2.50|129.00|129.00
+2230|1096|1390|23|44|4|2026-04-13|2026-04-14|Transmission fluid service|0.50|129.00|79.95
+2231|1097|1391|13|39|3|2026-02-07||Differential fluid service|5.50|129.00|0.00
+2232|1098|1392|21|45|4|2025-02-25|2025-02-28|State inspection and oil change|1.50|129.00|189.00
+2233|1098|1392|16|44|1|2026-07-28||O2 sensor bank 1 replacement|3.00|129.00|39.95
+2234|1098|1392|10|39|3|2026-11-05||Serpentine belt and tensioner|2.00|129.00|279.00
+2235|1099|1393|11|43|1|2026-04-12||Differential fluid service|3.00|129.00|24.95
+2236|1099|1394|2|39|1|2026-09-16||Battery test and replacement|2.50|129.00|189.00
+2237|1100|1395|17|44|4|2026-12-13|2026-12-13|Power window regulator RF|2.00|129.00|279.00
+2238|1100|1395|19|45|2|2026-08-10||Coolant flush and thermostat|1.00|129.00|54.00
+2239|1100|1395|13|38|4|2025-07-02|2025-07-04|Power window regulator RF|5.50|129.00|279.00
+2240|1101|0|20|37|1|2026-06-06||Oil change and multi-point inspection|5.50|129.00|279.00
+2241|1102|1398|21|42|1|2026-07-27||Oil change and multi-point inspection|5.50|129.00|129.00
+2242|1102|1398|0|44|0|2026-03-20||Suspension clunk over bumps|0.00|129.00|0.00
+2243|1103|1399|9|44|4|2025-04-10|2025-04-10|Radiator hose seepage|2.00|129.00|14.95
+2244|1103|1399|13|37|1|2026-01-25||Fuel pump pressure test|5.50|129.00|24.95
+2245|1103|1399|1|44|1|2026-02-22||EVAP purge solenoid code|3.00|129.00|129.00
+2246|1104|1400|21|38|1|2026-12-24||Pre-purchase inspection|5.50|129.00|129.00
+2247|1105|0|2|44|3|2026-06-02||Oil change and multi-point inspection|2.00|129.00|39.95
+2248|1105|1402|21|40|1|2026-01-04||Waiting special-order water pump|5.50|129.00|0.00
+2249|1106|1403|21|40|4|2026-08-02|2026-08-03|Headlight aiming and bulb set|0.50|129.00|54.00
+2250|1106|1404|22|39|4|2026-11-15|2026-11-16|Exhaust leak repair|0.00|129.00|279.00
+2251|1107|1405|26|44|2|2026-07-10||Cabin and engine air filters|5.50|129.00|54.00
+2252|1107|1405|0|37|0|2026-06-18||Tire rotation and balance|0.00|129.00|0.00
+2253|1108|1406|10|43|1|2026-04-20||Battery test and replacement|2.00|129.00|0.00
+2254|1109|1407|0|39|0|2026-07-08||Battery test and replacement|0.00|129.00|39.95
+2255|1109|1407|0|43|0|2026-06-22||Suspension clunk over bumps|0.00|129.00|0.00
+2256|1110|1408|7|45|1|2026-04-22||Transmission fluid service|0.00|129.00|54.00
+2257|1111|1409|8|39|4|2026-01-07|2026-01-07|Power window regulator RF|5.50|129.00|54.00
+2258|1111|1409|25|44|1|2026-12-25||Fuel pump pressure test|0.50|129.00|189.00
+2259|1111|1409|13|40|4|2026-01-22|2026-01-22|Alignment check after curb strike|2.00|129.00|24.95
+2260|1112|0|11|37|3|2026-08-10||Alignment check after curb strike|1.00|129.00|0.00
+2261|1112|1410|14|42|4|2026-07-26|2026-07-28|Differential fluid service|1.00|129.00|54.00
+2262|1112|1410|18|43|1|2026-06-02||Oil change and multi-point inspection|2.50|129.00|24.95
+2263|1113|1411|14|41|1|2026-08-18||Cabin and engine air filters|2.00|129.00|39.95
+2264|1114|1412|18|39|1|2026-04-04||Cabin and engine air filters|2.50|129.00|24.95
+2265|1114|1412|17|38|2|2026-12-01||Spark plugs and coils|0.00|129.00|24.95
+2266|1115|1413|10|39|1|2026-12-27||Wheel bearing rumble LF|2.50|129.00|54.00
+2267|1116|1414|8|38|1|2026-01-25||Customer request: tire rotation quote|0.50|129.00|129.00
+2268|1116|1414|12|44|3|2026-02-06||Fleet van: charging system check|1.00|129.00|0.00
+2269|1117|1415|22|45|3|2026-04-08||State inspection and oil change|3.00|129.00|79.95
+2270|1117|1415|24|39|4|2025-09-20|2025-09-22|Wiper motor replacement|5.50|129.00|54.00
+2271|1118|0|14|37|1|2026-10-24||Wiper motor replacement|5.50|129.00|14.95
+2272|1118|1416|25|43|1|2026-06-07||Cabin and engine air filters|2.00|129.00|54.00
+2273|1119|0|18|44|4|2026-03-10|2026-03-13|State inspection and oil change|0.50|129.00|189.00
+2274|1120|1419|24|37|1|2025-12-19||Cabin and engine air filters|3.00|129.00|24.95
+2275|1120|1419|16|37|1|2026-12-24||Check engine light diagnose|2.00|129.00|54.00
+2276|1121|1420|19|45|1|2026-08-07||Battery test and replacement|2.50|129.00|189.00
+2277|1121|1420|10|40|4|2026-04-17|2026-04-22|Suspension clunk over bumps|5.50|129.00|79.95
+2278|1122|0|9|38|1|2025-11-25||Customer request: tire rotation quote|1.50|129.00|39.95
+2279|1122|1421|24|45|3|2026-10-06||Differential fluid service|0.00|129.00|129.00
+2280|1123|1422|22|39|4|2026-10-25|2026-10-25|Waiting special-order water pump|2.50|129.00|279.00
+2281|1123|0|4|41|1|2026-02-09||Differential fluid service|2.00|129.00|39.95
+2282|1124|1423|19|37|2|2026-11-13||Customer request: tire rotation quote|0.50|129.00|0.00
+2283|1124|0|24|43|4|2026-10-15|2026-10-18|EVAP purge solenoid code|4.00|129.00|0.00
+2284|1124|1423|13|45|4|2026-07-02|2026-07-04|Brake fluid flush DOT4|2.50|129.00|14.95
+2285|1125|1424|25|44|2|2026-05-23||Door lock actuator RR|3.00|129.00|0.00
+2286|1125|1424|0|37|0|2026-07-11||Rust perforation estimate|0.00|129.00|0.00
+2287|1126|1425|8|45|4|2026-07-20|2026-07-20|Check engine light diagnose|3.00|129.00|14.95
+2288|1127|1426|16|40|1|2026-02-23||Radiator hose seepage|0.50|129.00|129.00
+2289|1127|1426|22|42|1|2026-12-26||Wiper motor replacement|5.50|129.00|0.00
+2290|1128|1427|0|41|0|2026-09-19||Pre-purchase inspection|0.00|129.00|0.00
+2291|1128|1428|0|41|0|2026-09-17||Customer request: tire rotation quote|0.00|129.00|14.95
+2292|1128|0|22|39|3|2026-02-16||Alignment check after curb strike|0.50|129.00|0.00
+2293|1129|1429|14|44|3|2025-08-01||Timing belt inspection|4.00|129.00|0.00
+2294|1129|1429|9|42|1|2026-12-06||Spark plugs and coils|1.00|129.00|24.95
+2295|1130|1431|2|41|2|2026-03-11||Fuel pump pressure test|3.00|129.00|0.00
+2296|1130|1431|0|41|0|2026-09-21||Wiper motor replacement|0.00|129.00|189.00
+2297|1131|1432|14|40|4|2026-01-08|2026-01-13|Differential fluid service|4.00|129.00|14.95
+2298|1131|1432|2|44|4|2026-09-01|2026-09-01|Brake fluid flush DOT4|5.50|129.00|39.95
+2299|1132|1433|24|43|4|2026-11-05|2026-11-09|Headlight aiming and bulb set|1.00|129.00|79.95
+2300|1132|1433|6|38|3|2026-07-12||Alternator noise diagnose|0.50|129.00|0.00
+2301|1132|1433|18|43|4|2026-06-17|2026-06-20|Tire rotation and balance|4.00|129.00|24.95
+2302|1133|1434|24|41|1|2026-02-20||Customer request: tire rotation quote|0.00|129.00|14.95
+2303|1134|1435|23|37|3|2025-06-24||Tire rotation and balance|2.50|129.00|189.00
+2304|1134|1435|0|37|0|2025-01-04||Power window regulator RF|0.00|129.00|0.00
+2305|1135|1436|12|38|2|2026-09-17||Transmission fluid service|2.50|129.00|0.00
+2306|1135|1436|10|44|1|2026-08-18||Suspension clunk over bumps|4.00|129.00|189.00
+2307|1136|1437|16|44|4|2026-10-14|2026-10-18|Power window regulator RF|0.50|129.00|189.00
+2308|1137|1438|27|37|2|2026-08-17||Serpentine belt and tensioner|5.50|129.00|279.00
+2309|1137|1438|23|44|4|2026-01-19|2026-01-23|Fleet van: charging system check|1.00|129.00|0.00
+2310|1138|1439|17|41|4|2026-02-07|2026-02-11|Transmission fluid service|2.50|129.00|14.95
+2311|1138|1439|14|39|4|2026-03-06|2026-03-10|Battery test and replacement|2.50|129.00|39.95
+2312|1139|1440|20|40|1|2025-09-17||Differential fluid service|1.00|129.00|24.95
+2313|1139|1440|20|44|4|2026-06-07|2026-06-08|Transmission fluid service|4.00|129.00|189.00
+2314|1139|1440|10|43|3|2026-01-26||O2 sensor bank 1 replacement|1.00|129.00|14.95
+2315|1140|1441|24|44|3|2026-04-13||Alternator noise diagnose|2.50|129.00|14.95
+2316|1140|1441|7|37|4|2026-09-24|2026-09-28|Oil change and multi-point inspection|3.00|129.00|14.95
+2317|1141|1442|15|41|1|2026-01-25||Pre-sale detail and safety check|1.50|129.00|79.95
+2318|1141|1442|13|38|1|2025-05-15||Oil change and multi-point inspection|1.00|129.00|0.00
+2319|1142|0|17|42|4|2026-10-11|2026-10-14|Transmission fluid service|5.50|129.00|129.00
+2320|1142|1443|27|43|1|2026-05-01||Check engine light diagnose|4.00|129.00|39.95
+2321|1143|1444|8|38|1|2026-05-05||EVAP purge solenoid code|0.00|129.00|0.00
+2322|1143|1444|6|45|2|2026-10-09||State inspection and oil change|1.00|129.00|54.00
+2323|1144|0|15|39|4|2026-02-10|2026-02-14|EVAP purge solenoid code|0.00|129.00|129.00
+2324|1145|1447|16|39|1|2025-05-02||Power window regulator RF|2.50|129.00|129.00
+2325|1146|1448|2|43|4|2026-11-12|2026-11-14|Radiator hose seepage|0.50|129.00|54.00
+2326|1146|1448|12|44|2|2025-09-25||Waiting special-order water pump|3.00|129.00|0.00
+2327|1146|1448|11|43|1|2026-07-26||Pre-sale detail and safety check|1.50|129.00|24.95
+2328|1147|1449|2|38|4|2026-10-26|2026-10-27|Coolant flush and thermostat|0.50|129.00|39.95
+2329|1147|1449|20|39|1|2026-06-15||Brake fluid flush DOT4|0.50|129.00|54.00
+2330|1147|1449|17|41|4|2026-03-12|2026-03-12|Power window regulator RF|2.50|129.00|39.95
+2331|1148|1450|4|40|4|2026-05-18|2026-05-20|EVAP purge solenoid code|0.50|129.00|129.00
+2332|1148|1450|0|44|0|2026-12-23||Wiper motor replacement|0.00|129.00|0.00
+2333|1149|1451|8|44|1|2026-12-03||Waiting special-order water pump|1.50|129.00|24.95
+2334|1149|1451|6|44|2|2025-05-28||State inspection and oil change|1.00|129.00|39.95
+2335|1149|1451|27|38|1|2026-05-21||Waiting special-order water pump|4.00|129.00|129.00
+2336|1150|1452|13|43|1|2026-11-28||Oil change and multi-point inspection|5.50|129.00|0.00
+2337|1150|1452|23|43|4|2026-06-28|2026-06-28|Spark plugs and coils|4.00|129.00|189.00
+2338|1151|1454|20|39|1|2026-10-07||Check engine light diagnose|0.00|129.00|279.00
+2339|1151|1453|19|37|1|2026-05-03||Serpentine belt and tensioner|2.00|129.00|24.95
+2340|1152|1455|22|44|4|2026-06-27|2026-06-28|Coolant flush and thermostat|1.50|129.00|14.95
+2341|1152|1455|17|42|3|2025-02-07||Check engine light diagnose|0.50|129.00|24.95
+2342|1153|1456|21|37|2|2026-03-12||Battery test and replacement|5.50|129.00|189.00
+2343|1153|1456|5|38|2|2026-06-04||Wiper motor replacement|2.50|129.00|0.00
+2344|1154|1457|18|42|3|2026-10-14||Pre-purchase inspection|1.50|129.00|14.95
+2345|1154|1457|7|41|3|2026-02-18||Pre-purchase inspection|0.50|129.00|279.00
+2346|1154|0|25|37|1|2026-03-10||O2 sensor bank 1 replacement|5.50|129.00|24.95
+2347|1155|1458|8|42|1|2026-05-27||Pre-sale detail and safety check|3.00|129.00|24.95
+2348|1155|1458|0|39|0|2026-04-06||Differential fluid service|0.00|129.00|0.00
+2349|1155|1458|17|40|4|2026-06-14|2026-06-17|Coolant flush and thermostat|3.00|129.00|24.95
+2350|1156|1459|20|41|3|2026-09-14||Pre-sale detail and safety check|0.50|129.00|24.95
+2351|1156|1459|14|39|2|2026-07-13||EVAP purge solenoid code|1.00|129.00|54.00
+2352|1157|0|3|37|2|2025-03-02||State inspection and oil change|1.50|129.00|0.00
+2353|1157|0|21|37|2|2025-02-11||Brake pulsation diagnose and pads|3.00|129.00|0.00
+2354|1158|1461|2|37|4|2026-09-01|2026-09-05|Door lock actuator RR|0.50|129.00|24.95
+2355|1158|1461|19|44|2|2026-11-28||Serpentine belt and tensioner|1.00|129.00|79.95
+2356|1158|0|0|38|0|2026-04-13||Waiting special-order water pump|0.00|129.00|279.00
+2357|1159|0|23|43|4|2026-04-13|2026-04-13|Brake fluid flush DOT4|1.50|129.00|0.00
+2358|1159|0|0|41|0|2026-01-06||Check engine light diagnose|0.00|129.00|79.95
+2359|1160|1463|0|43|0|2026-05-12||Customer request: tire rotation quote|0.00|129.00|0.00
+2360|1161|1464|22|43|1|2026-10-14||Oil change and multi-point inspection|5.50|129.00|79.95
+2361|1162|1465|7|39|1|2026-09-27||Fuel pump pressure test|5.50|129.00|24.95
+2362|1162|1465|0|37|0|2026-07-04||Customer request: tire rotation quote|0.00|129.00|129.00
+2363|1163|0|8|39|1|2026-07-24||Brake pulsation diagnose and pads|0.00|129.00|79.95
+2364|1163|1466|6|44|3|2026-03-13||Pre-purchase inspection|5.50|129.00|39.95
+2365|1163|1466|20|43|1|2026-03-14||Customer request: tire rotation quote|2.00|129.00|24.95
+2366|1164|1467|9|43|4|2026-07-02|2026-07-07|Starter intermittent no-crank|0.00|129.00|24.95
+2367|1164|1467|14|44|4|2026-03-20|2026-03-24|Brake pulsation diagnose and pads|2.50|129.00|279.00
+2368|1165|1468|4|43|3|2026-06-04||Door lock actuator RR|1.50|129.00|129.00
+2369|1165|1468|5|40|3|2025-12-06||Oil change and multi-point inspection|5.50|129.00|54.00
+2370|1166|1469|20|43|2|2026-03-21||Wheel bearing rumble LF|1.50|129.00|279.00
+2371|1166|1469|3|45|4|2026-08-19|2026-08-21|Power window regulator RF|3.00|129.00|0.00
+2372|1167|1470|24|43|4|2025-07-20|2025-07-23|Fuel pump pressure test|3.00|129.00|0.00
+2373|1167|1470|12|44|4|2025-12-05|2025-12-09|Alignment check after curb strike|0.50|129.00|24.95
+2374|1168|1471|25|45|4|2025-10-21|2025-10-21|Rust perforation estimate|0.00|129.00|189.00
+2375|1168|1471|3|44|2|2026-09-23||State inspection and oil change|0.00|129.00|189.00
+2376|1169|1472|0|42|0|2026-07-27||Waiting special-order water pump|0.00|129.00|54.00
+2377|1170|1473|27|43|1|2026-01-24||Alignment check after curb strike|3.00|129.00|129.00
+2378|1170|1474|0|43|0|2025-08-10||Oil change and multi-point inspection|0.00|129.00|129.00
+2379|1171|1475|0|41|0|2026-01-17||Alignment check after curb strike|0.00|129.00|129.00
+2380|1171|1475|6|44|4|2026-06-01|2026-06-06|Wiper motor replacement|2.50|129.00|39.95
+2381|1172|1476|2|41|4|2026-08-04|2026-08-08|Wiper motor replacement|5.50|129.00|189.00
+2382|1172|1476|4|40|4|2026-05-13|2026-05-18|Coolant flush and thermostat|1.50|129.00|129.00
+2383|1173|1477|0|37|0|2026-09-26||Wiper motor replacement|0.00|129.00|0.00
+2384|1173|1477|8|41|1|2026-03-06||State inspection and oil change|1.00|129.00|129.00
+2385|1174|1478|0|42|0|2025-06-05||Differential fluid service|0.00|129.00|24.95
+2386|1174|1478|1|42|2|2026-12-07||Brake fluid flush DOT4|2.50|129.00|0.00
+2387|1175|1479|17|37|3|2025-06-17||Transmission fluid service|5.50|129.00|129.00
+2388|1175|1479|2|38|4|2026-11-02|2026-11-07|Brake fluid flush DOT4|0.50|129.00|279.00
+2389|1175|1479|27|42|3|2026-11-10||Starter intermittent no-crank|2.50|129.00|14.95
+2390|1176|1480|0|40|0|2026-02-19||Alignment check after curb strike|0.00|129.00|0.00
+2391|1176|0|16|44|3|2026-02-04||Fleet van: charging system check|2.00|129.00|79.95
+2392|1177|1481|14|39|3|2025-10-02||Tire rotation and balance|0.50|129.00|24.95
+2393|1177|1481|0|43|0|2026-06-02||Tire rotation and balance|0.00|129.00|54.00
+2394|1177|0|25|40|1|2026-08-21||Power window regulator RF|2.50|129.00|279.00
+2395|1178|1482|12|39|3|2026-01-21||Rust perforation estimate|1.50|129.00|39.95
+2396|1178|1482|21|43|4|2026-11-23|2026-11-28|Brake fluid flush DOT4|0.50|129.00|129.00
+2397|1179|0|15|37|1|2026-02-01||Alignment check after curb strike|2.50|129.00|79.95
+2398|1179|1483|13|40|4|2026-03-08|2026-03-12|Alignment check after curb strike|4.00|129.00|24.95
+2399|1180|0|22|44|4|2026-11-19|2026-11-20|Brake fluid flush DOT4|5.50|129.00|189.00
+2400|1180|1484|14|37|4|2026-03-01|2026-03-04|Starter intermittent no-crank|0.50|129.00|54.00
+2401|1180|0|10|43|4|2026-06-09|2026-06-11|State inspection and oil change|1.00|129.00|0.00
+2402|1181|1486|21|37|3|2026-06-24||Pre-purchase inspection|5.50|129.00|189.00
+2403|1182|1488|1|45|1|2025-09-04||O2 sensor bank 1 replacement|5.50|129.00|24.95
+2404|1183|1489|3|42|1|2026-12-14||Starter intermittent no-crank|2.00|129.00|0.00
+2405|1183|1489|0|37|0|2026-11-16||Battery test and replacement|0.00|129.00|189.00
+2406|1183|1489|0|38|0|2026-08-16||Coolant flush and thermostat|0.00|129.00|14.95
+2407|1184|0|21|37|4|2026-06-19|2026-06-23|Rust perforation estimate|0.50|129.00|39.95
+2408|1185|1491|21|41|2|2026-01-03||Exhaust leak repair|1.00|129.00|79.95
+2409|1185|1491|14|43|4|2026-11-28|2026-11-28|Coolant flush and thermostat|1.00|129.00|129.00
+2410|1186|1493|10|38|3|2025-12-08||Alignment check after curb strike|0.50|129.00|14.95
+2411|1186|1493|9|43|4|2026-08-12|2026-08-12|Cabin and engine air filters|2.00|129.00|39.95
+2412|1186|1493|17|42|1|2026-08-12||Brake pulsation diagnose and pads|1.00|129.00|0.00
+2413|1187|1494|4|37|4|2026-02-04|2026-02-04|Suspension clunk over bumps|0.50|129.00|39.95
+2414|1187|1494|4|42|1|2026-02-09||Radiator hose seepage|0.00|129.00|0.00
+2415|1188|1495|1|43|3|2026-12-23||Waiting special-order water pump|2.00|129.00|24.95
+2416|1189|1496|0|42|0|2026-04-05||Rust perforation estimate|0.00|129.00|189.00
